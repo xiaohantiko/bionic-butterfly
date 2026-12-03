@@ -1,0 +1,5 @@
+case,model_pass,invalid_samples,peak_motor_speed_rad_s,minimum_torque_margin_Nm
+gentle,True,0,3.684652309740027,0.04112021347051034
+fast,False,168,16.14228630933726,-0.10438338997304145
+geared_fast,False,166,8.07114315466863,-0.1900997701737868
+spring_fast,False,166,8.07114315466863,-0.1898205459092577

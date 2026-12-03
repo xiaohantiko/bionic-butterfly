@@ -4,6 +4,10 @@
 
 ## 更新记录
 
+### 2026-12-03
+
+- 新增[舵机速度与力矩的逐相位演示](verification/2026-12-03-drive/README.md)，比较慢速、快速、增速传动及回位弹簧。运行代码可重建周期数据；使用独立合成参数，仅解释驱动原理。
+
 ### 2026-11-18
 
 - 新增[四片翼动态演示、慢放和原始数据](verification/2026-11-18-dynamics/README.md)。同一侧共用驱动，每片翼有独立的角度和惯量。五组情景演示对称扑翼、左右差动、右后翼碰到弹性挡块，以及撤销驱动后的衰减。使用合成参数，结果不能判断样机是否能飞或会不会卡。
@@ -41,6 +45,7 @@ python3 -B run_sim.py --summary
 python3 -B run_sim.py --input example-commands.jsonl
 python3 -B simulate.py
 python3 -B four_panel_demo.py
+python3 -B drive_envelope_demo.py
 ```
 
 - [`mixer_sim.py`](mixer_sim.py) 负责遥控状态机和左右扑翼混控。自动化测试覆盖解锁条件、失联和超时后的撤销输出、USB 互锁，以及角度和速度限幅。
