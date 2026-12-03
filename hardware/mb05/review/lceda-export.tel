@@ -1,0 +1,222 @@
+$PACKAGES
+C_0402_1005Metric ! C_0402_1005Metric ! '100nF 10V X7R' ; C5 C6 C7 C10 C12 C13 ,
+        C16 C17 C24 C26 C27 
+C_0402_1005Metric ! C_0402_1005Metric ! '100nF 16V X7R' ; C43 C44 C45 C46 C47 ,
+        C48 C49 C50 
+C_0402_1005Metric ! C_0402_1005Metric ! '10nF 10V X7R' ; C19 C20 C25 
+C_0402_1005Metric ! C_0402_1005Metric ! '10nF 25V X7R' ; C21 
+C_0603_1608Metric ! C_0603_1608Metric ! '10pF C0G' ; C53 
+C_0603_1608Metric ! C_0603_1608Metric ! '18pF C0G Murata GRM1885C1H180JA01D' ; ,
+        C14 C15 
+C_0603_1608Metric ! C_0603_1608Metric ! '1uF 10V X7R' ; C11 
+C_0603_1608Metric ! C_0603_1608Metric ! '1uF 16V X7R' ; C42 
+C_0603_1608Metric ! C_0603_1608Metric ! '1uF 25V X7R' ; C41 
+C_0603_1608Metric ! C_0603_1608Metric ! '4.7uF 10V X7R' ; C8 C18 
+C_0603_1608Metric ! C_0603_1608Metric ! '4.7uF low ESR' ; C9 
+C_0805_2012Metric ! C_0805_2012Metric ! '100nF 5% C0G' ; C54 
+C_0805_2012Metric ! C_0805_2012Metric ! '10uF 16V X7R' ; C22 
+C_0805_2012Metric ! C_0805_2012Metric ! '22uF 16V X5R' ; C23 
+C_0805_2012Metric ! C_0805_2012Metric ! '4.7uF 16V X7R' ; C51 
+C_1206_3216Metric ! C_1206_3216Metric ! '10uF 25V X7R TDK C3216X7R1E106K160AB' ,
+        ; C1 C3 C4 C29 C30 C52 
+C_1206_3216Metric ! C_1206_3216Metric ! '22uF 25V X5R TDK C3216X5R1E226M160AB' ,
+        ; C2 
+Coilcraft_XFL3012 ! Coilcraft_XFL3012 ! '10uH Coilcraft XFL3012-103MEC' ; L2 
+,
+        Crystal_SMD_5032-2Pin_5.0x3.2mm ! Crystal_SMD_5032-2Pin_5.0x3.2mm ! 'ECS-80-12-30-JGN-TR 8MHz CL12pF' ,
+        ; Y1 
+D_SMA ! D_SMA ! 'B130-13-F' ; D1 
+,
+        DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm ! DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm ! 'LTC4079EDD#PBF' ,
+        ; U21 
+,
+        L_Coilcraft_XAL4020-XXX ! L_Coilcraft_XAL4020-XXX ! '2.2uH Coilcraft XGL4020-222MEC' ,
+        ; L1 
+,
+        LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y ! LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y ! LSM6DSOTR ,
+        ; U2 
+MSOP-8_3x3mm_P0.65mm ! MSOP-8_3x3mm_P0.65mm ! 'LT1962EMS8-3.3#PBF' ; U4 
+,
+        QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm ! QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm ! STM32F411CEU6 ,
+        ; U1 
+R_0402_1005Metric ! R_0402_1005Metric ! '100k 0.1%' ; R8 
+R_0402_1005Metric ! R_0402_1005Metric ! '10k 1%' ; R1 
+R_0402_1005Metric ! R_0402_1005Metric ! '33k 0.1%' ; R9 R11 
+R_0402_1005Metric ! R_0402_1005Metric ! '68k 0.1%' ; R10 
+R_0402_1005Metric ! R_0402_1005Metric ! 0R ; R2 
+R_0402_1005Metric ! R_0402_1005Metric ! 100k ; R20 R21 R22 R23 
+R_0402_1005Metric ! R_0402_1005Metric ! 100R ; R6 R7 
+R_0402_1005Metric ! R_0402_1005Metric ! 10k ; R3 R4 R5 R24 
+R_0402_1005Metric ! R_0402_1005Metric ! 1k ; R15 
+R_0402_1005Metric ! R_0402_1005Metric ! 47k ; R12 R17 
+R_0603_1608Metric ! R_0603_1608Metric ! '1.00k 0.1%' ; R70 
+R_0603_1608Metric ! R_0603_1608Metric ! '1.50M 0.1%' ; R71 
+R_0603_1608Metric ! R_0603_1608Metric ! '10.0k 0.1%' ; R69 
+R_0603_1608Metric ! R_0603_1608Metric ! '100k 1%' ; R61 R63 R73 
+R_0603_1608Metric ! R_0603_1608Metric ! '100R pulse-rated TBD' ; R13 
+R_0603_1608Metric ! R_0603_1608Metric ! '10k 0.1%' ; R48 R50 R65 
+R_0603_1608Metric ! R_0603_1608Metric ! '10k 1%' ; R45 R59 R62 R67 
+R_0603_1608Metric ! R_0603_1608Metric ! '127k 0.1%' ; R49 
+R_0603_1608Metric ! R_0603_1608Metric ! '130k 0.1%' ; R26 
+R_0603_1608Metric ! R_0603_1608Metric ! '20k 0.1%' ; R27 
+R_0603_1608Metric ! R_0603_1608Metric ! '22k 1%' ; R44 R60 
+R_0603_1608Metric ! R_0603_1608Metric ! '249k 0.1%' ; R72 
+R_0603_1608Metric ! R_0603_1608Metric ! '270k 1%' ; R43 
+R_0603_1608Metric ! R_0603_1608Metric ! '3.0k 1%' ; R25 
+R_0603_1608Metric ! R_0603_1608Metric ! '470R 1%' ; R18 R19 
+R_0603_1608Metric ! R_0603_1608Metric ! '47k 1%' ; R46 
+R_0603_1608Metric ! R_0603_1608Metric ! '5.1k 1%' ; R41 R42 
+R_0603_1608Metric ! R_0603_1608Metric ! '64.9k 1%' ; R66 
+R_0603_1608Metric ! R_0603_1608Metric ! '67.3k 0.1%' ; R64 
+R_0603_1608Metric ! R_0603_1608Metric ! '68.1k 0.1%' ; R47 
+R_0603_1608Metric ! R_0603_1608Metric ! '9.09k 1%' ; R68 
+R_0603_1608Metric ! R_0603_1608Metric ! 0R ; R28 
+R_0603_1608Metric ! R_0603_1608Metric ! 10k ; R51 R52 R53 R54 R55 R56 R57 R58 
+R_0805_2012Metric ! R_0805_2012Metric ! '10mOhm 1% >=0.25W' ; R14 
+SOT-23 ! SOT-23 ! AO3401A ; Q1 
+SOT-23 ! SOT-23 ! BSS138LT1G ; Q2 Q3 
+SOT-23-5 ! SOT-23-5 ! INA180A2IDBVR ; U6 
+SOT-23-5 ! SOT-23-5 ! SN74LVC1G08DBVR ; U17 U18 
+SOT-23-5 ! SOT-23-5 ! TPS61040DBVR ; U20 
+SOT-23-6 ! SOT-23-6 ! SN74LVC1G57DBVR ; U14 
+SOT-23-6 ! SOT-23-6 ! TPS3808G33DBVR ; U13 
+TSOT-23-6 ! TSOT-23-6 ! TPS3700DDCR ; U12 
+TSOT-23-8 ! TSOT-23-8 ! 'LT3008ITS8#TRMPBF' ; U10 
+,
+        USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal ! USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal ! 'GCT USB4105-GF-A' ,
+        ; J11 
+VSSOP-8_2.3x2mm_P0.5mm ! VSSOP-8_2.3x2mm_P0.5mm ! SN74LVC1G74DCUR ; U15 U19 
+VSSOP-8_2.3x2mm_P0.5mm ! VSSOP-8_2.3x2mm_P0.5mm ! SN74LVC2G08DCUR ; U16 
+VSSOP-8_2.3x2mm_P0.5mm ! VSSOP-8_2.3x2mm_P0.5mm ! TXU0102DCUR ; U7 
+Wire_1_0.85x1.25_1.3 ! Wire_1_0.85x1.25_1.3 ! '3V3 test' ; TP3 
+Wire_1_0.85x1.25_1.3 ! Wire_1_0.85x1.25_1.3 ! '5V test' ; TP2 
+Wire_1_0.85x1.25_1.3 ! Wire_1_0.85x1.25_1.3 ! 'Charge activity probe' ; TP60 
+Wire_1_0.85x1.25_1.3 ! Wire_1_0.85x1.25_1.3 ! 'GND test' ; TP4 
+Wire_1_0.85x1.25_1.3 ! Wire_1_0.85x1.25_1.3 ! 'PWM signal rail test' ; TP5 
+Wire_1_0.85x1.25_1.3 ! Wire_1_0.85x1.25_1.3 ! 'Switched pack voltage' ; TP1 
+Wire_1_0.85x1.25_1.3 ! Wire_1_0.85x1.25_1.3 ! 'USB eFuse fault probe' ; TP42 
+Wire_1_0.85x1.25_1.3 ! Wire_1_0.85x1.25_1.3 ! 'USB protected input probe' ; ,
+        TP41 
+Wire_2_0.85x1.25_1.3 ! Wire_2_0.85x1.25_1.3 ! 'BOOT0 service pads' ; JP1 
+Wire_2_0.85x1.25_1.3 ! Wire_2_0.85x1.25_1.3 ! 'RUN switch harness' ; JP2 
+Wire_3_0.85x1.25_1.3 ! Wire_3_0.85x1.25_1.3 ! 'Future feedback test pads' ; J5 
+Wire_3_0.85x1.25_1.3 ! Wire_3_0.85x1.25_1.3 ! 'Independent log UART' ; J3 
+Wire_3_1.25x1.9_1.8 ! Wire_3_1.25x1.9_1.8 ! 'Left position servo' ; J7 
+Wire_3_1.25x1.9_1.8 ! Wire_3_1.25x1.9_1.8 ! 'Protected 2S pack harness' ; J1 
+Wire_3_1.25x1.9_1.8 ! Wire_3_1.25x1.9_1.8 ! 'Right position servo' ; J8 
+Wire_4_0.85x1.25_1.3 ! Wire_4_0.85x1.25_1.3 ! 'ELRS receiver - board view' ; ,
+        J4 
+Wire_5_0.85x1.25_1.3 ! Wire_5_0.85x1.25_1.3 ! 'SWD + reset' ; J2 
+,
+        WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm ! WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm ! TPS25200DRVR ,
+        ; U11 
+,
+        WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_U5 ! WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_U5 ! TPS22810DRVR ,
+        ; U5 
+,
+        WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm ! WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm ! TPS62163DSGR ,
+        ; U3 
+$A_PROPERTIES
+$NETS
+'5V_PG' ; R1.2 U1.27 U3.8 
+'ACT_CT' ; C21.1 U5.3 
+'ACT_MON' ; R49.2 R50.1 U12.3 
+'ACT_PWR_EN' ; R12.1 U5.5 U16.7 U17.2 
+'ACT_PWR_REQ' ; R56.1 U1.25 U16.2 
+'ACT_QOD' ; R13.2 U5.2 
+'ACT_RAIL_OK' ; R51.2 U1.2 U12.1 U18.2 
+'ACT_SIG_EN' ; R17.1 U1.33 U7.6 U19.5 
+'ACT_SIG_POWERED' ; U17.4 U18.1 
+'ACT_SIG_PRE' ; U16.3 U17.1 
+'ACT_SIG_REQ' ; R57.1 U1.26 U16.6 
+'ACT_SW' ; R13.1 R14.1 U5.1 U6.3 
+'ACT_V' ; C23.1 J7.2 J8.2 R10.1 R14.2 R49.1 U6.4 
+'ARM_CLK' ; R55.1 U1.28 U15.1 
+'ARM_HOLD_REQ' ; R54.1 U1.21 U14.6 
+'ARM_LATCHED' ; U15.5 U16.1 U16.5 
+'BAT_RAW' ; C1.1 C22.1 C29.1 Q1.3 R8.1 TP1.1 U3.2 U3.3 U5.6 U10.1 U10.5 
+'BOOST_FB' ; C53.2 R64.2 R65.1 U20.3 
+'BOOST_OUT' ; C52.1 C53.1 D1.1 R64.1 R66.1 U21.1 
+'BUCK_SW' ; L1.1 U3.7 
+'CHG_EN' ; R66.2 R67.1 U21.2 
+'CHG_FB' ; R71.2 R72.1 U21.9 
+'CHG_FBG' ; R72.2 U21.8 
+'CHG_NTC' ; R69.2 R70.1 U21.5 
+'CHG_PROG' ; R68.1 U21.3 
+'CHG_SW' ; D1.2 L2.2 U20.1 
+'CHG_TIMER' ; C54.1 U21.6 
+'CHRG_N' ; R73.2 TP60.1 U21.7 
+'CRSF_RX_MCU' ; R7.2 U1.31 
+'CRSF_RX' ; J4.3 R7.1 
+'CRSF_TX_MCU' ; R6.1 U1.30 
+'CRSF_TX' ; J4.4 R6.2 
+'CURRENT_ADC' ; C25.1 R15.2 U1.18 
+'CURRENT_OUT' ; R15.1 U6.1 
+'FB_SCL' ; J5.1 U1.45 
+'FB_SDA' ; J5.2 U1.46 
+'FLIGHT_READY_N' ; R53.2 U1.19 U13.1 U14.1 
+'HSE_IN' ; C14.1 U1.5 Y1.1 
+'HSE_OUT' ; R28.1 U1.6 
+'HSE_XTAL_OUT' ; C15.1 R28.2 Y1.2 
+'IMU_CS' ; R5.1 U1.14 U2.12 
+'IMU_INT' ; U1.29 U2.4 
+'LATCH_CLR_N' ; U14.4 U15.6 
+'LOG_RX' ; J3.2 U1.13 
+'LOG_TX' ; J3.1 U1.12 
+'PACK_NTC' ; J1.2 R70.2 
+'PACK_P' ; J1.1 Q1.2 R59.1 R60.1 R71.1 U21.10 
+'PWM_ARM_CLK' ; R58.1 U1.41 U19.1 
+'PWM_CLR_N' ; U18.4 U19.6 
+'PWM_L_BUF' ; R18.1 U7.8 
+'PWM_L_MCU' ; R22.1 U1.42 U7.5 
+'PWM_L' ; J7.3 R18.2 R20.1 
+'PWM_R_BUF' ; R19.1 U7.1 
+'PWM_R_MCU' ; R23.1 U1.43 U7.4 
+'PWM_R' ; J8.3 R19.2 R21.1 
+'Q1_GATE' ; Q1.1 Q2.3 R59.2 
+'RUN_DRIVE' ; JP2.2 Q2.1 Q3.3 R61.1 
+'RUN_FEED' ; JP2.1 R60.2 
+'SPI_MISO' ; U1.16 U2.1 
+'SPI_MOSI' ; U1.17 U2.14 
+'SPI_SCK' ; U1.15 U2.13 
+'USB_ABSENT' ; R52.2 U12.6 U13.3 
+'USB_FAULT_N' ; R46.2 TP42.1 U11.3 
+'USB_ILIM' ; R43.1 U11.2 
+'USB_LIMIT_EN' ; R44.2 R45.1 U11.4 
+'USB_MON' ; R47.2 R48.1 U12.4 
+'USB_PROTECTED' ; C42.1 C51.1 L2.1 R46.1 R73.1 TP41.1 U11.1 U20.4 U20.5 
+'VACT_ADC' ; C20.1 R10.2 R11.1 U1.11 
+'VBAT_ADC' ; C19.1 R8.2 R9.1 U1.10 
+'VBUS_GATE' ; Q3.1 R62.2 R63.1 
+'VBUS_PORT' ; C41.1 J11.A4 J11.A9 J11.B4 J11.B9 R44.1 R47.1 R62.1 U11.6 
+'VIO_ADJ' ; R26.2 R27.1 U10.7 
+'VIO_PWM' ; C27.1 C30.1 R26.1 TP5.1 U7.7 U10.6 
+3V3 ; C4.1 C5.1 C6.1 C7.1 C8.1 C12.1 C16.1 C17.1 C24.1 C26.1 C43.1 C44.1 C45.1 ,
+        C46.1 C47.1 C48.1 C49.1 C50.1 J2.1 JP1.2 R1.1 R2.1 R3.1 R5.2 R25.1 ,
+        R51.1 R52.1 R53.1 TP3.1 U1.1 U1.24 U1.36 U1.48 U2.5 U2.8 U4.1 U4.2 ,
+        U6.5 U7.3 U12.5 U13.5 U13.6 U14.3 U14.5 U15.2 U15.7 U15.8 U16.8 U17.5 ,
+        U18.5 U19.2 U19.7 U19.8 
+5V ; C2.1 C3.1 C18.1 J4.1 L1.2 TP2.1 U3.6 U4.5 U4.8 
+BOOT0 ; JP1.1 R4.1 U1.44 
+BOOT1 ; R24.1 U1.20 
+CC1 ; J11.A5 R41.1 
+CC2 ; J11.B5 R42.1 
+GND ; C1.2 C2.2 C3.2 C4.2 C5.2 C6.2 C7.2 C8.2 C9.2 C10.2 C11.2 C12.2 C13.2 ,
+        C14.2 C15.2 C16.2 C17.2 C18.2 C19.2 C20.2 C21.2 C22.2 C23.2 C24.2 ,
+        C25.2 C26.2 C27.2 C29.2 C30.2 C41.2 C42.2 C43.2 C44.2 C45.2 C46.2 ,
+        C47.2 C48.2 C49.2 C50.2 C51.2 C52.2 C54.2 J1.3 J2.2 J3.3 J4.2 J5.3 ,
+        J7.1 J8.1 J11.A1 J11.A12 J11.B1 J11.B12 J11.SH Q2.2 Q3.2 R4.2 R9.2 ,
+        R11.2 R12.2 R17.2 R20.2 R21.2 R22.2 R23.2 R24.2 R25.2 R27.2 R41.2 ,
+        R42.2 R43.2 R45.2 R48.2 R50.2 R54.2 R55.2 R56.2 R57.2 R58.2 R61.2 ,
+        R63.2 R65.2 R67.2 R68.2 TP4.1 U1.8 U1.23 U1.35 U1.47 U1.EP U2.2 U2.3 ,
+        U2.6 U2.7 U3.1 U3.4 U3.5 U3.EP U4.4 U5.4 U5.7 U6.2 U7.2 U10.2 U10.3 ,
+        U10.4 U11.5 U11.EP U12.2 U13.2 U14.2 U15.4 U16.4 U17.3 U18.3 U19.4 ,
+        U20.2 U21.11 
+NRST ; C13.1 J2.5 R3.2 U1.7 
+NTCBIAS ; R69.1 U21.4 
+SWCLK ; J2.4 U1.37 
+SWDIO ; J2.3 U1.34 
+VCAP1 ; C9.1 U1.22 
+VDDA ; C10.1 C11.1 R2.2 U1.9 
+$SCHEDULE
+$END

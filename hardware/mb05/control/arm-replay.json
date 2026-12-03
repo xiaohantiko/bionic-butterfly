@@ -1,0 +1,170 @@
+[
+  {
+    "case": "normal",
+    "first_gate_on_ms": 29,
+    "last_gate_on_ms": 354,
+    "gate_edges_ms": [
+      29,
+      332,
+      349
+    ],
+    "clock_edges": [
+      [
+        "power",
+        22
+      ],
+      [
+        "pwm",
+        29
+      ],
+      [
+        "power",
+        342
+      ],
+      [
+        "pwm",
+        349
+      ]
+    ]
+  },
+  {
+    "case": "boot-high",
+    "first_gate_on_ms": 349,
+    "last_gate_on_ms": 354,
+    "gate_edges_ms": [
+      349
+    ],
+    "clock_edges": [
+      [
+        "power",
+        342
+      ],
+      [
+        "pwm",
+        349
+      ]
+    ]
+  },
+  {
+    "case": "usb",
+    "first_gate_on_ms": 29,
+    "last_gate_on_ms": 354,
+    "gate_edges_ms": [
+      29,
+      70,
+      349
+    ],
+    "clock_edges": [
+      [
+        "power",
+        22
+      ],
+      [
+        "pwm",
+        29
+      ],
+      [
+        "power",
+        342
+      ],
+      [
+        "pwm",
+        349
+      ]
+    ]
+  },
+  {
+    "case": "dip",
+    "first_gate_on_ms": 29,
+    "last_gate_on_ms": 354,
+    "gate_edges_ms": [
+      29,
+      72,
+      349
+    ],
+    "clock_edges": [
+      [
+        "power",
+        22
+      ],
+      [
+        "pwm",
+        29
+      ],
+      [
+        "power",
+        342
+      ],
+      [
+        "pwm",
+        349
+      ]
+    ]
+  },
+  {
+    "case": "timeout",
+    "first_gate_on_ms": 29,
+    "last_gate_on_ms": 320,
+    "gate_edges_ms": [
+      29,
+      321
+    ],
+    "clock_edges": [
+      [
+        "power",
+        22
+      ],
+      [
+        "pwm",
+        29
+      ]
+    ]
+  },
+  {
+    "case": "bad-crc",
+    "first_gate_on_ms": 29,
+    "last_gate_on_ms": 321,
+    "gate_edges_ms": [
+      29,
+      322
+    ],
+    "clock_edges": [
+      [
+        "power",
+        22
+      ],
+      [
+        "pwm",
+        29
+      ]
+    ]
+  },
+  {
+    "case": "lq-batch",
+    "first_gate_on_ms": 29,
+    "last_gate_on_ms": 354,
+    "gate_edges_ms": [
+      29,
+      75,
+      349
+    ],
+    "clock_edges": [
+      [
+        "power",
+        22
+      ],
+      [
+        "pwm",
+        29
+      ],
+      [
+        "power",
+        342
+      ],
+      [
+        "pwm",
+        349
+      ]
+    ]
+  }
+]

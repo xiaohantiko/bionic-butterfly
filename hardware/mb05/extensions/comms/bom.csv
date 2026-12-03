@@ -1,0 +1,16 @@
+位号,物料,规格,数量
+J1,To MB0.5 J3,3 MB pads / 2 insulated wires,1
+A1,ESP32-C3-DevKitM-1,Factory development board (PCB antenna),1
+U1,SN74LVC1G17DBVR,SOT-23-5 on 0.95mm breakout,1
+U2,TSOP38438,Vishay Minicast through-hole,1
+R1,1k,1/8W or 1/4W axial,1
+R2,100k,1/8W or 1/4W axial,1
+C1,100nF,Ceramic >=10V,1
+R3,100R,1/8W or 1/4W axial,1
+C2,1uF,Ceramic >=10V,1
+R4,680R,1/8W or 1/4W axial,1
+D1,Red LED,3 mm diffused,1
+附件,隔离缓冲转接板,SOT-23-5/6 0.95 mm 转 2.54 mm，仅 U1 未预焊时需要,1
+附件,红外手持遥控器,38 kHz，标准 8 位地址 NEC；可先用已有兼容遥控器读键值,1
+附件,USB 数据线,Micro-B 数据线，仅接扩展板,1
+附件,面包板和短跳线,含两根主板信号/地导线，临时台架连接,1

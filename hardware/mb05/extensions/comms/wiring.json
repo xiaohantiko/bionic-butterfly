@@ -1,0 +1,300 @@
+{
+  "title": "MB05 Bench radio and infrared accessory",
+  "author": "赵栩晗",
+  "revision": "COMMS0.1",
+  "date": "2026-12-03",
+  "sheets": [
+    {
+      "id": "exp",
+      "title": "WIRING - ESP32-C3 / 38kHz IR / MB05 one-way telemetry"
+    }
+  ],
+  "manufacturing_ready": false,
+  "components": [
+    {
+      "ref": "J1",
+      "sheet": "exp",
+      "value": "To MB0.5 J3",
+      "footprint_candidate": "3 MB pads / 2 insulated wires",
+      "note": "Observe board pin numbers. Pin 2 intentionally open; no power connection to MB0.5.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "MB_LOG_TX",
+          "net": "MB_TX",
+          "type": "IN"
+        },
+        {
+          "number": "2",
+          "name": "MB_LOG_RX",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ]
+    },
+    {
+      "ref": "A1",
+      "sheet": "exp",
+      "value": "ESP32-C3-DevKitM-1",
+      "footprint_candidate": "Factory development board (PCB antenna)",
+      "note": "Breakout only used header contacts shown. Supply via its own Micro-USB. UART1 TX on GPIO7 unconnected. Never join 3V3 or 5V to mainboard.",
+      "pins": [
+        {
+          "number": "J1.2",
+          "name": "3V3",
+          "net": "A3V3",
+          "type": "OUT"
+        },
+        {
+          "number": "J1.1",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "J1.5",
+          "name": "GPIO3",
+          "net": "IR_OUT",
+          "type": "IN"
+        },
+        {
+          "number": "J3.11",
+          "name": "GPIO4",
+          "net": "UART_RX",
+          "type": "IN"
+        },
+        {
+          "number": "J3.10",
+          "name": "GPIO5",
+          "net": "LED_GPIO",
+          "type": "OUT"
+        },
+        {
+          "number": "J3.8",
+          "name": "GPIO7_TX",
+          "net": null,
+          "type": "OUT"
+        }
+      ]
+    },
+    {
+      "ref": "U1",
+      "sheet": "exp",
+      "value": "SN74LVC1G17DBVR",
+      "footprint_candidate": "SOT-23-5 on 0.95mm breakout",
+      "note": "Non-inverting Schmitt buffer; Ioff input partial power-down. Powered on the accessory side only.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "NC",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "net": "UART_A",
+          "type": "IN"
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "Y",
+          "net": "UART_RX",
+          "type": "OUT"
+        },
+        {
+          "number": "5",
+          "name": "VCC",
+          "net": "A3V3",
+          "type": "IN"
+        }
+      ]
+    },
+    {
+      "ref": "U2",
+      "sheet": "exp",
+      "value": "TSOP38438",
+      "footprint_candidate": "Vishay Minicast through-hole",
+      "note": "Output goes low on a received 38kHz burst. Verify pin 1 against manufacturer drawing.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "OUT",
+          "net": "IR_OUT",
+          "type": "OUT"
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "VS",
+          "net": "IR_SUPPLY",
+          "type": "IN"
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "sheet": "exp",
+      "value": "1k",
+      "footprint_candidate": "1/8W or 1/4W axial",
+      "note": "Series protection on log input, not a level converter.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "MB_TX",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "UART_A",
+          "type": "Passive"
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "sheet": "exp",
+      "value": "100k",
+      "footprint_candidate": "1/8W or 1/4W axial",
+      "note": "Local pulldown on A; prevents floating when mainboard off or cable unplugged. No pullup into unpowered mainboard.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "UART_A",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ]
+    },
+    {
+      "ref": "C1",
+      "sheet": "exp",
+      "value": "100nF",
+      "footprint_candidate": "Ceramic >=10V",
+      "note": "Local U1 VCC bypass close to pins 5 and 3.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "A3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "sheet": "exp",
+      "value": "100R",
+      "footprint_candidate": "1/8W or 1/4W axial",
+      "note": "Series filter resistor only for IR receiver.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "A3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "IR_SUPPLY",
+          "type": "Passive"
+        }
+      ]
+    },
+    {
+      "ref": "C2",
+      "sheet": "exp",
+      "value": "1uF",
+      "footprint_candidate": "Ceramic >=10V",
+      "note": "Local supply filter at U2 pins 2 and 3.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "IR_SUPPLY",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ]
+    },
+    {
+      "ref": "R4",
+      "sheet": "exp",
+      "value": "680R",
+      "footprint_candidate": "1/8W or 1/4W axial",
+      "note": "Limits current of external red indicator; GPIO5 high lights it.",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "LED_GPIO",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "LED_A",
+          "type": "Passive"
+        }
+      ]
+    },
+    {
+      "ref": "D1",
+      "sheet": "exp",
+      "value": "Red LED",
+      "footprint_candidate": "3 mm diffused",
+      "note": "Use A/K marks, not lead length alone.",
+      "pins": [
+        {
+          "number": "A",
+          "name": "Anode",
+          "net": "LED_A",
+          "type": "Passive"
+        },
+        {
+          "number": "K",
+          "name": "Cathode",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ]
+    }
+  ]
+}

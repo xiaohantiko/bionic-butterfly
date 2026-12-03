@@ -1,0 +1,148 @@
+Ref,Value,Sheet,Footprint_candidate,Engineering_note
+U1,STM32F411CEU6,core,UFQFPN-48 7x7mm + EP; EP mapping not yet bound,84MHz HSE/PLL design. Single VCAP1 requires 4.7uF. Pin numbering from ST DS10314. MB0.5 VACT_ADC replaces cell midpoint; 68k / 33k divider on actuator output.
+U2,LSM6DSOTR,sense,LGA-14L 2.5x3mm,"Primary 4-wire SPI, clock mode3, 5.25MHz initial clock. Auxiliary pins per DS12140."
+U3,TPS62163DSGR,power,WSON-8 DSG 2x2 mm; EP numbering to verify,Fixed 5 V variant: FB tied to GND. VOS senses after inductor.
+U4,LT1962EMS8-3.3#PBF,power,MSOP-8 MS8; replace old five-pin footprint,"Reverse-output protected per ADI. SENSE Kelvin to C4 positive. Unused BYP MUST float; optional bypass would connect to OUT, not GND. 100 mA total design budget, not 300 mA board rating. E grade guaranteed 0..125 C."
+J1,Protected 2S pack harness,isolate,Direct solder pads; geometry TBD,"1 protected P+, 2 insulated 10k NTC returned to P-, 3 protected P-. No raw cell connection; never use balance plug."
+C1,10uF 25V X7R TDK C3216X7R1E106K160AB,power,1206,"Exact candidate; effective capacitance at 8.4 V, temperature, tolerance and aging NOT yet closed."
+C2,22uF 25V X5R TDK C3216X5R1E226M160AB,power,1206,Exact candidate; effective C at 5.20 V and TPS62163 stability/transients NOT yet closed.
+L1,2.2uH Coilcraft XGL4020-222MEC,power,Coilcraft XGL4020 land pattern; 4x4mm body,DCR max 21.5mOhm; 25 C saturation 2.7/4.4/6.2 A for 10/20/30% L reduction. Dynamic current-limit overshoot and hot operation require validation.
+R1,10k 1%,power,0402,PG is advisory only; it can float high in some unpowered/fault states. Not sole actuator permit.
+C3,10uF 25V X7R TDK C3216X7R1E106K160AB,power,1206,"At U4 IN; effective C >=1uF at 5.20 V required, pending DC-bias qualification."
+C4,10uF 25V X7R TDK C3216X7R1E106K160AB,power,1206,"At U4 OUT/SENSE; effective C >=3.3uF, ESR <=3 ohm, no BYP. DC-bias qualification pending."
+R25,3.0k 1%,power,0603,Minimum-load provision. Included in total 100mA 3V3 output budget; not extra load outside that budget.
+TP1,Switched pack voltage,power,Direct solder pads; geometry TBD,
+TP2,5V test,power,Direct solder pads; geometry TBD,
+TP3,3V3 test,power,Direct solder pads; geometry TBD,
+TP4,GND test,power,Direct solder pads; geometry TBD,
+C5,100nF 10V X7R,core,0402,
+C6,100nF 10V X7R,core,0402,
+C7,100nF 10V X7R,core,0402,
+C8,4.7uF 10V X7R,core,0603,
+C9,4.7uF low ESR,core,0603,UFQFPN48 single-VCAP package requirement. Do not feed any load from VCAP1.
+R2,0R,core,0402,Analog feed link; assess supply filtering and placement.
+C10,100nF 10V X7R,core,0402,
+C11,1uF 10V X7R,core,0603,
+C12,100nF 10V X7R,core,0402,"VBAT bypass, not battery input."
+R3,10k,core,0402,
+C13,100nF 10V X7R,core,0402,
+R4,10k,core,0402,
+R24,10k,core,0402,
+JP1,BOOT0 service pads,core,Direct solder pads; geometry TBD,Open in normal operation; service access only.
+Y1,ECS-80-12-30-JGN-TR 8MHz CL12pF,core,ECS ECX-53 TWO pads; 5.0x3.2mm body,"ESR <=100ohm, C0<=5pF, drive <=100uW. Two interchangeable terminals; NO grounded case pads. PCB startup/frequency/drive qualification pending."
+R28,0R,core,0603,Crystal drive-tuning provision. Start with 0R; not proof that drive power is safe. Recheck startup margin after changes.
+C14,18pF C0G Murata GRM1885C1H180JA01D,core,0603,"50V +/-5%; assumes 3pF equivalent stray. Initial tuning value, not measured final load."
+C15,18pF C0G Murata GRM1885C1H180JA01D,core,0603,Crystal side of R28. Match C14 and tune after PCB layout.
+J2,SWD + reset,core,Direct solder pads; geometry TBD,3V3 is debugger target-voltage reference; do not inject a second supply.
+J3,Independent log UART,core,Direct solder pads; geometry TBD,3.3 V logic USB-UART only; power pin intentionally absent.
+C16,100nF 10V X7R,sense,0402,At U2 VDDIO.
+C17,100nF 10V X7R,sense,0402,At U2 VDD.
+R5,10k,sense,0402,
+J4,ELRS receiver - board view,sense,Direct solder pads; geometry TBD,"Board RX connects receiver TX; board TX connects receiver RX. 5 V is supply, UART is 3.3 V logic pending exact receiver revision check."
+R6,100R,sense,0402,
+R7,100R,sense,0402,
+C18,4.7uF 10V X7R,sense,0603,At receiver supply pads; validate WiFi/startup transients.
+R8,100k 0.1%,sense,0402,
+R9,33k 0.1%,sense,0402,
+C19,10nF 10V X7R,sense,0402,
+R10,68k 0.1%,sense,0402,Flight actuator-rail monitor; not a cell-midpoint connection.
+R11,33k 0.1%,sense,0402,
+C20,10nF 10V X7R,sense,0402,
+J5,Future feedback test pads,sense,Direct solder pads; geometry TBD,"GPIO/I2C resource reservation only: no selected feedback sensor, no pullups, no completed motor-position loop."
+U5,TPS22810DRVR,actuator,WSON-6 DRV 2x2 mm + EP,Supplied by switched BAT_RAW. MB0.4 sticky PWM interlock retained.
+U6,INA180A2IDBVR,actuator,SOT-23-5 DBV pinout A,Gain 50. Measurement only; reverse/regenerative current not quantified by this unidirectional circuit.
+U7,TXU0102DCUR,actuator,VSSOP-8 DCU; NOT DCT,"Both channels A to B. Active-high OE with R17 pulldown. Ioff/rail disconnect per TI, not a proof of full-system power sequencing or servo power-off isolation. OE also conditioned on ACT_V voltage and power enable. MB0.4: U19 Q drives OE; PA12 reads this same logic level."
+U10,LT3008ITS8#TRMPBF,actuator,TSOT-23-8 TS8; NOT DFN pin mapping,"Nominal 4.5 V PWM signal supply ONLY, from 2S BAT_RAW. 20mA silicon capacity is not servo power. Reverse-input/output protection applies to this IC, not whole board."
+R26,130k 0.1%,actuator,0603,Upper resistor; reference/tolerance/bias bounds in correction report.
+R27,20k 0.1%,actuator,0603,Lower resistor; nominal divider current 30uA; below 619k maximum allowed by LT3008.
+C29,10uF 25V X7R TDK C3216X7R1E106K160AB,actuator,1206,At U10 IN; effective C at 8.4 V pending.
+C30,10uF 25V X7R TDK C3216X7R1E106K160AB,actuator,1206,At U10 OUT; effective >=2.2uF and ESR<=3ohm per datasheet required; DC bias pending.
+TP5,PWM signal rail test,actuator,Direct solder pads; geometry TBD,Power measurement only; not actuator supply.
+J7,Left position servo,actuator,Direct solder pads; geometry TBD,Not a bare motor connection; connector pin order must be adapted to real servo.
+J8,Right position servo,actuator,Direct solder pads; geometry TBD,Not a bare motor connection.
+R12,47k,actuator,0402,
+C21,10nF 25V X7R,actuator,0402,Slew rate starting point for bench validation.
+C22,10uF 16V X7R,actuator,0805,
+C23,22uF 16V X5R,actuator,0805,"Capacitance is provisional, not a validated anti-brownout design."
+R13,100R pulse-rated TBD,actuator,0603,Check discharge current and pulse energy against total load capacitance.
+R14,10mOhm 1% >=0.25W,actuator,0805,Kelvin connections. 3 A gives 90mW nominal shunt dissipation; qualify pulse and thermal limits.
+C24,100nF 10V X7R,actuator,0402,At INA180.
+R15,1k,actuator,0402,
+C25,10nF 10V X7R,actuator,0402,
+R17,47k,actuator,0402,
+R18,470R 1%,actuator,0603,Limits signal short-to-GND current for stated rail range; not external overvoltage protection. Check edge and input current with actual servo.
+R19,470R 1%,actuator,0603,Same requirements as R18.
+R20,100k,actuator,0402,
+R21,100k,actuator,0402,
+C26,100nF 10V X7R,actuator,0402,At U7 VCCA.
+C27,100nF 10V X7R,actuator,0402,At U7 VCCB.
+R22,100k,actuator,0402,
+R23,100k,actuator,0402,
+J11,GCT USB4105-GF-A,usb,"GCT 16-contact top mount. Verify actual shell pads, mechanical support and ESD layout.",5V sink only. Socket-side VBUS goes independently to inhibit detector.
+R41,5.1k 1%,usb,0603,
+R42,5.1k 1%,usb,0603,
+C41,1uF 25V X7R,usb,0603,
+U11,TPS25200DRVR,usb,WSON-6 DRV + EP,"270k limit resistor. Inrush, transient clamp and reverse-current fault review pending."
+R43,270k 1%,usb,0603,
+R44,22k 1%,usb,0603,
+R45,10k 1%,usb,0603,
+C42,1uF 16V X7R,usb,0603,
+R46,47k 1%,usb,0603,
+TP41,USB protected input probe,usb,Probe pad,Protected USB supplies boost input and charge-status pullup.
+TP42,USB eFuse fault probe,usb,Probe pad,Active low while pull-up supply is present.
+U12,TPS3700DDCR,inhibit,"SOT-23-6 DDC, use DDC numbering",A qualifies powered servo output. B pulls USB_ABSENT low when socket VBUS is present.
+R47,68.1k 0.1%,inhibit,0603,
+R48,10k 0.1%,inhibit,0603,
+R49,127k 0.1%,inhibit,0603,
+R50,10k 0.1%,inhibit,0603,
+R51,10k,inhibit,0603,
+R52,10k,inhibit,0603,
+U13,TPS3808G33DBVR,inhibit,SOT-23-6 DBV,CT open gives nominal 20ms release delay. Separate from STM32 NRST.
+R53,10k,inhibit,0603,
+U14,SN74LVC1G57DBVR,inhibit,SOT-23-6 DBV,"With IN0 high, Y is Schmitt AND of IN1 and IN2; low clears latch."
+U15,SN74LVC1G74DCUR,inhibit,VSSOP-8 DCU,Q is pin 5. Only a new rising clock can arm after clear releases.
+U16,SN74LVC2G08DCUR,inhibit,VSSOP-8 DCU,Dedicated gate output drives existing U5 EN.
+U17,SN74LVC1G08DBVR,inhibit,SOT-23-5 DBV,Separate gated path for TXU0102 OE. Route ACT_RAIL_OK locally.
+U18,SN74LVC1G08DBVR,inhibit,SOT-23-5 DBV,Active low asynchronous clear of U19 when ACT_RAIL_OK or output permission falls.
+R54,10k,inhibit,0603,Default low on MCU reset.
+R55,10k,inhibit,0603,Default low on MCU reset.
+R56,10k,inhibit,0603,Default low on MCU reset.
+R57,10k,inhibit,0603,Default low on MCU reset.
+C43,100nF 16V X7R,inhibit,0402,One bypass close to U12.
+C44,100nF 16V X7R,inhibit,0402,One bypass close to U13.
+C45,100nF 16V X7R,inhibit,0402,One bypass close to U14.
+C46,100nF 16V X7R,inhibit,0402,One bypass close to U15.
+C47,100nF 16V X7R,inhibit,0402,One bypass close to U16.
+C48,100nF 16V X7R,inhibit,0402,One bypass close to U17.
+C49,100nF 16V X7R,inhibit,0402,One bypass close to U18.
+U19,SN74LVC1G74DCUR,inhibit,VSSOP-8 DCU,Sticky PWM permit. Active-low clear wins. No re-enable on power-good return until a new clock edge.
+R58,10k,inhibit,0603,Default secondary clock low during MCU reset.
+C50,100nF 16V X7R,inhibit,0402,U19 local bypass.
+Q1,AO3401A,isolate,SOT-23,P-channel pack high side; drain-to-source body diode points from switched rail to pack. Never drive BAT_RAW externally.
+Q2,BSS138LT1G,isolate,SOT-23,Pulls Q1 gate low only when physical run switch is closed and VBUS absent.
+Q3,BSS138LT1G,isolate,SOT-23,Raw socket VBUS overrides the manual switch independent of the MCU and downstream USB eFuse.
+R59,10k 1%,isolate,0603,
+R60,22k 1%,isolate,0603,
+JP2,RUN switch harness,isolate,Direct solder pads,"External maintained SPST control switch: open OFF, closed FLIGHT. No motor current flows in this switch."
+R61,100k 1%,isolate,0603,
+R62,10k 1%,isolate,0603,
+R63,100k 1%,isolate,0603,
+U20,TPS61040DBVR,charge,SOT-23-5 DBV,DBV boost converter; EN follows protected USB.
+L2,10uH Coilcraft XFL3012-103MEC,charge,Coilcraft XFL3012 3.2x3.2,
+D1,B130-13-F,charge,SMA DO-214AC,Cathode stripe/pad 1 at boost output.
+R64,67.3k 0.1%,charge,0603,
+R65,10k 0.1%,charge,0603,
+C51,4.7uF 16V X7R,charge,0805,
+C52,10uF 25V X7R TDK C3216X7R1E106K160AB,charge,1206,
+C53,10pF C0G,charge,0603,
+U21,LTC4079EDD#PBF,charge,DD DFN-10 3x3 P0.5 EP11,Timed CC/CV to protected P+ only; exposed pad is sole ground. No internal cell balancing.
+R66,64.9k 1%,charge,0603,
+R67,10k 1%,charge,0603,
+R68,9.09k 1%,charge,0603,
+R69,10.0k 0.1%,charge,0603,
+R70,1.00k 0.1%,charge,0603,Series floor stops a shorted harness from disabling the LTC4079 NTC function.
+R71,1.50M 0.1%,charge,0603,
+R72,249k 0.1%,charge,0603,
+R73,100k 1%,charge,0603,
+C54,100nF 5% C0G,charge,0805,18.2 nF/hour; allow verified low leakage and DC tolerance. Timer mode retains bad-battery timeout.
+TP60,Charge activity probe,charge,Probe pad,"Open-drain charge activity, not a full/protected indicator."

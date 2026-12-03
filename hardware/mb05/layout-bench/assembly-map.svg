@@ -1,0 +1,458 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="720" viewBox="0 0 780 720"><rect width="780" height="720" rx="8" fill="#f5f8fa"/><g font-family="Arial, PingFang SC, sans-serif"><text x="35" y="36" fill="#162f45" font-size="24">MB0.5 完整台架板 · 器件顶视图</text><text x="35" y="61" fill="#435869" font-size="15">70 × 56 mm　|　六层　|　147 位号　|　赵栩晗</text><rect x="35" y="90" width="700.0" height="560.0" rx="2" fill="#fff" stroke="#234a5f" stroke-width="2"/>
+<g><title>C52 · 10uF 25V X7R TDK C3216X7R1E106K160AB</title><rect x="127.00" y="413.50" width="46.00" height="23.00" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="150.00" y="427.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C52</text>
+</g>
+<g><title>TP2 · 5V test</title><rect x="163.55" y="276.55" width="12.90" height="16.90" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="170.00" y="287.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">TP2</text>
+</g>
+<g><title>R63 · 100k 1%</title><rect x="355.20" y="372.70" width="29.60" height="14.60" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="370.00" y="382.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R63</text>
+</g>
+<g><title>C13 · 100nF 10V X7R</title><rect x="370.90" y="190.40" width="18.20" height="9.20" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="380.00" y="197.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C13</text>
+</g>
+<g><title>Q3 · BSS138LT1G</title><rect x="295.80" y="398.00" width="38.40" height="34.00" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="315.00" y="417.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">Q3</text>
+</g>
+<g><title>C22 · 10uF 16V X7R</title><rect x="583.00" y="280.20" width="34.00" height="19.60" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="600.00" y="292.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C22</text>
+</g>
+<g><title>TP4 · GND test</title><rect x="193.55" y="196.55" width="12.90" height="16.90" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="200.00" y="207.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">TP4</text>
+</g>
+<g><title>C20 · 10nF 10V X7R</title><rect x="440.90" y="175.40" width="18.20" height="9.20" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="450.00" y="182.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C20</text>
+</g>
+<g><title>C14 · 18pF C0G Murata GRM1885C1H180JA01D</title><rect x="275.20" y="227.70" width="29.60" height="14.60" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="290.00" y="237.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C14</text>
+</g>
+<g><title>R43 · 270k 1%</title><rect x="220.20" y="467.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="235.00" y="477.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R43</text>
+</g>
+<g><title>C23 · 22uF 16V X5R</title><rect x="583.00" y="345.20" width="34.00" height="19.60" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="600.00" y="357.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C23</text>
+</g>
+<g><title>R17 · 47k</title><rect x="680.70" y="255.30" width="18.60" height="9.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="690.00" y="262.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R17</text>
+</g>
+<g><title>R25 · 3.0k 1%</title><rect x="160.20" y="247.70" width="29.60" height="14.60" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="175.00" y="257.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R25</text>
+</g>
+<g><title>C41 · 1uF 25V X7R</title><rect x="160.20" y="537.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="175.00" y="547.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C41</text>
+</g>
+<g><title>R62 · 10k 1%</title><rect x="345.20" y="402.70" width="29.60" height="14.60" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="360.00" y="412.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R62</text>
+</g>
+<g><title>R11 · 33k 0.1%</title><rect x="470.70" y="330.30" width="18.60" height="9.40" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="480.00" y="337.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R11</text>
+</g>
+<g><title>R23 · 100k</title><rect x="680.70" y="235.30" width="18.60" height="9.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="690.00" y="242.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R23</text>
+</g>
+<g><title>J3 · Independent log UART</title><rect x="380.55" y="331.55" width="38.90" height="16.90" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="400.00" y="342.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">J3</text>
+</g>
+<g><title>C19 · 10nF 10V X7R</title><rect x="470.90" y="190.40" width="18.20" height="9.20" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="480.00" y="197.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C19</text>
+</g>
+<g><title>C6 · 100nF 10V X7R</title><rect x="315.90" y="230.40" width="18.20" height="9.20" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="325.00" y="237.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C6</text>
+</g>
+<g><title>C49 · 100nF 16V X7R</title><rect x="560.90" y="615.40" width="18.20" height="9.20" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="570.00" y="622.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C49</text>
+</g>
+<g><title>R59 · 10k 1%</title><rect x="325.20" y="342.70" width="29.60" height="14.60" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="340.00" y="352.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R59</text>
+</g>
+<g><title>R12 · 47k</title><rect x="550.70" y="340.30" width="18.60" height="9.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="560.00" y="347.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R12</text>
+</g>
+<g><title>L2 · 10uH Coilcraft XFL3012-103MEC</title><rect x="100.65" y="313.55" width="34.70" height="33.40" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="118.00" y="332.58" fill="white" font-weight="bold" text-anchor="middle" font-size="7">L2</text>
+</g>
+<g><title>U1 · STM32F411CEU6</title><rect x="375.50" y="234.70" width="82.60" height="82.60" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="416.80" y="279.33" fill="white" font-weight="bold" text-anchor="middle" font-size="10">U1</text>
+<text x="416.80" y="289.50" fill="white" text-anchor="middle" font-size="8">主控</text>
+</g>
+<g><title>R1 · 10k 1%</title><rect x="220.70" y="200.30" width="18.60" height="9.40" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="230.00" y="207.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R1</text>
+</g>
+<g><title>C16 · 100nF 10V X7R</title><rect x="500.90" y="210.40" width="18.20" height="9.20" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="510.00" y="217.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C16</text>
+</g>
+<g><title>Y1 · ECS-80-12-30-JGN-TR 8MHz CL12pF</title><rect x="261.30" y="179.50" width="62.00" height="38.00" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="292.30" y="200.83" fill="white" font-weight="bold" text-anchor="middle" font-size="7">Y1</text>
+</g>
+<g><title>U17 · SN74LVC1G08DBVR</title><rect x="625.38" y="476.00" width="41.00" height="34.00" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="645.88" y="495.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U17</text>
+</g>
+<g><title>R53 · 10k</title><rect x="500.20" y="562.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="515.00" y="572.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R53</text>
+</g>
+<g><title>R45 · 10k 1%</title><rect x="220.20" y="492.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="235.00" y="502.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R45</text>
+</g>
+<g><title>C25 · 10nF 10V X7R</title><rect x="700.90" y="305.40" width="18.20" height="9.20" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="710.00" y="312.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C25</text>
+</g>
+<g><title>R49 · 127k 0.1%</title><rect x="500.20" y="452.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="515.00" y="462.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R49</text>
+</g>
+<g><title>J4 · ELRS receiver - board view</title><rect x="407.45" y="112.55" width="51.90" height="16.90" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="433.40" y="124.33" fill="white" font-weight="bold" text-anchor="middle" font-size="10">J4</text>
+<text x="433.40" y="134.50" fill="white" text-anchor="middle" font-size="8">遥控</text>
+</g>
+<g><title>C4 · 10uF 25V X7R TDK C3216X7R1E106K160AB</title><rect x="202.00" y="223.50" width="46.00" height="23.00" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="225.00" y="237.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C4</text>
+</g>
+<g><title>R57 · 10k</title><rect x="460.20" y="562.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="475.00" y="572.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R57</text>
+</g>
+<g><title>C51 · 4.7uF 16V X7R</title><rect x="133.00" y="450.20" width="34.00" height="19.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="150.00" y="462.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C51</text>
+</g>
+<g><title>J7 · Left position servo</title><rect x="539.75" y="109.30" width="52.90" height="23.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="566.20" y="124.33" fill="white" font-weight="bold" text-anchor="middle" font-size="10">J7</text>
+<text x="566.20" y="134.50" fill="white" text-anchor="middle" font-size="8">左舵机</text>
+</g>
+<g><title>R20 · 100k</title><rect x="565.70" y="210.30" width="18.60" height="9.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="575.00" y="217.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R20</text>
+</g>
+<g><title>C44 · 100nF 16V X7R</title><rect x="385.90" y="425.40" width="18.20" height="9.20" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="395.00" y="432.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C44</text>
+</g>
+<g><title>U15 · SN74LVC1G74DCUR</title><rect x="485.30" y="527.00" width="45.60" height="25.00" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="508.10" y="541.83" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U15</text>
+</g>
+<g><title>C29 · 10uF 25V X7R TDK C3216X7R1E106K160AB</title><rect x="657.00" y="333.50" width="46.00" height="23.00" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="680.00" y="347.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C29</text>
+</g>
+<g><title>R21 · 100k</title><rect x="630.70" y="370.30" width="18.60" height="9.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="640.00" y="377.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R21</text>
+</g>
+<g><title>C45 · 100nF 16V X7R</title><rect x="430.90" y="440.40" width="18.20" height="9.20" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="440.00" y="447.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C45</text>
+</g>
+<g><title>R41 · 5.1k 1%</title><rect x="140.20" y="482.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="155.00" y="492.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R41</text>
+</g>
+<g><title>R67 · 10k 1%</title><rect x="45.20" y="412.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="60.00" y="422.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R67</text>
+</g>
+<g><title>C21 · 10nF 25V X7R</title><rect x="550.90" y="360.40" width="18.20" height="9.20" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="560.00" y="367.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C21</text>
+</g>
+<g><title>R52 · 10k</title><rect x="445.20" y="507.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="460.00" y="517.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R52</text>
+</g>
+<g><title>U20 · TPS61040DBVR</title><rect x="97.50" y="367.50" width="41.00" height="34.00" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="118.00" y="387.83" fill="white" font-weight="bold" text-anchor="middle" font-size="10">U20</text>
+<text x="118.00" y="398.00" fill="white" text-anchor="middle" font-size="8">升压</text>
+</g>
+<g><title>C1 · 10uF 25V X7R TDK C3216X7R1E106K160AB</title><rect x="62.00" y="263.50" width="46.00" height="23.00" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="85.00" y="277.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C1</text>
+</g>
+<g><title>TP42 · USB eFuse fault probe</title><rect x="238.55" y="521.55" width="12.90" height="16.90" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="245.00" y="532.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">TP42</text>
+</g>
+<g><title>U5 · TPS22810DRVR</title><rect x="586.10" y="310.00" width="26.60" height="25.00" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="599.40" y="324.83" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U5</text>
+</g>
+<g><title>J8 · Right position servo</title><rect x="647.65" y="109.30" width="52.90" height="23.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="674.10" y="124.33" fill="white" font-weight="bold" text-anchor="middle" font-size="10">J8</text>
+<text x="674.10" y="134.50" fill="white" text-anchor="middle" font-size="8">右舵机</text>
+</g>
+<g><title>R73 · 100k 1%</title><rect x="90.20" y="512.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="105.00" y="522.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R73</text>
+</g>
+<g><title>C26 · 100nF 10V X7R</title><rect x="590.90" y="185.40" width="18.20" height="9.20" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="600.00" y="192.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C26</text>
+</g>
+<g><title>R71 · 1.50M 0.1%</title><rect x="50.20" y="462.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="65.00" y="472.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R71</text>
+</g>
+<g><title>U6 · INA180A2IDBVR</title><rect x="648.62" y="274.50" width="41.00" height="34.00" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="669.12" y="293.83" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U6</text>
+</g>
+<g><title>U18 · SN74LVC1G08DBVR</title><rect x="549.02" y="569.00" width="41.00" height="34.00" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="569.52" y="588.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U18</text>
+</g>
+<g><title>R69 · 10.0k 0.1%</title><rect x="55.20" y="362.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="70.00" y="372.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R69</text>
+</g>
+<g><title>U10 · LT3008ITS8#TRMPBF</title><rect x="661.90" y="367.50" width="41.00" height="34.00" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="682.40" y="386.83" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U10</text>
+</g>
+<g><title>R19 · 470R 1%</title><rect x="535.20" y="257.70" width="29.60" height="14.60" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="550.00" y="267.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R19</text>
+</g>
+<g><title>U11 · TPS25200DRVR</title><rect x="179.40" y="449.50" width="26.60" height="25.00" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="192.70" y="464.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U11</text>
+</g>
+<g><title>TP5 · PWM signal rail test</title><rect x="623.55" y="311.55" width="12.90" height="16.90" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="630.00" y="322.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">TP5</text>
+</g>
+<g><title>R5 · 10k</title><rect x="470.70" y="210.30" width="18.60" height="9.40" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="480.00" y="217.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R5</text>
+</g>
+<g><title>R60 · 22k 1%</title><rect x="270.20" y="442.70" width="29.60" height="14.60" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="285.00" y="452.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R60</text>
+</g>
+<g><title>TP60 · Charge activity probe</title><rect x="148.55" y="386.55" width="12.90" height="16.90" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="155.00" y="397.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">TP60</text>
+</g>
+<g><title>R65 · 10k 0.1%</title><rect x="90.20" y="462.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="105.00" y="472.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R65</text>
+</g>
+<g><title>JP1 · BOOT0 service pads</title><rect x="337.05" y="281.55" width="25.90" height="16.90" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="350.00" y="292.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">JP1</text>
+</g>
+<g><title>R48 · 10k 0.1%</title><rect x="500.20" y="477.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="515.00" y="487.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R48</text>
+</g>
+<g><title>D1 · B130-13-F</title><rect x="161.02" y="340.65" width="70.00" height="35.00" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="196.02" y="360.48" fill="white" font-weight="bold" text-anchor="middle" font-size="7">D1</text>
+</g>
+<g><title>L1 · 2.2uH Coilcraft XGL4020-222MEC</title><rect x="110.60" y="186.90" width="48.00" height="48.00" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="134.60" y="213.23" fill="white" font-weight="bold" text-anchor="middle" font-size="7">L1</text>
+</g>
+<g><title>C10 · 100nF 10V X7R</title><rect x="405.90" y="185.40" width="18.20" height="9.20" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="415.00" y="192.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C10</text>
+</g>
+<g><title>R28 · 0R</title><rect x="335.20" y="252.70" width="29.60" height="14.60" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="350.00" y="262.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R28</text>
+</g>
+<g><title>U3 · TPS62163DSGR</title><rect x="118.60" y="263.50" width="32.00" height="25.00" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="134.60" y="279.33" fill="white" font-weight="bold" text-anchor="middle" font-size="10">U3</text>
+<text x="134.60" y="289.50" fill="white" text-anchor="middle" font-size="8">5 V</text>
+</g>
+<g><title>R7 · 100R</title><rect x="440.70" y="195.30" width="18.60" height="9.40" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="450.00" y="202.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R7</text>
+</g>
+<g><title>R22 · 100k</title><rect x="600.70" y="375.30" width="18.60" height="9.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="610.00" y="382.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R22</text>
+</g>
+<g><title>C2 · 22uF 25V X5R TDK C3216X5R1E226M160AB</title><rect x="147.00" y="303.50" width="46.00" height="23.00" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="170.00" y="317.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C2</text>
+</g>
+<g><title>U4 · LT1962EMS8-3.3#PBF</title><rect x="202.40" y="258.50" width="63.60" height="35.00" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="234.20" y="279.33" fill="white" font-weight="bold" text-anchor="middle" font-size="10">U4</text>
+<text x="234.20" y="289.50" fill="white" text-anchor="middle" font-size="8">3.3 V</text>
+</g>
+<g><title>C12 · 100nF 10V X7R</title><rect x="305.90" y="285.40" width="18.20" height="9.20" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="315.00" y="292.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C12</text>
+</g>
+<g><title>R68 · 9.09k 1%</title><rect x="90.20" y="487.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="105.00" y="497.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R68</text>
+</g>
+<g><title>R47 · 68.1k 0.1%</title><rect x="500.20" y="502.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="515.00" y="512.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R47</text>
+</g>
+<g><title>R55 · 10k</title><rect x="540.20" y="442.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="555.00" y="452.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R55</text>
+</g>
+<g><title>Q1 · AO3401A</title><rect x="273.10" y="305.50" width="38.40" height="34.00" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="292.30" y="325.83" fill="white" font-weight="bold" text-anchor="middle" font-size="10">Q1</text>
+<text x="292.30" y="336.00" fill="white" text-anchor="middle" font-size="8">供电</text>
+</g>
+<g><title>U13 · TPS3808G33DBVR</title><rect x="376.38" y="445.00" width="41.00" height="34.00" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="396.88" y="464.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U13</text>
+</g>
+<g><title>R56 · 10k</title><rect x="500.20" y="427.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="515.00" y="437.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R56</text>
+</g>
+<g><title>R66 · 64.9k 1%</title><rect x="55.20" y="387.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="70.00" y="397.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R66</text>
+</g>
+<g><title>C9 · 4.7uF low ESR</title><rect x="430.20" y="327.70" width="29.60" height="14.60" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="445.00" y="337.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C9</text>
+</g>
+<g><title>R51 · 10k</title><rect x="545.20" y="532.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="560.00" y="542.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R51</text>
+</g>
+<g><title>JP2 · RUN switch harness</title><rect x="317.05" y="371.55" width="25.90" height="16.90" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="330.00" y="382.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">JP2</text>
+</g>
+<g><title>R44 · 22k 1%</title><rect x="130.20" y="507.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="145.00" y="517.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R44</text>
+</g>
+<g><title>R2 · 0R</title><rect x="345.70" y="230.30" width="18.60" height="9.40" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="355.00" y="237.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R2</text>
+</g>
+<g><title>J1 · Protected 2S pack harness</title><rect x="141.35" y="112.40" width="52.90" height="23.40" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="167.80" y="127.43" fill="white" font-weight="bold" text-anchor="middle" font-size="10">J1</text>
+<text x="167.80" y="137.60" fill="white" text-anchor="middle" font-size="8">电池</text>
+</g>
+<g><title>R26 · 130k 0.1%</title><rect x="635.20" y="217.70" width="29.60" height="14.60" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="650.00" y="227.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R26</text>
+</g>
+<g><title>C5 · 100nF 10V X7R</title><rect x="340.90" y="210.40" width="18.20" height="9.20" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="350.00" y="217.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C5</text>
+</g>
+<g><title>C54 · 100nF 5% C0G</title><rect x="183.00" y="405.20" width="34.00" height="19.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="200.00" y="417.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C54</text>
+</g>
+<g><title>R6 · 100R</title><rect x="510.70" y="300.30" width="18.60" height="9.40" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="520.00" y="307.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R6</text>
+</g>
+<g><title>R64 · 67.3k 0.1%</title><rect x="85.20" y="437.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="100.00" y="447.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R64</text>
+</g>
+<g><title>R3 · 10k</title><rect x="370.70" y="210.30" width="18.60" height="9.40" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="380.00" y="217.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R3</text>
+</g>
+<g><title>C30 · 10uF 25V X7R TDK C3216X7R1E106K160AB</title><rect x="657.00" y="413.50" width="46.00" height="23.00" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="680.00" y="427.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C30</text>
+</g>
+<g><title>Q2 · BSS138LT1G</title><rect x="265.80" y="353.00" width="38.40" height="34.00" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="285.00" y="372.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">Q2</text>
+</g>
+<g><title>C50 · 100nF 16V X7R</title><rect x="640.90" y="595.40" width="18.20" height="9.20" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="650.00" y="602.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C50</text>
+</g>
+<g><title>C7 · 100nF 10V X7R</title><rect x="305.90" y="265.40" width="18.20" height="9.20" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="315.00" y="272.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C7</text>
+</g>
+<g><title>R15 · 1k</title><rect x="545.70" y="235.30" width="18.60" height="9.40" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="555.00" y="242.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R15</text>
+</g>
+<g><title>U12 · TPS3700DDCR</title><rect x="313.30" y="476.00" width="41.00" height="34.00" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="333.80" y="495.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U12</text>
+</g>
+<g><title>R61 · 100k 1%</title><rect x="310.20" y="442.70" width="29.60" height="14.60" rx="1.4" fill="#3a9094" fill-opacity=".85"/>
+<text x="325.00" y="452.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R61</text>
+</g>
+<g><title>R58 · 10k</title><rect x="460.20" y="432.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="475.00" y="442.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R58</text>
+</g>
+<g><title>C8 · 4.7uF 10V X7R</title><rect x="400.20" y="207.70" width="29.60" height="14.60" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="415.00" y="217.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C8</text>
+</g>
+<g><title>C47 · 100nF 16V X7R</title><rect x="580.90" y="475.40" width="18.20" height="9.20" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="590.00" y="482.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C47</text>
+</g>
+<g><title>R72 · 249k 0.1%</title><rect x="60.20" y="337.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="75.00" y="347.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R72</text>
+</g>
+<g><title>U16 · SN74LVC2G08DCUR</title><rect x="551.70" y="496.00" width="45.60" height="25.00" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="574.50" y="510.83" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U16</text>
+</g>
+<g><title>C53 · 10pF C0G</title><rect x="85.20" y="412.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="100.00" y="422.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C53</text>
+</g>
+<g><title>C24 · 100nF 10V X7R</title><rect x="700.90" y="285.40" width="18.20" height="9.20" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="710.00" y="292.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C24</text>
+</g>
+<g><title>R8 · 100k 0.1%</title><rect x="500.70" y="330.30" width="18.60" height="9.40" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="510.00" y="337.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R8</text>
+</g>
+<g><title>R42 · 5.1k 1%</title><rect x="170.20" y="512.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="185.00" y="522.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R42</text>
+</g>
+<g><title>R4 · 10k</title><rect x="430.70" y="355.30" width="18.60" height="9.40" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="440.00" y="362.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R4</text>
+</g>
+<g><title>U2 · LSM6DSOTR</title><rect x="490.60" y="230.00" width="35.00" height="30.00" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="508.10" y="248.33" fill="white" font-weight="bold" text-anchor="middle" font-size="10">U2</text>
+<text x="508.10" y="258.50" fill="white" text-anchor="middle" font-size="8">IMU</text>
+</g>
+<g><title>C46 · 100nF 16V X7R</title><rect x="500.90" y="590.40" width="18.20" height="9.20" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="510.00" y="597.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C46</text>
+</g>
+<g><title>C27 · 100nF 10V X7R</title><rect x="560.90" y="190.40" width="18.20" height="9.20" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="570.00" y="197.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C27</text>
+</g>
+<g><title>U14 · SN74LVC1G57DBVR</title><rect x="437.80" y="460.50" width="41.00" height="34.00" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="458.30" y="479.83" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U14</text>
+</g>
+<g><title>C3 · 10uF 25V X7R TDK C3216X7R1E106K160AB</title><rect x="212.00" y="303.50" width="46.00" height="23.00" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="235.00" y="317.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C3</text>
+</g>
+<g><title>TP3 · 3V3 test</title><rect x="168.55" y="186.55" width="12.90" height="16.90" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="175.00" y="197.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">TP3</text>
+</g>
+<g><title>TP41 · USB protected input probe</title><rect x="213.55" y="521.55" width="12.90" height="16.90" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="220.00" y="532.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">TP41</text>
+</g>
+<g><title>J5 · Future feedback test pads</title><rect x="470.55" y="271.55" width="38.90" height="16.90" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="490.00" y="282.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">J5</text>
+</g>
+<g><title>R50 · 10k 0.1%</title><rect x="540.20" y="467.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="555.00" y="477.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R50</text>
+</g>
+<g><title>TP1 · Switched pack voltage</title><rect x="168.55" y="216.55" width="12.90" height="16.90" rx="1.4" fill="#4d8daa" fill-opacity=".85"/>
+<text x="175.00" y="227.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">TP1</text>
+</g>
+<g><title>R10 · 68k 0.1%</title><rect x="440.70" y="215.30" width="18.60" height="9.40" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="450.00" y="222.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R10</text>
+</g>
+<g><title>R46 · 47k 1%</title><rect x="220.20" y="442.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="235.00" y="452.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R46</text>
+</g>
+<g><title>C17 · 100nF 10V X7R</title><rect x="530.90" y="210.40" width="18.20" height="9.20" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="540.00" y="217.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C17</text>
+</g>
+<g><title>R18 · 470R 1%</title><rect x="545.20" y="312.70" width="29.60" height="14.60" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="560.00" y="322.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R18</text>
+</g>
+<g><title>U19 · SN74LVC1G74DCUR</title><rect x="626.40" y="558.00" width="45.60" height="25.00" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="649.20" y="573.83" fill="white" font-weight="bold" text-anchor="middle" font-size="10">U19</text>
+<text x="649.20" y="584.00" fill="white" text-anchor="middle" font-size="8">PWM许可</text>
+</g>
+<g><title>J2 · SWD + reset</title><rect x="284.75" y="120.30" width="64.90" height="16.90" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="317.20" y="131.08" fill="white" font-weight="bold" text-anchor="middle" font-size="7">J2</text>
+</g>
+<g><title>C48 · 100nF 16V X7R</title><rect x="635.90" y="520.40" width="18.20" height="9.20" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="645.00" y="527.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C48</text>
+</g>
+<g><title>J11 · GCT USB4105-GF-A</title><rect x="121.80" y="565.65" width="106.40" height="89.40" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="175.00" y="616.58" fill="white" font-weight="bold" text-anchor="middle" font-size="10">J11</text>
+<text x="175.00" y="626.75" fill="white" text-anchor="middle" font-size="8">USB-C</text>
+</g>
+<g><title>U21 · LTC4079EDD#PBF</title><rect x="242.78" y="398.00" width="42.60" height="35.00" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="264.08" y="418.83" fill="white" font-weight="bold" text-anchor="middle" font-size="10">U21</text>
+<text x="264.08" y="429.00" fill="white" text-anchor="middle" font-size="8">充电</text>
+</g>
+<g><title>C18 · 4.7uF 10V X7R</title><rect x="470.20" y="302.70" width="29.60" height="14.60" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="485.00" y="312.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C18</text>
+</g>
+<g><title>R24 · 10k</title><rect x="395.70" y="360.30" width="18.60" height="9.40" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="405.00" y="367.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R24</text>
+</g>
+<g><title>R27 · 20k 0.1%</title><rect x="595.20" y="207.70" width="29.60" height="14.60" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="610.00" y="217.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R27</text>
+</g>
+<g><title>R14 · 10mOhm 1% &gt;=0.25W</title><rect x="633.20" y="245.50" width="33.60" height="19.00" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="650.00" y="258.33" fill="white" font-weight="bold" text-anchor="middle" font-size="10">R14</text>
+<text x="650.00" y="268.50" fill="white" text-anchor="middle" font-size="8">分流</text>
+</g>
+<g><title>R13 · 100R pulse-rated TBD</title><rect x="540.20" y="282.70" width="29.60" height="14.60" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="555.00" y="292.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R13</text>
+</g>
+<g><title>R70 · 1.00k 0.1%</title><rect x="45.20" y="437.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="60.00" y="447.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R70</text>
+</g>
+<g><title>R9 · 33k 0.1%</title><rect x="470.70" y="350.30" width="18.60" height="9.40" rx="1.4" fill="#95667c" fill-opacity=".85"/>
+<text x="480.00" y="357.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R9</text>
+</g>
+<g><title>U7 · TXU0102DCUR</title><rect x="576.60" y="232.50" width="45.60" height="25.00" rx="1.4" fill="#d57a42" fill-opacity=".85"/>
+<text x="599.40" y="247.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">U7</text>
+</g>
+<g><title>C43 · 100nF 16V X7R</title><rect x="325.90" y="520.40" width="18.20" height="9.20" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="335.00" y="527.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C43</text>
+</g>
+<g><title>R54 · 10k</title><rect x="445.20" y="532.70" width="29.60" height="14.60" rx="1.4" fill="#957458" fill-opacity=".85"/>
+<text x="460.00" y="542.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">R54</text>
+</g>
+<g><title>C11 · 1uF 10V X7R</title><rect x="335.20" y="312.70" width="29.60" height="14.60" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="350.00" y="322.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C11</text>
+</g>
+<g><title>C15 · 18pF C0G Murata GRM1885C1H180JA01D</title><rect x="275.20" y="152.70" width="29.60" height="14.60" rx="1.4" fill="#5674bc" fill-opacity=".85"/>
+<text x="290.00" y="162.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C15</text>
+</g>
+<g><title>C42 · 1uF 16V X7R</title><rect x="180.20" y="487.70" width="29.60" height="14.60" rx="1.4" fill="#4b9580" fill-opacity=".85"/>
+<text x="195.00" y="497.33" fill="white" font-weight="bold" text-anchor="middle" font-size="7">C42</text>
+</g>
+<text x="35" y="686" fill="#435869" font-size="14">色块为器件封装庭院，透明边缘不代表板材裁切；实物待测试。</text>
+</g></svg>

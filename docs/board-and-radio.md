@@ -9,3 +9,5 @@
 | 铜线、焊盘、过孔 | 铜线接通同一网络；焊盘用来焊零件或导线；过孔能把不同层连接起来。 |
 
 无线功能也可以分工：一个 [ESP32-C3 开发板](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html)可以用蓝牙 LE 或 Wi-Fi 显示台架状态；[38 kHz 红外接收头](https://www.vishay.com/docs/82491/tsop382.pdf)配合匹配协议的遥控器可以控制本地指示灯。若把串口做成从主控到显示器的单向连接，来自手机或红外遥控器的操作就不会写入飞行控制通道。2.4 GHz 无线设备与主遥控器同时使用时的实际接收距离仍需测试。
+
+要让红外按键试动舵机，采用单独的台架配置。断开无线扩展和 J4 接收机，用专用固件及维修跳线，让接收头把匹配的指令送进 J3.2。两侧舵机可做一次约一秒的小行程往返。遥控器需要能按住键重复发送完整 NEC 帧。接线、编码和测试数据见[台架红外试动](../hardware/mb05/extensions/ir-motion/README.md)。

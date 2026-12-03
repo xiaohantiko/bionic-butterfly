@@ -1,0 +1,347 @@
+[
+  [
+    "LAYER",
+    "[\"LAYER\",1]",
+    {
+      "layerType": "TOP",
+      "layerName": "Top Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#ff0000",
+      "activateTransparency": 1,
+      "inactiveColor": "#7f0000",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",2]",
+    {
+      "layerType": "BOTTOM",
+      "layerName": "Bottom Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#0000ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#00007f",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",3]",
+    {
+      "layerType": "TOP_SILK",
+      "layerName": "Top Silkscreen Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#ffcc00",
+      "activateTransparency": 1,
+      "inactiveColor": "#7f6600",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",4]",
+    {
+      "layerType": "BOT_SILK",
+      "layerName": "Bottom Silkscreen Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#66cc33",
+      "activateTransparency": 1,
+      "inactiveColor": "#336619",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",5]",
+    {
+      "layerType": "TOP_SOLDER_MASK",
+      "layerName": "Top Solder Mask Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#800080",
+      "activateTransparency": 1,
+      "inactiveColor": "#400040",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",6]",
+    {
+      "layerType": "BOT_SOLDER_MASK",
+      "layerName": "Bottom Solder Mask Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#aa00ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#55007f",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",7]",
+    {
+      "layerType": "TOP_PASTE_MASK",
+      "layerName": "Top Paste Mask Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#808080",
+      "activateTransparency": 1,
+      "inactiveColor": "#404040",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",8]",
+    {
+      "layerType": "BOT_PASTE_MASK",
+      "layerName": "Bottom Paste Mask Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#800000",
+      "activateTransparency": 1,
+      "inactiveColor": "#400000",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",9]",
+    {
+      "layerType": "TOP_ASSEMBLY",
+      "layerName": "Top Assembly Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#33cc99",
+      "activateTransparency": 1,
+      "inactiveColor": "#19664c",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",10]",
+    {
+      "layerType": "BOT_ASSEMBLY",
+      "layerName": "Bottom Assembly Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#5555ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#2a2a7f",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",11]",
+    {
+      "layerType": "OUTLINE",
+      "layerName": "Board Outline Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#ff00ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#7f007f",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",12]",
+    {
+      "layerType": "MULTI",
+      "layerName": "Multi-Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#c0c0c0",
+      "activateTransparency": 1,
+      "inactiveColor": "#606060",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",13]",
+    {
+      "layerType": "DOCUMENT",
+      "layerName": "Document Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#ffffff",
+      "activateTransparency": 1,
+      "inactiveColor": "#7f7f7f",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",14]",
+    {
+      "layerType": "MECHANICAL",
+      "layerName": "Mechanical Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#f022f0",
+      "activateTransparency": 1,
+      "inactiveColor": "#781178",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",15]",
+    {
+      "layerType": "SIGNAL",
+      "layerName": "Inner1",
+      "use": false,
+      "show": false,
+      "locked": false,
+      "activeColor": "#999966",
+      "activateTransparency": 1,
+      "inactiveColor": "#4c4c33",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",16]",
+    {
+      "layerType": "SIGNAL",
+      "layerName": "Inner2",
+      "use": false,
+      "show": false,
+      "locked": false,
+      "activeColor": "#008000",
+      "activateTransparency": 1,
+      "inactiveColor": "#004000",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",17]",
+    {
+      "layerType": "SIGNAL",
+      "layerName": "Inner3",
+      "use": false,
+      "show": false,
+      "locked": false,
+      "activeColor": "#00ff00",
+      "activateTransparency": 1,
+      "inactiveColor": "#007f00",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",18]",
+    {
+      "layerType": "SIGNAL",
+      "layerName": "Inner4",
+      "use": false,
+      "show": false,
+      "locked": false,
+      "activeColor": "#bc8e00",
+      "activateTransparency": 1,
+      "inactiveColor": "#5e4700",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",47]",
+    {
+      "layerType": "HOLE",
+      "layerName": "Hole Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#222222",
+      "activateTransparency": 1,
+      "inactiveColor": "#111111",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",48]",
+    {
+      "layerType": "COMPONENT_SHAPE",
+      "layerName": "Component Shape Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#00cccc",
+      "activateTransparency": 1,
+      "inactiveColor": "#006666",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",49]",
+    {
+      "layerType": "COMPONENT_MARKING",
+      "layerName": "Component Marking Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#66ffcc",
+      "activateTransparency": 1,
+      "inactiveColor": "#337f66",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",56]",
+    {
+      "layerType": "DRILL_DRAWING",
+      "layerName": "Drill Drawing Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#008080",
+      "activateTransparency": 1,
+      "inactiveColor": "#004040",
+      "inactiveTransparency": 1
+    }
+  ],
+  [
+    "LAYER",
+    "[\"LAYER\",57]",
+    {
+      "layerType": "OTHER",
+      "layerName": "Ratline Layer",
+      "use": true,
+      "show": true,
+      "locked": true,
+      "activeColor": "#6464ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#32327f",
+      "inactiveTransparency": 1
+    }
+  ]
+]

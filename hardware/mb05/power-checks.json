@@ -1,0 +1,49 @@
+{
+  "scope": "Hypotheses and numerical checks; 0 physical samples. Regulator time-domain replay starts after input precharge. No vendor macro-model.",
+  "cc_mA": 32.72827282728273,
+  "assumed_design_current_envelope_mA": [
+    27,
+    38
+  ],
+  "cv_V_typ": 8.213666720179804,
+  "cv_engineering_corners_V": [
+    8.06706033629978,
+    8.36083946006247
+  ],
+  "boost_dc_setpoint_V_nominal": 9.53109,
+  "boost_dc_engineering_corners_V": [
+    9.254363863436565,
+    9.80865692962963
+  ],
+  "charger_input_regulation_V_typ": 8.9131,
+  "timer_h_nominal": 5.4945054945054945,
+  "timer_h_range_excluding_pauses": [
+    4.697802197802198,
+    6.346153846153847
+  ],
+  "ntc_cold_degC_est": [
+    2.4809405029796494,
+    5.654953323975178
+  ],
+  "ntc_hot_degC_est": [
+    41.297138776812346,
+    44.00173144319865
+  ],
+  "harness_short_at_3V_NTCBIAS_pin_V_min": 0.272231810336997,
+  "ideal_charge_input_current_upper_A": 0.12531810201023189,
+  "linear_charger_loss_ceiling_example_W": 0.1447289633259259,
+  "flight_switch_gate_min_V": 4.900181488203267,
+  "usb_override_gate_min_V": 4.219523373052247,
+  "pwm_rail_ADC_at_8p4V_typ": 2.7445544554455448,
+  "conversion_model_cases": 8,
+  "numerical_trace_rows": 750,
+  "boost_refined": {
+    "vin_V": 4.65,
+    "assumed_peak_limit_A": 0.35,
+    "fixed_load_A": 0.038,
+    "dt_s": 1e-08,
+    "steady_Vmin": 9.529666417450048,
+    "steady_Vmax": 9.545168051154276,
+    "mean_input_A": 0.08537531185157662
+  }
+}

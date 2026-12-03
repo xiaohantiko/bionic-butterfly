@@ -1,0 +1,57 @@
+{
+  "components": 11,
+  "pins": 31,
+  "connectedPins": 28,
+  "explicitNC": 3,
+  "namedNets": 9,
+  "networkMembers": {
+    "A3V3": [
+      "A1.J1.2",
+      "U1.5",
+      "C1.1",
+      "R3.1"
+    ],
+    "GND": [
+      "J1.3",
+      "A1.J1.1",
+      "U1.3",
+      "U2.2",
+      "R2.2",
+      "C1.2",
+      "C2.2",
+      "D1.K"
+    ],
+    "IR_OUT": [
+      "A1.J1.5",
+      "U2.1"
+    ],
+    "IR_SUPPLY": [
+      "U2.3",
+      "R3.2",
+      "C2.1"
+    ],
+    "LED_A": [
+      "R4.2",
+      "D1.A"
+    ],
+    "LED_GPIO": [
+      "A1.J3.10",
+      "R4.1"
+    ],
+    "MB_TX": [
+      "J1.1",
+      "R1.1"
+    ],
+    "UART_A": [
+      "U1.2",
+      "R1.2",
+      "R2.1"
+    ],
+    "UART_RX": [
+      "A1.J3.11",
+      "U1.4"
+    ]
+  },
+  "outputSha256": "43c750572fd6550dcc0811afccc2702a7c00061b9a3d6a714455e533bc62cb76",
+  "limitation": "Offline format/geometry and pin-net round trip only. Import into LCEDA Pro, export the native netlist and run ERC before relying on client connectivity. No fabrication files."
+}

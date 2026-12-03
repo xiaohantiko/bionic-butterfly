@@ -1,0 +1,29 @@
+[
+  {
+    "case": "stiff",
+    "open_V": 7.4,
+    "source_equiv_ohm": 0.15,
+    "pulse_A": 1.25,
+    "loaded_ACT_V": 7.06249,
+    "analytic_V": 7.06249,
+    "below_nominal_5V48": false
+  },
+  {
+    "case": "soft",
+    "open_V": 6.6,
+    "source_equiv_ohm": 0.6,
+    "pulse_A": 2,
+    "loaded_ACT_V": 5.15997,
+    "analytic_V": 5.15997,
+    "below_nominal_5V48": true
+  },
+  {
+    "case": "mid",
+    "open_V": 7.4,
+    "source_equiv_ohm": 0.35,
+    "pulse_A": 2,
+    "loaded_ACT_V": 6.45998,
+    "analytic_V": 6.45998,
+    "below_nominal_5V48": false
+  }
+]

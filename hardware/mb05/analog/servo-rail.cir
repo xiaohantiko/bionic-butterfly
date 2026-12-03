@@ -1,0 +1,20 @@
+MB05 - actuator rail, simulated supply at U5 input; enabled; pulsed dummy load
+.param source_v=7.4 feed_r=0.15 peak_a=1.25
+Vpack src 0 {source_v}
+Rfeed src act_in {feed_r}
+Cin act_in 0 10u
+Ron act_in act_sw 0.11
+Rshunt act_sw act_v 0.01
+Resr act_v ctop 0.035
+Cout ctop 0 22u
+Rtop act_v act_mon 127k
+Rbot act_mon 0 10k
+Iload act_v 0 PULSE(0.08 {peak_a} 2m 100u 100u 9m 30m)
+.control
+set wr_singlescale
+set wr_vecnames
+tran 5u 20m
+let feed_current = -i(vpack)
+wrdata trace.dat v(act_v) v(act_mon) feed_current
+.endc
+.end

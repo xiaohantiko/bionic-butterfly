@@ -1,0 +1,17 @@
+{
+  "kicad": "10.0.8",
+  "symbol_count": 147,
+  "pin_count": 459,
+  "named_nets": 86,
+  "nc_count": 22,
+  "pin_membership_match": true,
+  "erc_counts": {},
+  "layout_sha256": "f4ac37b537d0f0bfe6bdd00448f4be673c3a8578ab771dec1fdaf448e73707c7",
+  "native_pcb_schematic_parity_issues": 0,
+  "board_drc_other_counts": {
+    "clearance": 6
+  },
+  "pcb_unconnected_items": 37,
+  "board_change": "footprint-to-schematic path links and isolated KiCad synthetic NC pad names; no copper changes",
+  "manufacturing_release": false
+}

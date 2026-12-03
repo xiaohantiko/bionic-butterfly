@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "MB05")(type "KiCad")(uri "${KIPRJMOD}/MB05.pretty")(options "")(descr "MB05 embedded footprint library")))

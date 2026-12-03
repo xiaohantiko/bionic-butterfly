@@ -1,0 +1,83 @@
+{
+  "source": "simulated NEC edge input, injected tick/timer and gate feedback; no hardware",
+  "binary_sha256": "b68448cb65d48817ac540a0815a7d275f12694ce1e439dc30a81f6dcaa00fed4",
+  "cases": [
+    {
+      "case": "hold",
+      "active_from_ms": 275,
+      "last_active_ms": 1276,
+      "min_nonzero_ccr_us": 1508,
+      "max_ccr_us": 1532
+    },
+    {
+      "case": "lease",
+      "active_from_ms": 275,
+      "last_active_ms": 432,
+      "min_nonzero_ccr_us": 1520,
+      "max_ccr_us": 1520
+    },
+    {
+      "case": "stop",
+      "active_from_ms": 275,
+      "last_active_ms": 487,
+      "min_nonzero_ccr_us": 1520,
+      "max_ccr_us": 1530
+    },
+    {
+      "case": "pull-strap",
+      "active_from_ms": 275,
+      "last_active_ms": 434,
+      "min_nonzero_ccr_us": 1520,
+      "max_ccr_us": 1527
+    },
+    {
+      "case": "usb",
+      "active_from_ms": 275,
+      "last_active_ms": 434,
+      "min_nonzero_ccr_us": 1520,
+      "max_ccr_us": 1527
+    },
+    {
+      "case": "rail",
+      "active_from_ms": 275,
+      "last_active_ms": 434,
+      "min_nonzero_ccr_us": 1520,
+      "max_ccr_us": 1527
+    },
+    {
+      "case": "go-only",
+      "active_from_ms": null,
+      "last_active_ms": null,
+      "min_nonzero_ccr_us": 0,
+      "max_ccr_us": 0
+    },
+    {
+      "case": "no-strap",
+      "active_from_ms": null,
+      "last_active_ms": null,
+      "min_nonzero_ccr_us": 0,
+      "max_ccr_us": 0
+    },
+    {
+      "case": "other-address",
+      "active_from_ms": null,
+      "last_active_ms": null,
+      "min_nonzero_ccr_us": 0,
+      "max_ccr_us": 0
+    },
+    {
+      "case": "corrupt",
+      "active_from_ms": null,
+      "last_active_ms": null,
+      "min_nonzero_ccr_us": 0,
+      "max_ccr_us": 0
+    },
+    {
+      "case": "short-repeat",
+      "active_from_ms": 275,
+      "last_active_ms": 321,
+      "min_nonzero_ccr_us": 1520,
+      "max_ccr_us": 1520
+    }
+  ]
+}

@@ -1,12 +1,24 @@
-# 遥控仿生蝴蝶仿真
+# 四翼遥控仿生蝴蝶
 
-这个项目演示四片分体翼的遥控原理，并提供可在普通电脑上运行的 Python 仿真。当前验证进度为离线仿真，实物飞行能力待验证。
+赵栩晗 · 自研遥控扑翼玩具。左前、左后、右前、右后各有一片翼，每侧一只舵机带动同侧两片。现阶段使用 MB0.5 六层台架板验证供电和控制。35 g、双 A06 方案未通过持续平飞计算筛查，实物飞行仍待验证。
+
+**[下载《主板逐件说明与扩展》PDF（21 页）](https://raw.githubusercontent.com/xiaohantiko/bionic-butterfly/main/hardware/mb05/guide/主板逐件说明与扩展.pdf)**　·　[在线预览同一份手册](hardware/mb05/guide/主板逐件说明与扩展.pdf)
+
+![MB0.5 六层台架板中文位置图](hardware/mb05/guide/board-guide.png)
+
+| 想了解什么 | 从这里看 |
+|---|---|
+| 板上每个零件、每条线做什么 | [147 个器件逐号说明](hardware/mb05/guide/components.md) · [86 条电气网络与对应针脚](hardware/mb05/guide/nets.md) |
+| 如何看板和电路 | [主板说明与规则检查](hardware/mb05/README.md) · [嘉立创专业版六层台架工程](hardware/mb05/native/Butterfly-MB05-PCB-Bench.epro2) · [完整原理图 PDF](hardware/mb05/kicad/MB05-schematic.pdf) |
+| 蓝牙、Wi-Fi、红外怎样接 | [使用模式与接线](hardware/mb05/extensions/README.md) · [手机状态与扩展原理图](hardware/mb05/extensions/comms/README.md) · [红外舵机试动及 11 项测试](hardware/mb05/extensions/ir-motion/README.md) |
+| 电池装在哪里 | [J1 正极、温感、负极以及板外托盘](hardware/mb05/extensions/battery/README.md) · [Type-C 充电与首板上电步骤](hardware/mb05/power-review.md) |
+| 板的信号和动作验证到了哪一步 | [主控指令回放](hardware/mb05/control/README.md) · [串口遥测样本](hardware/mb05/extensions/telemetry/results.json) · [红外动作数据](hardware/mb05/extensions/ir-motion/result.json) · [飞行与驱动验证 PDF](hardware/mb05/飞行验证.pdf) |
 
 ## 更新记录
 
 ### 2026-12-03
 
-- 新增[入门：电源线、遥控线和无线扩展](docs/board-and-radio.md)，说明外置电池温感、舵机信号和手机状态显示的分工。此页仅展示原理。
+- 公开 MB0.5 台架主板、中文看图手册、可拆 BLE/Wi-Fi 模块与红外试动固件。配套[入门说明](docs/board-and-radio.md)从充电口、电池和遥控信号开始读图。
 
 - 新增[舵机速度与力矩的逐相位演示](verification/2026-12-03-drive/README.md)，比较慢速、快速、增速传动及回位弹簧。运行代码可重建周期数据；使用独立合成参数，仅解释驱动原理。
 
