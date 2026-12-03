@@ -16,3 +16,5 @@
 | jlc-engine.log | 本次运行的原始服务端日志 |
 | native-divider-readback.json | 独立回读的引脚连接、模型与瞬态参数 |
 | summary.json | 采样数、范围、解析结果和原始文件的 SHA-256 |
+
+Windows 可在[嘉立创下载页](https://lceda.cn/page/download)获取对应专业版客户端和仿真引擎。先启动引擎，再用「导入」打开工程。在本次 Apple Silicon Mac 上，直接打开客户端仍需要运行配套的本地服务。这个项目的本机启动包采用相对路径加载 ngspice 47，双击「启动嘉立创仿真.command」后即可在客户端操作。该启动包在独立测试端口使用同一份 GUI 网表复跑，两个通道各 5,008 点与原始回传值逐点一致，错误、提醒均为 0。直接在 GUI 完成的首轮依然保留上述 spinit 提醒。

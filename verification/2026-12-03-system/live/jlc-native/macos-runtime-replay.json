@@ -1,0 +1,32 @@
+{
+  "method": "相同网表和探针通过独立测试端口送入可移动本机引擎，与原嘉立创运行逐点比较",
+  "time": "2026-12-03T15:44:58.466Z",
+  "matchedAllNumericData": true,
+  "samplesPerChannel": 5008,
+  "results": [
+    {
+      "probe": "act_mon",
+      "begin": [
+        0,
+        0.5401459854014599
+      ],
+      "end": [
+        0.025,
+        0.5401459854014599
+      ]
+    },
+    {
+      "probe": "act_v",
+      "begin": [
+        0,
+        7.4
+      ],
+      "end": [
+        0.025,
+        7.4
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}
