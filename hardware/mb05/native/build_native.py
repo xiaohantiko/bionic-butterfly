@@ -87,7 +87,9 @@ def footprint_geom(d,f):
                               isBridgingCopper=False,networkList=[],refs=[]))
             continue
         solid={"padType":{"rect":"RECT","roundrect":"RECT","circle":"ELLIPSE","oval":"OVAL"}[shape],"width":w,"height":h}
-        if solid["padType"]=="RECT":solid["radius"]=radius
+        if solid["padType"]=="RECT":
+            # LCEDA stores the rounded-corner diameter as a percentage of the shorter side.
+            solid["radius"]=round(200*float(get(piece,"roundrect_rratio")[1]),6) if shape=="roundrect" else 0
         hole=None
         if entries(piece,"drill"):
             drill=get(piece,"drill")[1:]
@@ -259,6 +261,7 @@ for typ,rid,v in pcb_read["rows"]:
     if typ=="ATTR":role[v["parentId"]][v["key"]]=v["value"]
 pinsets={k:{} for k in des}
 seen_pad_links=0
+radius_checks=0
 for typ,rid,v in pcb_read["rows"]:
     if typ!="PAD_NET":continue
     _,cid,num,padid=json.loads(rid);attrs=role[cid];ref=attrs["Designator"]
@@ -266,12 +269,21 @@ for typ,rid,v in pcb_read["rows"]:
     fpdoc=lookup[attrs["Footprint"]]
     actual=next(data for t,ident,data in fpdoc["rows"] if t=="PAD" and ident==padid)
     assert actual["num"]==num and v["padNet"]==des[ref][num],(ref,num,v)
+    shape=actual["defaultPad"]
+    if shape["padType"]=="RECT":
+        src=next(p for p in entries(refs[ref],"pad") if name(p[1])==num)
+        r_src=(min(map(float,get(src,"size")[1:]))*float(get(src,"roundrect_rratio")[1])
+               if src[3]=="roundrect" else 0.0)
+        r_eda=min(shape["width"],shape["height"])*.0254*shape["radius"]/200
+        assert abs(r_src-r_eda)<1e-6,(ref,num,r_src,r_eda)
+        radius_checks+=1
     pinsets[ref][num]=v["padNet"];seen_pad_links+=1
 assert pinsets==des
 evidence=dict(source_kicad_sha256=hashlib.sha256((layout/"placement.kicad_pcb").read_bytes()).hexdigest(),
               project_sha256=hashlib.sha256(archfile.read_bytes()).hexdigest(),
               footprints=len(models),refs=len(checked),logical_pins=sum(map(len,des.values())),
-              matching_board_pad_links=seen_pad_links,nets=len(net_names),segments=counts["LINE"],vias=counts["VIA"],
+              matching_board_pad_links=seen_pad_links,matching_rectangular_corner_radii=radius_checks,
+              nets=len(net_names),segments=counts["LINE"],vias=counts["VIA"],
               copper_layers=6 if bench else 4,pour_outlines=counts["POUR"],precomputed_pour_results=0,
               native_drc_status="not asserted by generator",source_layout=layout.name)
 (HERE/(label+"-readback.json")).write_text(json.dumps(evidence,indent=2)+"\n")

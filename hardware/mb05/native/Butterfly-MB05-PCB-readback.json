@@ -1,10 +1,11 @@
 {
   "source_kicad_sha256": "f4ac37b537d0f0bfe6bdd00448f4be673c3a8578ab771dec1fdaf448e73707c7",
-  "project_sha256": "c54e24b02cf1ed42aef7c37706d9ae7fd2ebecb5832d620e5ed7933c883f3a66",
+  "project_sha256": "6291ff50acc10cdb61e3536ecfb21dc4f4e17dd35998ab837e77a0a569847f9c",
   "footprints": 31,
   "refs": 147,
   "logical_pins": 459,
   "matching_board_pad_links": 462,
+  "matching_rectangular_corner_radii": 458,
   "nets": 86,
   "segments": 1619,
   "vias": 221,
