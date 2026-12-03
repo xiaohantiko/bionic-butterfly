@@ -1,0 +1,99 @@
+{
+  "software": {
+    "unit_tests": {
+      "teaching_simulator": 31,
+      "prototype_controller": 22,
+      "bench_controller": 33,
+      "scope_only": 38
+    },
+    "host_entrypoints": 8,
+    "bench_simulated_rows": {
+      "fixture": 321,
+      "scope_only": 321
+    },
+    "r02_control_checkpoints": 33,
+    "r02_replays": 3,
+    "seconds_per_replay": 65
+  },
+  "mechanical": {
+    "meshes": {
+      "base": {
+        "size_mm": [
+          120.0,
+          100.0,
+          8.0
+        ],
+        "volume_mm3": 95393.0343,
+        "triangles": 1308,
+        "singleConnectedShell": true,
+        "closed_edges": true
+      },
+      "riser": {
+        "size_mm": [
+          76.0,
+          36.0,
+          110.0
+        ],
+        "volume_mm3": 72596.0827,
+        "triangles": 1400,
+        "singleConnectedShell": true,
+        "closed_edges": true
+      },
+      "plate": {
+        "size_mm": [
+          68.0,
+          80.0,
+          6.0
+        ],
+        "volume_mm3": 27946.0413,
+        "triangles": 780,
+        "singleConnectedShell": true,
+        "closed_edges": true
+      },
+      "clamp_bar": {
+        "size_mm": [
+          42.0,
+          8.0,
+          4.0
+        ],
+        "volume_mm3": 1211.3471,
+        "triangles": 356,
+        "singleConnectedShell": true,
+        "closed_edges": true
+      },
+      "tray": {
+        "size_mm": [
+          51.1,
+          31.1,
+          4.6
+        ],
+        "volume_mm3": 3247.7311,
+        "triangles": 284,
+        "singleConnectedShell": true,
+        "closed_edges": true
+      }
+    },
+    "blender": "5.1.2",
+    "blender_checks": 155
+  },
+  "documents": {
+    "tracked_archives_including_nested": 35,
+    "historical_hashes": 238,
+    "handbook_pages": 21,
+    "handbook_indexes": {
+      "components.csv": 147,
+      "nets.csv": 86
+    },
+    "both_A3_calibration_bars_mm": [
+      {
+        "x": 50.00000583333329,
+        "y": 49.999998777777776
+      },
+      {
+        "x": 49.99999172222222,
+        "y": 49.999998777777776
+      }
+    ]
+  },
+  "physical_samples": 0
+}

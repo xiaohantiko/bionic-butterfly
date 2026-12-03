@@ -1,0 +1,101 @@
+{
+  "source_commit": "b14b20f380c2d77c708501c3d0ec8c0dd1f8bce3",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.9"
+  },
+  "measured_hardware_samples": 0,
+  "frozen_outputs_byte_identical": 13,
+  "frozen_outputs_compared": 13,
+  "geometry": {
+    "panels": 4,
+    "span_mm": 600,
+    "total_area_m2": 0.10220322678375751,
+    "rods": 32,
+    "minimum_planar_gap_mm": 3.9999999999999987,
+    "film_and_rods_per_side_g": 2.0307493557826763,
+    "a3_template_match": true
+  },
+  "mass": {
+    "design_budget_g": 35.0,
+    "board_allowance_g": 3.0,
+    "bench_fr4_density_assumed_g_cm3": 1.85,
+    "bench_board_material_estimate_g": 8.7024,
+    "total_with_assumed_bare_bench_board_g": 40.7024,
+    "populated_board_weight_measured": false
+  },
+  "static_screen": {
+    "combinations_each_resolution": 472500,
+    "results": [
+      {
+        "resolution": "baseline_grid_80x192",
+        "passes": 0,
+        "best_eligible_Fz_N": 0.20666170159655206
+      },
+      {
+        "resolution": "refined_grid_160x384",
+        "passes": 0,
+        "best_eligible_Fz_N": 0.2066287804544677
+      }
+    ]
+  },
+  "loaded_motion": {
+    "scenarios": 9,
+    "passing": 0,
+    "trace_rows": 5409,
+    "reference_Fz_N": 0.1627966817220392,
+    "reference_net_Fx_N": -0.04113013074689064,
+    "weight_N": 0.34323275000000003,
+    "reserve_target_N": 0.4118793,
+    "reference_weight_supported_fraction": 0.4743040450599169,
+    "right_stop_peak_torque_multiple": 2.09346676849446,
+    "right_stop_stroke_loss_fraction": 0.28399904875984516
+  },
+  "fixed_attitude_release": {
+    "cases": 36,
+    "reached_z0": 36,
+    "baseline_from_1m_to_z0_s": 1.9869923470155801,
+    "baseline_horizontal_m": 4.584907895699393
+  },
+  "drives": {
+    "aero_grid": 576,
+    "trimmed": 156,
+    "trim_and_ratio_cases": 624,
+    "passed": 0,
+    "lowest_A06_torque_utilization_7v4": 1.5675544967069255,
+    "alternative_cases_after_trim": 7476,
+    "best_utilization_by_servo_and_voltage_and_polar_rows": 18,
+    "alternative_groups_below_085": 0,
+    "concept_crank": {
+      "architecture": "central continuous motor, 40:1 reduction, sinusoidal dual follower; not fitted to MB0.5 PWM servo outputs",
+      "mass_kg": 0.04,
+      "f_hz": 4.75,
+      "wing_half_angle_deg": 55,
+      "airspeed_ms": 2.5,
+      "bias_and_tip_twist_deg": [
+        20.995541335022335,
+        17.31982351287186
+      ],
+      "F_N": [
+        1.597790823260059e-11,
+        0.39226600000858336
+      ],
+      "fine_F_N": [
+        -3.339311494111614e-05,
+        0.3921824451834964
+      ],
+      "CG_aft_of_drawing_origin_mm": -50.54640468774515,
+      "peak_hinge_torque_one_side_Nm": 0.25382857302516726,
+      "motor_rpm": 11400.0,
+      "reduction_ratio": 40.0,
+      "assumed_transmission_efficiency": 0.75,
+      "motor_peak_positive_torque_Nm": 0.016194051856969285,
+      "motor_peak_braking_torque_Nm": 0.0005631465426049517,
+      "motor_mean_positive_shaft_W": 6.754444281980789,
+      "motor_peak_positive_shaft_W": 19.3325434513686
+    }
+  },
+  "interpretation": "R02 and A06 fail specified model screens. Four-wing built geometry, flight weight, moving clearance, onboard torque, takeoff, stability and endurance have not been measured."
+}

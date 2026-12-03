@@ -1,0 +1,96 @@
+{
+  "pad_parameter_max_abs_error_mm": 2.2800005439194138e-08,
+  "checked_numbered_top_rectangular_pads": 458,
+  "mismatched_effective_corner_radii": 413,
+  "max_abs_corner_radius_error_mm": 0.20078740092519687,
+  "checked_top_tracks": 928,
+  "checked_vias": 237,
+  "max_abs_track_via_coordinate_or_width_error_mm": 1.2600011700669711e-08,
+  "via_diameter_drill_counts": {
+    "(0.55, 0.25)": 196,
+    "(0.65, 0.3)": 40,
+    "(0.55, 0.3)": 1
+  },
+  "KiCad": {
+    "C23.1": {
+      "center_dimensions_radius_mm": [
+        55.55,
+        26.5,
+        1.0,
+        1.45,
+        0.25
+      ],
+      "effective_rounded_pad": {
+        "gap_mm": 0.17744,
+        "candidate_xy_width_mm": [
+          55.0315,
+          25.3001,
+          52.98,
+          27.3516,
+          0.55
+        ],
+        "pad_radius_mm": 0.25
+      }
+    },
+    "C47.1": {
+      "center_dimensions_radius_mm": [
+        55.02,
+        39.0,
+        0.56,
+        0.62,
+        0.14
+      ],
+      "effective_rounded_pad": {
+        "gap_mm": 0.170684,
+        "candidate_xy_width_mm": [
+          54.3694,
+          38.5431,
+          0.55
+        ],
+        "pad_radius_mm": 0.14
+      }
+    },
+    "U2.4_to_U2.3_mm": 0.15
+  },
+  "LCEDA_records": {
+    "C23.1": {
+      "center_dimensions_radius_mm": [
+        55.55,
+        26.5,
+        1.0,
+        1.45,
+        0.0492126
+      ],
+      "effective_rounded_pad": {
+        "gap_mm": 0.094271,
+        "candidate_xy_width_mm": [
+          55.0315,
+          25.3001,
+          52.98,
+          27.3516,
+          0.55
+        ],
+        "pad_radius_mm": 0.0492126
+      }
+    },
+    "C47.1": {
+      "center_dimensions_radius_mm": [
+        55.02,
+        39.0,
+        0.56,
+        0.62,
+        0.0154331
+      ],
+      "effective_rounded_pad": {
+        "gap_mm": 0.128343,
+        "candidate_xy_width_mm": [
+          54.3694,
+          38.5431,
+          0.55
+        ],
+        "pad_radius_mm": 0.0154331
+      }
+    },
+    "U2.4_to_U2.3_mm": 0.15
+  }
+}

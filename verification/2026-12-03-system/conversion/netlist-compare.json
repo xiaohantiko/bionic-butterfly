@@ -1,0 +1,24 @@
+{
+  "logical_pins": 459,
+  "numbered_pad_instances": 462,
+  "explicit_nc": 22,
+  "named_nets": 86,
+  "matched_tel_endpoints": 437,
+  "hardware_net_differences": [],
+  "source_KiCad_rules_mm": {
+    "min_clearance": 0.15,
+    "min_through_hole_diameter": 0.25,
+    "min_via_diameter": 0.5,
+    "min_via_annular_width": 0.12
+  },
+  "original_native_import_preview_actions": {
+    "新增属性": 147,
+    "修改属性": 147,
+    "删除设计规则": 1,
+    "新增设计规则": 2
+  },
+  "component_fields_in_preview": {
+    "值": 147,
+    "通道ID": 147
+  }
+}

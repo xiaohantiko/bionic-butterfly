@@ -1,0 +1,77 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-03T22:47:34",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53",
+            "violations": []
+        },
+        {
+            "path": "/01 POWER/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53/c73f8d1d-588c-5c4f-9684-d4d774624b1c",
+            "violations": []
+        },
+        {
+            "path": "/02 MCU AND DEBUG/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53/2a12095a-36b6-56ff-b11c-70a52b28a3e9",
+            "violations": []
+        },
+        {
+            "path": "/03 IMU CRSF AND SENSE/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53/6a69390f-3cdf-50d4-adc7-584946fbb4fe",
+            "violations": []
+        },
+        {
+            "path": "/04 POSITION SERVO INTERFACE/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53/f9ace95f-2435-5c06-8bde-7343a7a38b78",
+            "violations": []
+        },
+        {
+            "path": "/05 USB-C 5V SINK AND INPUT FUSE/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53/2a3ec6c8-7df1-5fd5-973c-d66da1f5d39a",
+            "violations": []
+        },
+        {
+            "path": "/06 FLIGHT POWER AND PWM INHIBIT/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53/57b6a544-fc1a-5835-a341-a66787a58383",
+            "violations": []
+        },
+        {
+            "path": "/07 PROTECTED PACK AND FLIGHT DISCONNECT/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53/213e5f1e-3f46-5f70-bb87-23e5c992fdfc",
+            "violations": []
+        },
+        {
+            "path": "/08 5V BOOST AND TIMED CC-CV CHARGER/",
+            "uuid_path": "/cd322aec-4b63-5dcf-9133-13b1ee78fe53/5441ec46-91bb-5e99-a9bd-3507a2845136",
+            "violations": []
+        }
+    ],
+    "source": "Butterfly-MB05.kicad_sch"
+}

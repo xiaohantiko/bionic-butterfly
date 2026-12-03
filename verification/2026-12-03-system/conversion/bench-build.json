@@ -1,0 +1,17 @@
+{
+  "source_kicad_sha256": "45528113a2e7fc1d8185ee465efdf21d24687fea8f0b281917f7cac055250524",
+  "project_sha256": "e98bfa0810080fb05d0c9281e8639353ae5c5ba5d5e3539485047feea646beec",
+  "footprints": 31,
+  "refs": 147,
+  "logical_pins": 459,
+  "matching_board_pad_links": 462,
+  "matching_rectangular_corner_radii": 458,
+  "nets": 86,
+  "segments": 1445,
+  "vias": 237,
+  "copper_layers": 6,
+  "pour_outlines": 6,
+  "precomputed_pour_results": 0,
+  "native_drc_status": "not asserted by generator",
+  "source_layout": "layout-bench"
+}

@@ -2,6 +2,8 @@
 
 赵栩晗 · 2026-12-03。优先查看 **70 × 56 mm、六层台架版**，用于检查控制、充电及双舵机接口。它不是机载飞行板，未打样、未接电池、未做射频或真机测试。
 
+**当前六层嘉立创工程暂停打样。** 在嘉立创 EDA 专业版 3.2.186 的 PCB 界面，原版导入后默认规则首检共 290 项；修正圆角后，新工程实测 229 项，仍未达到制造放行条件。KiCad 对同一六层源板按工程规则复查为 0 违规、0 未连。请从[本次复测](../../verification/2026-12-03-system/README.md)查看两个工具各自检查了什么。
+
 第一次看这块板，先看[中文实位导览图](guide/board-guide.png)或[逐件说明 PDF](guide/主板逐件说明与扩展.pdf)。[147 个器件](guide/components.md)和[86 条电气网络](guide/nets.md)分别列出用途，可在[器件坐标表](guide/components.csv)和[网络引脚表](guide/nets.csv)查找焊接位置与连接关系。[扩展接线](extensions/README.md)说明如何接手机状态显示、红外试动，以及[怎样放置电池](extensions/battery/README.md)。
 
 ![红色顶层、蓝色第一内层，隐藏大面积铺铜以显示真实走线](preview/board-traces.png)

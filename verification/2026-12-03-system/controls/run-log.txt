@@ -1,0 +1,10 @@
+[('normal', [29, 332, 349]), ('boot-high', [349]), ('usb', [29, 70, 349]), ('dip', [29, 72, 349]), ('timeout', [29, 321]), ('bad-crc', [29, 322]), ('lq-batch', [29, 75, 349])]
+Seven ARM runs; 21 decoded telemetry snapshots.
+ARM TX → host build of ESP parser: 21 frames match.
+[('hold', 275, 1276), ('lease', 275, 432), ('stop', 275, 487), ('pull-strap', 275, 434), ('usb', 275, 434), ('rail', 275, 434), ('go-only', None, None), ('no-strap', None, None), ('other-address', None, None), ('corrupt', None, None), ('short-repeat', 275, 321)]
+11 31 9 Butterfly-MB05-COMMS-Bench-Accessory.epro2
+PASS: UART valid values, overflow, malformed or control text; full classic NEC, every single-bit corruption, truncation, ambiguous pulse and repeat.
+PASS: BLE/HTTP boot, partial and malformed UART, IR lamp, timeout, cold restart and millis wrap.
+RAM:   [==        ]  18.5% (used 60460 bytes from 327680 bytes)
+Flash: [=======   ]  74.0% (used 1455404 bytes from 1966080 bytes)
+========================= [SUCCESS] Took 0.64 seconds =========================

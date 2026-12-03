@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-03",
+  "software": "LCEDA Pro 3.2.186 for macOS",
+  "rules": "Unchanged native defaults after importing the bench PCB; no DRC exclusions added.",
+  "baseline": {
+    "input_sha256": "8daf10aefb84c0259753359968c3c59ff76889e0fda931e88efc1311efdce246",
+    "after_import": {
+      "total": 290,
+      "smd_pad_to_track": 49,
+      "smd_pad_to_via": 12,
+      "same_footprint_pad_to_pad": 32,
+      "via_size": 196,
+      "schematic_board_update_summary": 1
+    },
+    "after_repour": {
+      "total": 290,
+      "smd_pad_to_track": 49,
+      "smd_pad_to_via": 12,
+      "same_footprint_pad_to_pad": 32,
+      "via_size": 196,
+      "schematic_board_update_summary": 1
+    }
+  },
+  "fixed": {
+    "input_sha256": "e98bfa0810080fb05d0c9281e8639353ae5c5ba5d5e3539485047feea646beec",
+    "after_import": {
+      "total": 229,
+      "smd_pad_to_track": 0,
+      "smd_pad_to_via": 0,
+      "same_footprint_pad_to_pad": 32,
+      "via_size": 196,
+      "schematic_board_update_summary": 1
+    },
+    "after_repour": {
+      "total": 229,
+      "smd_pad_to_track": 0,
+      "smd_pad_to_via": 0,
+      "same_footprint_pad_to_pad": 32,
+      "via_size": 196,
+      "schematic_board_update_summary": 1
+    },
+    "schematic_drc": {
+      "fatal": 0,
+      "errors": 0,
+      "warnings": 0,
+      "information": 1,
+      "info": "BFV3_J11 unnumbered mechanical pad",
+      "native_log": "fixed-native-schematic-drc.txt"
+    },
+    "allegro_tel": {
+      "file": "fixed-native-schematic.tel",
+      "sha256": "764d2fbed7dc6f008431a71460413dcdd58ac76472c242147d9f66f764e8fcac",
+      "scope": "MB05 complete schematic",
+      "export_checks_displayed": {
+        "fatal": 0,
+        "errors": 0,
+        "warnings": 1,
+        "information": 1
+      },
+      "comparison_file": "fixed-native-netlist-check.json",
+      "real_editor": "LCEDA Pro 3.2.186",
+      "exported_nets": 86,
+      "design_nets": 86,
+      "exported_terminals": 437,
+      "all_nets_match": true,
+      "differences": {}
+    }
+  },
+  "repour_layer_nets_top_to_bottom": [
+    "GND",
+    "GND",
+    "3V3",
+    "5V",
+    "GND",
+    "GND"
+  ],
+  "baseline_examples": [
+    {
+      "category": "smd_pad_to_track",
+      "layer": "top",
+      "first": "GND track e43",
+      "second": "C23.1 ACT_V",
+      "observed_mm": 0.094,
+      "minimum_mm": 0.152
+    },
+    {
+      "category": "smd_pad_to_via",
+      "layer": "top",
+      "first": "C47.1 3V3",
+      "second": "ACT_PWR_EN via e84",
+      "observed_mm": 0.128,
+      "minimum_mm": 0.152
+    },
+    {
+      "category": "same_footprint_pad_to_pad",
+      "layer": "top",
+      "first": "U2.4 IMU_INT",
+      "second": "U2.3 GND",
+      "observed_mm": 0.15,
+      "minimum_mm": 0.152
+    },
+    {
+      "category": "via_size",
+      "first": "BOOST_OUT via e0",
+      "observed_drill_mm": 0.25,
+      "minimum_mm": 0.3,
+      "maximum_mm": 6.0
+    }
+  ],
+  "schematic_board_update_export": {
+    "file": "native-netlist-diff.csv",
+    "encoding": "UTF-16 with BOM",
+    "delimiter": "tab",
+    "add_value_attributes": 147,
+    "update_channel_id_attributes": 147,
+    "optional_rule_add": 2,
+    "optional_rule_delete": 1,
+    "net_or_pad_assignment_actions_listed": 0,
+    "design_rule_checkbox_selected": false,
+    "changes_applied": false
+  },
+  "native_pcb_drc": "FAIL",
+  "manufacturing_release": false
+}

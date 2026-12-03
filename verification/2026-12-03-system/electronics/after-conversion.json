@@ -1,0 +1,405 @@
+{
+  "tested_commit": "fc596128925d49fa94b22ad907083a4b9e729e16",
+  "kicad": "10.0.8",
+  "physical_samples": 0,
+  "component_count": 147,
+  "logical_pins": 459,
+  "no_connect": 22,
+  "bench": {
+    "archive_sha256": "7af3833553f7c7a3ad4a38053e6f1f7ea8a8619356177b6c487d886df5fffa99",
+    "symbol_pin_memberships": 459,
+    "erc": 0,
+    "erc_ignored_rules": [
+      "single_global_label",
+      "four_way_junction",
+      "simulation_model_issue",
+      "footprint_filter"
+    ],
+    "archived_copper": {
+      "violations": {},
+      "opens": 0,
+      "parity": 0,
+      "ignored": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    },
+    "refilled_copper": {
+      "violations": {},
+      "opens": 0,
+      "parity": 0,
+      "ignored": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    }
+  },
+  "compact": {
+    "archive_sha256": "4863fa3e5acee32867bf443c6528b865581c3916e09a8e5c63b03c6b5b0916e1",
+    "symbol_pin_memberships": 459,
+    "erc": 0,
+    "erc_ignored_rules": [
+      "single_global_label",
+      "four_way_junction",
+      "simulation_model_issue",
+      "footprint_filter"
+    ],
+    "archived_copper": {
+      "violations": {
+        "clearance": 6
+      },
+      "opens": 37,
+      "parity": 0,
+      "ignored": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    },
+    "refilled_copper": {
+      "violations": {
+        "clearance": 6
+      },
+      "opens": 37,
+      "parity": 0,
+      "ignored": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    }
+  },
+  "lceda_saved_tel_compared_to_design": {
+    "real_editor": "LCEDA Pro 3.2.186",
+    "exported_nets": 86,
+    "design_nets": 86,
+    "exported_terminals": 437,
+    "all_nets_match": true,
+    "differences": {}
+  },
+  "lceda_gui_rerun_this_session": false,
+  "lceda_file_rebuild": {
+    "Butterfly-MB05-PCB-Bench": {
+      "source_kicad_sha256": "45528113a2e7fc1d8185ee465efdf21d24687fea8f0b281917f7cac055250524",
+      "project_sha256": "e98bfa0810080fb05d0c9281e8639353ae5c5ba5d5e3539485047feea646beec",
+      "footprints": 31,
+      "refs": 147,
+      "logical_pins": 459,
+      "matching_board_pad_links": 462,
+      "matching_rectangular_corner_radii": 458,
+      "nets": 86,
+      "segments": 1445,
+      "vias": 237,
+      "copper_layers": 6,
+      "pour_outlines": 6,
+      "precomputed_pour_results": 0,
+      "native_drc_status": "not asserted by generator",
+      "source_layout": "layout-bench"
+    },
+    "Butterfly-MB05-PCB": {
+      "source_kicad_sha256": "f4ac37b537d0f0bfe6bdd00448f4be673c3a8578ab771dec1fdaf448e73707c7",
+      "project_sha256": "6291ff50acc10cdb61e3536ecfb21dc4f4e17dd35998ab837e77a0a569847f9c",
+      "footprints": 31,
+      "refs": 147,
+      "logical_pins": 459,
+      "matching_board_pad_links": 462,
+      "matching_rectangular_corner_radii": 458,
+      "nets": 86,
+      "segments": 1619,
+      "vias": 221,
+      "copper_layers": 4,
+      "pour_outlines": 4,
+      "precomputed_pour_results": 0,
+      "native_drc_status": "not asserted by generator",
+      "source_layout": "layout"
+    }
+  },
+  "charge_corners": {
+    "scope": "Hypotheses and numerical checks; 0 physical samples. Regulator time-domain replay starts after input precharge. No vendor macro-model.",
+    "cc_mA": 32.72827282728273,
+    "assumed_design_current_envelope_mA": [
+      27,
+      38
+    ],
+    "cv_V_typ": 8.213666720179804,
+    "cv_engineering_corners_V": [
+      8.06706033629978,
+      8.36083946006247
+    ],
+    "boost_dc_setpoint_V_nominal": 9.53109,
+    "boost_dc_engineering_corners_V": [
+      9.254363863436565,
+      9.80865692962963
+    ],
+    "charger_input_regulation_V_typ": 8.9131,
+    "timer_h_nominal": 5.4945054945054945,
+    "timer_h_range_excluding_pauses": [
+      4.697802197802198,
+      6.346153846153847
+    ],
+    "ntc_cold_degC_est": [
+      2.4809405029796494,
+      5.654953323975178
+    ],
+    "ntc_hot_degC_est": [
+      41.297138776812346,
+      44.00173144319865
+    ],
+    "harness_short_at_3V_NTCBIAS_pin_V_min": 0.272231810336997,
+    "ideal_charge_input_current_upper_A": 0.12531810201023189,
+    "linear_charger_loss_ceiling_example_W": 0.1447289633259259,
+    "flight_switch_gate_min_V": 4.900181488203267,
+    "usb_override_gate_min_V": 4.219523373052247,
+    "pwm_rail_ADC_at_8p4V_typ": 2.7445544554455448,
+    "conversion_model_cases": 8,
+    "numerical_trace_rows": 750,
+    "boost_refined": {
+      "vin_V": 4.65,
+      "assumed_peak_limit_A": 0.35,
+      "fixed_load_A": 0.038,
+      "dt_s": 1e-08,
+      "steady_Vmin": 9.529666417450048,
+      "steady_Vmax": 9.545168051154276,
+      "mean_input_A": 0.08537531185157961
+    }
+  },
+  "actuator_ngspice": [
+    {
+      "case": "stiff",
+      "open_V": 7.4,
+      "source_equiv_ohm": 0.15,
+      "pulse_A": 1.25,
+      "loaded_ACT_V": 7.06249,
+      "analytic_V": 7.06249,
+      "below_nominal_5V48": false
+    },
+    {
+      "case": "soft",
+      "open_V": 6.6,
+      "source_equiv_ohm": 0.6,
+      "pulse_A": 2,
+      "loaded_ACT_V": 5.15997,
+      "analytic_V": 5.15997,
+      "below_nominal_5V48": true
+    },
+    {
+      "case": "mid",
+      "open_V": 7.4,
+      "source_equiv_ohm": 0.35,
+      "pulse_A": 2,
+      "loaded_ACT_V": 6.45998,
+      "analytic_V": 6.45998,
+      "below_nominal_5V48": false
+    }
+  ],
+  "usb_override_ngspice": [
+    {
+      "sample_ms": 1,
+      "USB_V": 0,
+      "JP2_closed": false,
+      "BAT_RAW_V": 0.0
+    },
+    {
+      "sample_ms": 8,
+      "USB_V": 0,
+      "JP2_closed": true,
+      "BAT_RAW_V": 7.39189
+    },
+    {
+      "sample_ms": 27,
+      "USB_V": 5,
+      "JP2_closed": true,
+      "BAT_RAW_V": 0.000249
+    },
+    {
+      "sample_ms": 38,
+      "USB_V": 0,
+      "JP2_closed": true,
+      "BAT_RAW_V": 7.39189
+    },
+    {
+      "sample_ms": 53,
+      "USB_V": 0,
+      "JP2_closed": false,
+      "BAT_RAW_V": 0.002866
+    },
+    {
+      "sample_ms": 69,
+      "USB_V": 5,
+      "JP2_closed": false,
+      "BAT_RAW_V": 0.0
+    }
+  ],
+  "historical_MB04": {
+    "check_count": 28,
+    "electrical_trace_rows": 4488,
+    "discharge": [
+      {
+        "mean_A": 0.5,
+        "time_s": 504.01,
+        "stop": "assumed_30pct_soc_reserve",
+        "final_soc": 0.2999806,
+        "delivered_Wh": 0.5117112,
+        "dt_halving_delta_s": 0.005
+      },
+      {
+        "mean_A": 1.0,
+        "time_s": 252.0,
+        "stop": "assumed_30pct_soc_reserve",
+        "final_soc": 0.3,
+        "delivered_Wh": 0.4808551,
+        "dt_halving_delta_s": 0.0
+      },
+      {
+        "mean_A": 1.5,
+        "time_s": 113.4,
+        "stop": "assumed_6V_pack_floor",
+        "final_soc": 0.5275,
+        "delivered_Wh": 0.3151984,
+        "dt_halving_delta_s": 0.0
+      }
+    ],
+    "scenarios": {
+      "nominal": {
+        "pwm_start_ms": [
+          69,
+          449
+        ],
+        "pwm_stop_ms": [
+          420
+        ],
+        "max_current_A": 1.21,
+        "min_pack_V": 7.506234,
+        "synthetic_energy_J": 3.122404
+      },
+      "brief_rail_dip": {
+        "pwm_start_ms": [
+          69,
+          449
+        ],
+        "pwm_stop_ms": [
+          202
+        ],
+        "max_current_A": 1.21,
+        "min_pack_V": 7.514585,
+        "synthetic_energy_J": 1.721462
+      },
+      "pack_overload": {
+        "pwm_start_ms": [
+          69,
+          449
+        ],
+        "pwm_stop_ms": [
+          202
+        ],
+        "max_current_A": 9.21,
+        "min_pack_V": 4.313963,
+        "synthetic_energy_J": 1.808222
+      },
+      "usb": {
+        "pwm_start_ms": [
+          69,
+          449
+        ],
+        "pwm_stop_ms": [
+          200
+        ],
+        "max_current_A": 1.21,
+        "min_pack_V": 7.514585,
+        "synthetic_energy_J": 1.699513
+      },
+      "logic_brownout": {
+        "pwm_start_ms": [
+          69,
+          449
+        ],
+        "pwm_stop_ms": [
+          200
+        ],
+        "max_current_A": 1.21,
+        "min_pack_V": 7.514585,
+        "synthetic_energy_J": 1.699513
+      },
+      "rc_gap": {
+        "pwm_start_ms": [
+          69,
+          449
+        ],
+        "pwm_stop_ms": [
+          391
+        ],
+        "max_current_A": 1.21,
+        "min_pack_V": 7.511496,
+        "synthetic_energy_J": 2.880754
+      },
+      "high_at_boot": {
+        "pwm_start_ms": [],
+        "pwm_stop_ms": [],
+        "max_current_A": 0.08,
+        "min_pack_V": 7.969952,
+        "synthetic_energy_J": 0.357737
+      },
+      "no_act_supply": {
+        "pwm_start_ms": [],
+        "pwm_stop_ms": [],
+        "max_current_A": 0.16,
+        "min_pack_V": 7.938011,
+        "synthetic_energy_J": 0.400745
+      }
+    }
+  },
+  "MB05_nominal_battery_model": {
+    "capacity_mAh_assumed": 100,
+    "start_SOC": 0.2,
+    "cc_mA": 32.72827282728273,
+    "cv_V": 8.213666720179804,
+    "enter_CV_s": 7482.0,
+    "first_below_C_over_10_s": 7904.0,
+    "timer_end_s_assuming_no_pauses": 19780.22,
+    "end_SOC_assumed_model": 0.89648,
+    "accepted_mAh": 69.64815,
+    "discharge_from_relaxed_charged_pack": [
+      {
+        "mean_A": 0.5,
+        "ripple_peak_A": 0.2,
+        "time_s": 429.46,
+        "stop": "SOC_30pct",
+        "SOC_at_stop": 0.29999,
+        "delivered_Wh": 0.43054,
+        "step_halving_delta_s": 0.005
+      },
+      {
+        "mean_A": 1.0,
+        "ripple_peak_A": 0.35,
+        "time_s": 214.72,
+        "stop": "SOC_30pct",
+        "SOC_at_stop": 0.29998,
+        "delivered_Wh": 0.40445,
+        "step_halving_delta_s": 0.005
+      },
+      {
+        "mean_A": 1.5,
+        "ripple_peak_A": 0.5,
+        "time_s": 88.65,
+        "stop": "pack_floor_6V",
+        "SOC_at_stop": 0.52707,
+        "delivered_Wh": 0.24379,
+        "step_halving_delta_s": 0.0
+      }
+    ]
+  },
+  "regenerated_files_differing_from_archive": [
+    "hardware/mb05/power-checks.json",
+    "hardware/mb05/power-switch-cases.csv"
+  ]
+}

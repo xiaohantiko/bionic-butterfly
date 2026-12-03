@@ -17,7 +17,7 @@ def stats(q):
     return bytes([200,12])+body+bytes([crc8(body)])
 
 
-def trial(fault,image_base=None,log_bytes=None):
+def trial(fault,image_base=None,log_bytes=None,*,trace=None):
     cpu=Uc(UC_ARCH_ARM,UC_MODE_THUMB|UC_MODE_MCLASS)
     for start,size in [(0x08000000,0x80000),(0x20000000,0x20000),(0x40000000,0x30000),(0xe000e000,0x1000)]: cpu.mem_map(start,size)
     image_base=image_base or HERE/'mb05-scope'
@@ -49,7 +49,8 @@ def trial(fault,image_base=None,log_bytes=None):
             log_bytes.append(value&255)
         put(0x40004400,1<<7)
         cpu.hook_add(UC_HOOK_MEM_WRITE,intercept,begin=0x40004404,end=0x40004404)
-    for time in range(0,355):
+    long_hold = fault == 'held-throttle'
+    for time in range(3400 if long_hold else 355):
         voltage_ok=not (fault=='usb' and 70<=time<90)
         rail=latch and out&(1<<12) and not(fault=='dip' and 72<=time<75)
         if not voltage_ok:latch=0
@@ -58,9 +59,12 @@ def trial(fault,image_base=None,log_bytes=None):
         put(0x40020810,(1<<13) if rail else 0);put(0x40020010,(1<<12) if permit else 0)
         if time%50==0: fifo.extend(stats(100))
         if time%10==0 and (fault!='timeout' or time<=70):
-            arm=time>=20 and time!=330
+            arm=time>=20 and (long_hold or time!=330)
             if fault=='boot-high':arm=time!=330
-            data=rc_bytes(.35 if 50<=time<=70 and arm else 0,.25,0,arm)
+            if long_hold:
+                data=rc_bytes(float(time>=50),0,0,arm)
+            else:
+                data=rc_bytes(.35 if 50<=time<=70 and arm else 0,.25,0,arm)
             fifo.extend(data if fault!='bad-crc' or time<=70 else data[:-1]+bytes([data[-1]^255]))
         if fault=='lq-batch' and time==75:fifo.extend(stats(0)+stats(100)+rc_bytes(arm=True))
         put(tick,time)
@@ -71,6 +75,10 @@ def trial(fault,image_base=None,log_bytes=None):
         assert not fifo
         record.append([time,int(bool(out&(1<<12))),permit,read(0x40000834),read(0x40000838)])
     pwm=[r[0] for r in record if r[2]]
+    if trace is not None: trace.extend(record)
+    if long_hold:
+        assert 2990 <= max(pwm)-min(pwm) <= 3010
+        assert all(not row[2] and row[3:]==[0,0] for row in record[3050:])
     if fault=='boot-high':assert min(pwm)>330
     else:
         assert 20<min(pwm)<40

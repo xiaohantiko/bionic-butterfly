@@ -1,0 +1,54 @@
+{
+  "verification/2026-11-18-dynamics/motion/cases.csv": {
+    "archive": "20e0673fbd3d5903d9087de486dea9d87192967655d559dea73af18de9bb7f9d",
+    "replay": "20e0673fbd3d5903d9087de486dea9d87192967655d559dea73af18de9bb7f9d"
+  },
+  "verification/2026-11-18-dynamics/motion/trace.csv": {
+    "archive": "d31a3dc9be32d288038a1e10e0649e4f1a3ba4353e988b242e06cf466187f419",
+    "replay": "d31a3dc9be32d288038a1e10e0649e4f1a3ba4353e988b242e06cf466187f419"
+  },
+  "verification/2026-11-18-dynamics/motion/convergence.csv": {
+    "archive": "95e45600ef80e2c9fd41b46c5c9e835804ea105e4d049c840b5fea57efc24339",
+    "replay": "95e45600ef80e2c9fd41b46c5c9e835804ea105e4d049c840b5fea57efc24339"
+  },
+  "verification/2026-11-18-dynamics/motion/summary.json": {
+    "archive": "20a1578593ce71c7b71161c67c5f649749e0c7a96c4b5899cc5282d42123d860",
+    "replay": "20a1578593ce71c7b71161c67c5f649749e0c7a96c4b5899cc5282d42123d860"
+  },
+  "verification/2026-11-18-dynamics/flight/release-cases.csv": {
+    "archive": "0d4b7d59491711a0543e05b5fe8f72212249a9b8be9d68a75fa99bbd51febcdd",
+    "replay": "0d4b7d59491711a0543e05b5fe8f72212249a9b8be9d68a75fa99bbd51febcdd"
+  },
+  "verification/2026-11-18-dynamics/flight/release-trace.csv": {
+    "archive": "a53a7a886b307af8cd4e9e2f5d3f05526f0ae43d9eeede8bbc30596c7471e81a",
+    "replay": "a53a7a886b307af8cd4e9e2f5d3f05526f0ae43d9eeede8bbc30596c7471e81a"
+  },
+  "verification/2026-11-18-dynamics/flight/summary.json": {
+    "archive": "bb812421a6ce4c7086f1b488280bf0b106ca9c5c8063a692ba27e73ef2d61109",
+    "replay": "bb812421a6ce4c7086f1b488280bf0b106ca9c5c8063a692ba27e73ef2d61109"
+  },
+  "verification/2026-12-03-flight/crank-duty.csv": {
+    "archive": "ccf2b51554a6562de221a92ccc4c766af5245935877e1e31eb7dcf7f6314d748",
+    "replay": "ccf2b51554a6562de221a92ccc4c766af5245935877e1e31eb7dcf7f6314d748"
+  },
+  "verification/2026-12-03-flight/sweep.csv": {
+    "archive": "0cc822919d67a99e5726a0a58f7d1f3edf8a4574d4e0556ac98e61f3dc2a53e5",
+    "replay": "0cc822919d67a99e5726a0a58f7d1f3edf8a4574d4e0556ac98e61f3dc2a53e5"
+  },
+  "verification/2026-12-03-flight/same-hardware-sensitivity.csv": {
+    "archive": "6e1ad5547f23357da4199a458b1f22714e8452cdf967c1dcc303f483784f1391",
+    "replay": "6e1ad5547f23357da4199a458b1f22714e8452cdf967c1dcc303f483784f1391"
+  },
+  "verification/2026-12-03-flight/prescribed-crank-planar-track.csv": {
+    "archive": "ac54bd230efa692b440a568474643fa3edeb02a6203618d796f0d0cb4917a4d3",
+    "replay": "ac54bd230efa692b440a568474643fa3edeb02a6203618d796f0d0cb4917a4d3"
+  },
+  "verification/2026-12-03-flight/summary.json": {
+    "archive": "cfa47ac1cf432ff96bdc6536f286093b7ef7b346e7ae6b49468662ed6a135762",
+    "replay": "cfa47ac1cf432ff96bdc6536f286093b7ef7b346e7ae6b49468662ed6a135762"
+  },
+  "verification/2026-12-03-flight/alternate-servos.csv": {
+    "archive": "ace9a8cb3125564aa9ebcbda2271365792d66774caac768970e6a6e81490c33b",
+    "replay": "ace9a8cb3125564aa9ebcbda2271365792d66774caac768970e6a6e81490c33b"
+  }
+}

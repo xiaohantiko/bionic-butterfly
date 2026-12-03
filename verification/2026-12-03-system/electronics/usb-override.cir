@@ -1,0 +1,28 @@
+MB0.5 USB override topology - generic MOS and limited dummy load, no supplier models
+Vpack PACK_P 0 7.40
+Vusb VBUS_PORT 0 PWL(0 0 10m 0 10.01m 5 30m 5 30.01m 0 55m 0 55.01m 5 70m 5)
+Vswitch cmd 0 PWL(0 0 2m 0 2.01m 1 40m 1 40.01m 0 70m 0)
+R60 PACK_P RUN_FEED 22k
+Sjp2 RUN_FEED RUN_DRIVE cmd 0 manual
+.model manual SW(Ron=0.1 Roff=1e10 Vt=0.5 Vh=0.01)
+R59 PACK_P Q1_GATE 10k
+R61 RUN_DRIVE 0 100k
+R62 VBUS_PORT VBUS_GATE 10k
+R63 VBUS_GATE 0 100k
+M1 BAT_RAW Q1_GATE PACK_P PACK_P pchan L=1u W=1u
+M2 Q1_GATE RUN_DRIVE 0 0 nchan L=1u W=1u
+M3 RUN_DRIVE VBUS_GATE 0 0 nchan L=1u W=1u
+.model pchan PMOS(Level=1 Vto=-1.2 Kp=5 Rd=0.025 Rs=0.025)
+.model nchan NMOS(Level=1 Vto=1.4 Kp=0.12 Rd=0.3 Rs=0.3)
+Cgs1 Q1_GATE PACK_P 1n
+Cgs2 RUN_DRIVE 0 100p
+Cgs3 VBUS_GATE 0 100p
+Cbat BAT_RAW 0 22u
+Rfixture BAT_RAW 0 75
+.control
+set wr_singlescale
+set wr_vecnames
+tran 20u 70m
+wrdata trace.dat v(VBUS_PORT) v(cmd) v(Q1_GATE) v(BAT_RAW)
+.endc
+.end

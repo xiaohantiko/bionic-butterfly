@@ -1,0 +1,22 @@
+{
+  "healthy": [
+    "MB05,seq=0,run=1,rail=1",
+    "MB05,seq=1,run=1,rail=1"
+  ],
+  "5V_PG": [
+    "MB05,seq=0,run=1,rail=1",
+    "MB05,seq=1,run=1,rail=0"
+  ],
+  "FLIGHT_READY_N": [
+    "MB05,seq=0,run=1,rail=1",
+    "MB05,seq=1,run=1,rail=0"
+  ],
+  "ACT_RAIL_OK": [
+    "MB05,seq=0,run=1,rail=1",
+    "MB05,seq=1,run=1,rail=0"
+  ],
+  "ACT_SIG_EN": [
+    "MB05,seq=0,run=1,rail=1",
+    "MB05,seq=1,run=1,rail=1"
+  ]
+}

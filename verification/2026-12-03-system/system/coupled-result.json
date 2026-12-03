@@ -1,0 +1,71 @@
+{
+  "arm": {
+    "case": "held-throttle",
+    "first_gate_on_ms": 29,
+    "last_gate_on_ms": 3031,
+    "gate_edges_ms": [
+      29,
+      3032
+    ],
+    "clock_edges": [
+      [
+        "power",
+        22
+      ],
+      [
+        "pwm",
+        29
+      ]
+    ]
+  },
+  "simulated_duration_ms": 3400,
+  "timer_observed_minmax_us": [
+    1488,
+    1552
+  ],
+  "weight_N": 0.34323275000000003,
+  "target_mass_g": 35,
+  "travel_calibration_assumed_us_per_deg": 8.0,
+  "modeled_panel_order": [
+    "LF",
+    "LH",
+    "RF",
+    "RH"
+  ],
+  "mean_window_ms": [
+    800,
+    2800
+  ],
+  "fine_step_us": 62.5,
+  "coarse_step_us": 125,
+  "max_step_difference_mean_vertical_N": 1.1845133207621927e-10,
+  "cases": [
+    {
+      "phase_ms": 0,
+      "mean_vertical_N": 0.15228910726533745,
+      "mean_net_forward_N": -0.07059639282037443,
+      "force_weight_ratio": 0.44369049068114114,
+      "panel_peak_to_peak_deg": [
+        7.083470281435846,
+        7.1339862633881985,
+        7.083470281435846,
+        7.1339862633881985
+      ],
+      "passes_level_screen": false
+    },
+    {
+      "phase_ms": 10,
+      "mean_vertical_N": 0.1522896848138916,
+      "mean_net_forward_N": -0.07059703513249883,
+      "force_weight_ratio": 0.44369217335435385,
+      "panel_peak_to_peak_deg": [
+        7.028996860124506,
+        7.069802694702856,
+        7.028996860124506,
+        7.069802694702856
+      ],
+      "passes_level_screen": false
+    }
+  ],
+  "interpretation": "Fixed body at imposed 2.5 m/s, 7.4 V, reference polar; two assumed timer phases; motion begins at model time 60 ms. Servo slope is the host model assumption. No RF, physical waveform, battery, or flight measurement."
+}

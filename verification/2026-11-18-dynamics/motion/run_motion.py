@@ -126,11 +126,12 @@ class Model:
         return ((tangent * self.radius).sum(axis=-1), tangent.sum(axis=-1) * np.cos(angle),
                 forward.sum(axis=-1))
 
-    def rhs(self, clock, state, observe=False):
+    def rhs(self, clock, state, observe=False, *, target=None):
         angle, speed = state
         root, panel = angle[..., 0], angle[..., 1:]
         root_speed, panel_speed = speed[..., 0], speed[..., 1:]
-        target = self.amp * np.sin(self.drive_rate * clock) * min(clock / INITIAL_RAMP_S, 1.)
+        if target is None:
+            target = self.amp * np.sin(self.drive_rate * clock) * min(clock / INITIAL_RAMP_S, 1.)
         demand = self.drive_kp * (target - root) - self.drive_kd * root_speed
         available = self.torque_limit * np.where(demand * root_speed > 0,
                     np.maximum(0, 1 - abs(root_speed) / self.speed_limit), 1.)

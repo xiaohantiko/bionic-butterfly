@@ -2,6 +2,10 @@
 
 赵栩晗 · 自研遥控扑翼玩具。左前、左后、右前、右后各有一片翼，每侧一只舵机带动同侧两片。现阶段使用 MB0.5 六层台架板验证供电和控制。35 g、双 A06 方案未通过持续平飞计算筛查，实物飞行仍待验证。
 
+**当前停止投板与试飞。** 嘉立创 EDA 专业版复测六层台架板，修正焊盘圆角后，默认规则报告从 290 项降到 229 项。其中 196 项是过孔尺寸，32 项是同封装焊盘间距，1 项是图板信息同步提示。用已发布的主控程序驱动四翼模型时，平均竖直力只有 35 g 预算重力的 44.4%。[整项目复测报告与原始数据](verification/2026-12-03-system/README.md) · [下载复测报告 PDF](verification/2026-12-03-system/report.pdf)
+
+[嘉立创专业版测试操作指南（PDF）](verification/2026-12-03-system/howto/嘉立创EDA主板测试操作指南.pdf) · [查看操作步骤和核对值](verification/2026-12-03-system/howto/README.md)
+
 **[下载《主板逐件说明与扩展》PDF（21 页）](https://raw.githubusercontent.com/xiaohantiko/bionic-butterfly/main/hardware/mb05/guide/主板逐件说明与扩展.pdf)**　·　[在线预览同一份手册](hardware/mb05/guide/主板逐件说明与扩展.pdf)
 
 ![MB0.5 六层台架板中文位置图](hardware/mb05/guide/board-guide.png)
