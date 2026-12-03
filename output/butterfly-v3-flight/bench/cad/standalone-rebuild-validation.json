@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "method": "Copied only build_fixture.py, mesh_check.py and single_wing_fixture.scad into an empty isolated directory inside cad; removed PYTHONPATH and rebuilt all four STLs and both PNGs successfully. Final outputs copied back.",
+  "dependencies": [
+    "Python 3 standard library",
+    "OpenSCAD executable"
+  ],
+  "requiresV1orV2Files": false,
+  "geometryValidation": "geometry-validation.json",
+  "previewReview": {
+    "assembly": "All geometry visible, whitespace on every side",
+    "exploded": "All geometry visible, whitespace on every side; top and bottom no longer touch image border",
+    "camera": "0,45,62,65,0,25,520",
+    "imageSize": [
+      1400,
+      1100
+    ],
+    "renderMode": "OpenSCAD ordinary preview, orthographic"
+  },
+  "standaloneSourceSha256": {
+    "build_fixture.py": "54e6c83794362ed5db2bda1830e956ea62db37973d2de1c97c5f737ddb6c4165",
+    "mesh_check.py": "4c6f6ef821732ca41cc6c5c20d8f11bd0c972fd54dc423e6277cb389777e9a40",
+    "single_wing_fixture.scad": "b54f29deb708da3d1c4e213341967b5d09b93e43c4f0656deda8fbeceffb9b80"
+  }
+}

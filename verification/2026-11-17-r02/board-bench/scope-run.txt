@@ -1,0 +1,2 @@
+Offline simulation only; no serial port opened: tmp/butterfly-validation/board-bench/scope-simulation.jsonl
+MicroPython v1.29.0 on 2026-08-29; mpy-cross emitting mpy v6.3

@@ -1,0 +1,8 @@
+{
+  "title": "Butterfly-V3-MB0.2-review-draft",
+  "cbb_project": false,
+  "editorVersion": "3.2.186",
+  "introduction": "Butterfly V3 MB0.2 - review draft",
+  "tags": "[\"Butterfly V3\",\"Schematic draft\"]",
+  "description": "Self-contained schematic review package. No PCB or footprint documents. All devices excluded from PCB and purchasing BOM. Native app import and ERC not performed."
+}

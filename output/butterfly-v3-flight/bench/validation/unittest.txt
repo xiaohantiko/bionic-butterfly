@@ -1,0 +1,38 @@
+test_arm_produces_no_pulse (test_bench_core.CoreTests.test_arm_produces_no_pulse) ... ok
+test_center_test (test_bench_core.CoreTests.test_center_test) ... ok
+test_challenge_expiration (test_bench_core.CoreTests.test_challenge_expiration) ... ok
+test_configure_while_running_faults (test_bench_core.CoreTests.test_configure_while_running_faults) ... ok
+test_duplicate_challenge_rejected (test_bench_core.CoreTests.test_duplicate_challenge_rejected) ... ok
+test_duration_range_cannot_be_extended (test_bench_core.CoreTests.test_duration_range_cannot_be_extended) ... ok
+test_estop_latches_until_reset_and_reconfigure (test_bench_core.CoreTests.test_estop_latches_until_reset_and_reconfigure) ... ok
+test_finite_and_bool_limits (test_bench_core.CoreTests.test_finite_and_bool_limits) ... ok
+test_fragmented_lines_and_limits (test_bench_core.CoreTests.test_fragmented_lines_and_limits) ... ok
+test_heartbeat_boundary (test_bench_core.CoreTests.test_heartbeat_boundary) ... ok
+test_latched_contact_blocks_configure_arm_and_run (test_bench_core.CoreTests.test_latched_contact_blocks_configure_arm_and_run) ... ok
+test_latched_status_preserves_physical_stability (test_bench_core.CoreTests.test_latched_status_preserves_physical_stability) ... ok
+test_malformed_command_faults (test_bench_core.CoreTests.test_malformed_command_faults) ... ok
+test_old_session_and_bool_nonce_rejected (test_bench_core.CoreTests.test_old_session_and_bool_nonce_rejected) ... ok
+test_profile_limits (test_bench_core.CoreTests.test_profile_limits) ... ok
+test_run_requires_arm_and_proof (test_bench_core.CoreTests.test_run_requires_arm_and_proof) ... ok
+test_shipped_profile_never_arms (test_bench_core.CoreTests.test_shipped_profile_never_arms) ... ok
+test_slew_and_acceleration_rejected (test_bench_core.CoreTests.test_slew_and_acceleration_rejected) ... ok
+test_startup_and_contact_stability (test_bench_core.CoreTests.test_startup_and_contact_stability) ... ok
+test_status_does_not_keep_alive (test_bench_core.CoreTests.test_status_does_not_keep_alive) ... ok
+test_stop_reset_does_not_resume (test_bench_core.CoreTests.test_stop_reset_does_not_resume) ... ok
+test_ten_second_cap_with_healthy_heartbeats (test_bench_core.CoreTests.test_ten_second_cap_with_healthy_heartbeats) ... ok
+test_ticks_wrap (test_bench_core.CoreTests.test_ticks_wrap) ... ok
+test_trajectory_range_and_smooth_envelope (test_bench_core.CoreTests.test_trajectory_range_and_smooth_envelope) ... ok
+test_complete_emulated_run_and_close (test_host_protocol.HostProtocolTests.test_complete_emulated_run_and_close) ... ok
+test_configuration_rejection_sends_stop (test_host_protocol.HostProtocolTests.test_configuration_rejection_sends_stop) ... ok
+test_enable_flag_before_connect (test_host_protocol.HostProtocolTests.test_enable_flag_before_connect) ... ok
+test_keyboard_interrupt_sends_stop (test_host_protocol.HostProtocolTests.test_keyboard_interrupt_sends_stop) ... ok
+test_missing_ack_times_out_and_stops (test_host_protocol.HostProtocolTests.test_missing_ack_times_out_and_stops) ... ok
+test_status_does_not_send_stop_or_heartbeat (test_host_protocol.HostProtocolTests.test_status_does_not_send_stop_or_heartbeat) ... ok
+test_stop_is_first_command_despite_bad_received_data (test_host_protocol.HostProtocolTests.test_stop_is_first_command_despite_bad_received_data) ... ok
+test_unconfirmed_profile_rejected (test_host_protocol.HostProtocolTests.test_unconfirmed_profile_rejected) ... ok
+test_wrong_protocol_stops (test_host_protocol.HostProtocolTests.test_wrong_protocol_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.005s
+
+OK

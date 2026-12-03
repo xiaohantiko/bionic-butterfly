@@ -1,0 +1,2 @@
+# Only needed for explicit physical serial commands; offline simulation uses stdlib.
+pyserial==3.5

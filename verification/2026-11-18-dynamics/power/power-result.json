@@ -1,0 +1,170 @@
+{
+  "scope": "Synthetic electrical drive/load examples; actual_hardware_samples=0.",
+  "scenarios": {
+    "nominal": {
+      "pwm_start_ms": [
+        69,
+        449
+      ],
+      "pwm_stop_ms": [
+        420
+      ],
+      "max_current_A": 1.21,
+      "min_pack_V": 7.506234,
+      "synthetic_energy_J": 3.122404
+    },
+    "brief_rail_dip": {
+      "pwm_start_ms": [
+        69,
+        449
+      ],
+      "pwm_stop_ms": [
+        202
+      ],
+      "max_current_A": 1.21,
+      "min_pack_V": 7.514585,
+      "synthetic_energy_J": 1.721462
+    },
+    "pack_overload": {
+      "pwm_start_ms": [
+        69,
+        449
+      ],
+      "pwm_stop_ms": [
+        202
+      ],
+      "max_current_A": 9.21,
+      "min_pack_V": 4.313963,
+      "synthetic_energy_J": 1.808222
+    },
+    "usb": {
+      "pwm_start_ms": [
+        69,
+        449
+      ],
+      "pwm_stop_ms": [
+        200
+      ],
+      "max_current_A": 1.21,
+      "min_pack_V": 7.514585,
+      "synthetic_energy_J": 1.699513
+    },
+    "logic_brownout": {
+      "pwm_start_ms": [
+        69,
+        449
+      ],
+      "pwm_stop_ms": [
+        200
+      ],
+      "max_current_A": 1.21,
+      "min_pack_V": 7.514585,
+      "synthetic_energy_J": 1.699513
+    },
+    "rc_gap": {
+      "pwm_start_ms": [
+        69,
+        449
+      ],
+      "pwm_stop_ms": [
+        391
+      ],
+      "max_current_A": 1.21,
+      "min_pack_V": 7.511496,
+      "synthetic_energy_J": 2.880754
+    },
+    "high_at_boot": {
+      "pwm_start_ms": [],
+      "pwm_stop_ms": [],
+      "max_current_A": 0.08,
+      "min_pack_V": 7.969952,
+      "synthetic_energy_J": 0.357737
+    },
+    "no_act_supply": {
+      "pwm_start_ms": [],
+      "pwm_stop_ms": [],
+      "max_current_A": 0.16,
+      "min_pack_V": 7.938011,
+      "synthetic_energy_J": 0.400745
+    }
+  },
+  "electrical_trace_rows": 4488,
+  "brief_dip_old_auto_restart_ms": 204,
+  "charge": {
+    "cc_to_cv_s": 8628,
+    "termination_s": 9050,
+    "reason": "END",
+    "high_cell_V": 4.2,
+    "low_cell_V": 4.2,
+    "pack_V": 8.4,
+    "delivered_mAh": 79.83032,
+    "end_soc": 0.998303218284222
+  },
+  "imbalanced_charge_proxy": {
+    "cc_to_cv_s": null,
+    "termination_s": 8187,
+    "reason": "CELL_STOP_PROXY",
+    "high_cell_V": 4.2000023,
+    "low_cell_V": 4.1280023,
+    "pack_V": 8.3280045,
+    "delivered_mAh": 74.36525,
+    "end_soc": 0.9436525000001591
+  },
+  "discharge": [
+    {
+      "mean_A": 0.5,
+      "time_s": 504.01,
+      "stop": "assumed_30pct_soc_reserve",
+      "final_soc": 0.2999806,
+      "delivered_Wh": 0.5117112,
+      "dt_halving_delta_s": 0.005
+    },
+    {
+      "mean_A": 1.0,
+      "time_s": 252.0,
+      "stop": "assumed_30pct_soc_reserve",
+      "final_soc": 0.3,
+      "delivered_Wh": 0.4808551,
+      "dt_halving_delta_s": 0.0
+    },
+    {
+      "mean_A": 1.5,
+      "time_s": 113.4,
+      "stop": "assumed_6V_pack_floor",
+      "final_soc": 0.5275,
+      "delivered_Wh": 0.3151984,
+      "dt_halving_delta_s": 0.0
+    }
+  ],
+  "checks": {
+    "nominal_armed_before_fault": true,
+    "nominal_fresh_switch_sequence_recovers": true,
+    "normal_continuous_before_commanded_disarm": true,
+    "brief_rail_dip_armed_before_fault": true,
+    "brief_rail_dip_fresh_switch_sequence_recovers": true,
+    "brief_rail_dip_no_stale_restart": true,
+    "original_restarts_while_cpu_blocked": true,
+    "pack_overload_armed_before_fault": true,
+    "pack_overload_fresh_switch_sequence_recovers": true,
+    "pack_overload_no_stale_restart": true,
+    "usb_armed_before_fault": true,
+    "usb_fresh_switch_sequence_recovers": true,
+    "usb_no_stale_restart": true,
+    "logic_brownout_armed_before_fault": true,
+    "logic_brownout_fresh_switch_sequence_recovers": true,
+    "logic_brownout_no_stale_restart": true,
+    "rc_gap_armed_before_fault": true,
+    "rc_gap_fresh_switch_sequence_recovers": true,
+    "last_good_frame_140ms_still_enabled_at_390ms": true,
+    "at_391ms_disabled_stays_off_after_high_frame": true,
+    "high_at_boot_never_enables_pwm": true,
+    "no_act_supply_never_enables_pwm": true,
+    "ideal_balanced_charge_enters_CC_CV_END": true,
+    "emulator_input_headroom_excluding_aux": true,
+    "imbalanced_cell_crosses_ceiling_before_pack_reaches_8p4V": true,
+    "0.5A_stop_converges_0p1s": true,
+    "1.0A_stop_converges_0p1s": true,
+    "1.5A_stop_converges_0p1s": true
+  },
+  "check_count": 28
+}

@@ -1,0 +1,79 @@
+{
+  "author": "赵栩晗",
+  "date": "2026-09-08",
+  "design_revision": "V3-MB-0.1",
+  "scope": "Saved component values, planned clocks and evidence state only; not SPICE/ERC or hardware tests.",
+  "checks": [
+    {
+      "check": "unique_component_refs",
+      "pass": true,
+      "detail": 76
+    },
+    {
+      "check": "unique_pin_numbers",
+      "pass": true,
+      "detail": "Each component checked"
+    },
+    {
+      "check": "saved_total_divider_matches_parts",
+      "pass": true,
+      "detail": 2.0842105263157893
+    },
+    {
+      "check": "saved_mid_divider_matches_parts",
+      "pass": true,
+      "detail": 1.3722772277227724
+    },
+    {
+      "check": "sense_gain_part_identity",
+      "pass": true,
+      "detail": "INA180A2IDBVR"
+    },
+    {
+      "check": "saved_sense_scale_matches_parts",
+      "pass": true,
+      "detail": 0.5
+    },
+    {
+      "check": "saved_shunt_power_matches_parts",
+      "pass": true,
+      "detail": 0.09
+    },
+    {
+      "check": "planned_sysclk_arithmetic",
+      "pass": true,
+      "detail": 84000000.0
+    },
+    {
+      "check": "planned_adc_within_datasheet_limit",
+      "pass": true,
+      "detail": 21000000.0
+    },
+    {
+      "check": "saved_adc_plan_matches",
+      "pass": true,
+      "detail": "Requirement only; no executable firmware"
+    },
+    {
+      "check": "planned_uart_baud",
+      "pass": true,
+      "detail": 420000
+    }
+  ],
+  "arithmetic_and_consistency_pass": true,
+  "manufacturing_ready": false,
+  "board_operationally_verified": false,
+  "unresolved_blockers": [
+    "Accurate actuator supply, input limits, dynamic current and protection are not frozen.",
+    "5V buffer rail tolerance is not qualified for a candidate with 5.0V maximum signal input.",
+    "LDO reverse current and power sequencing conditions remain open.",
+    "No qualified crystal, inductor, complete manufacturing BOM or pad mapping.",
+    "No PCB routing, DRC, production outputs, STM32 test firmware or physical board evidence.",
+    "Native ENET has no verified component-pin-net membership.",
+    "Native electrical rules check has not been executed."
+  ],
+  "native_enet_components": 0,
+  "design_sha256": "d3ed541681280f59ee0f87f20330ddd5f5b4e6788dd24bd0fe49c01d5b65fe57",
+  "hardware_tested": false,
+  "firmware_implemented": false
+}

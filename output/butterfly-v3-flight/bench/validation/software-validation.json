@@ -1,0 +1,16 @@
+{
+  "scope": "Software-only; no USB, GPIO, powered actuator, printing or flight tests",
+  "unittest_exit_code": 0,
+  "cpython_version": "3.12.14",
+  "micropython_compile": "PASS_BYTECODE_SYNTAX_ONLY",
+  "files_sha256": {
+    "firmware/bench_core.py": "fdbb8fb42e69aef19380affdf4176ca2819b1dc0fdd860859a2f4cadef2bc350",
+    "firmware/main.py": "9149e6a0d2c320bb2002a4fa6ed7f43669f0fa732be61b1dc75217640b969d2c",
+    "host/bench_cli.py": "1929340d2baff779a07ad91d30c5fa60791d87526d4fa4d1c2afba77bc6b260a"
+  },
+  "cpython_syntax": "PASS",
+  "mpy_cross_version": "MicroPython v1.29.0 on 2026-08-29; mpy-cross emitting mpy v6.3",
+  "simulation_exit_code": 0,
+  "simulation_records": 321,
+  "overall": "PASS_DIGITAL_CHECKS_ONLY"
+}

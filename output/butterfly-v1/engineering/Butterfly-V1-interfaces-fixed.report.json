@@ -1,0 +1,215 @@
+{
+  "output": "output/butterfly-v1/engineering/Butterfly-V1-interfaces-fixed.epro2",
+  "sha256": "afd19864f6879473d7b287235466a85624c3e5b0e83de441c60005e08d36f737",
+  "rootCause": "Source EOF BLOB had no trailing pipe delimiter; append swallowed first custom SYMBOL DOCHEAD in LCEDA import. Fixed by full record serialization with terminators and BLOB last.",
+  "originalLibraryDocumentsSemanticallyUnchanged": 70,
+  "customSymbols": [
+    {
+      "uuid": "05d965c76239c12f",
+      "title": "BF_SOLDER3_2P2_SYM",
+      "part": "BF_SOLDER3_2P2.1",
+      "pins": 3,
+      "rootSymbolAdded": true
+    },
+    {
+      "uuid": "31730b6ace0a7a7f",
+      "title": "BF_SOLDER2_2P2_SYM",
+      "part": "BF_SOLDER2_2P2.1",
+      "pins": 2,
+      "rootSymbolAdded": true
+    },
+    {
+      "uuid": "a94892c0696aad68",
+      "title": "BF_SWD5_POGO_1P27_SYM",
+      "part": "BF_SWD5_POGO_1P27.1",
+      "pins": 5,
+      "rootSymbolAdded": true
+    },
+    {
+      "uuid": "2aa0e03f6651c109",
+      "title": "BF_TP1_0P9_SYM",
+      "part": "BF_TP1_0P9.1",
+      "pins": 1,
+      "rootSymbolAdded": true
+    }
+  ],
+  "interfaceInstances": [
+    {
+      "ref": "ANT1",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "ref": "J2",
+      "pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "ref": "J3",
+      "pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "ref": "J4",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "ref": "J5",
+      "pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "ref": "J6",
+      "pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  ],
+  "logicalDocumentCount": 91,
+  "zipCRC": null,
+  "actualAppImportVerified": true,
+  "actualENETVerified": true,
+  "actualENETSource": "exports/Butterfly-V1-complete.enet",
+  "actualENETSha256": "770f7423c3d1a253e80097225d5bfa570f63b241a0d5120804ecf9438aadfa0c",
+  "actualENETComponentCount": 52,
+  "actualInterfaceVerification": [
+    {
+      "ref": "J1",
+      "pinNets": {
+        "1": "BAT_RAW",
+        "2": "BAT_MID",
+        "3": "GND"
+      },
+      "footprint": "BF_SOLDER3_2P2_FP",
+      "addIntoBom": false,
+      "convertToPCB": true
+    },
+    {
+      "ref": "J2",
+      "pinNets": {
+        "1": "GND",
+        "2": "SERVO_V",
+        "3": "PWM_L"
+      },
+      "footprint": "BF_SOLDER3_2P2_FP",
+      "addIntoBom": false,
+      "convertToPCB": true
+    },
+    {
+      "ref": "J3",
+      "pinNets": {
+        "1": "GND",
+        "2": "SERVO_V",
+        "3": "PWM_R"
+      },
+      "footprint": "BF_SOLDER3_2P2_FP",
+      "addIntoBom": false,
+      "convertToPCB": true
+    },
+    {
+      "ref": "J4",
+      "pinNets": {
+        "1": "SERVO_EXT",
+        "2": "GND"
+      },
+      "footprint": "BF_SOLDER2_2P2_FP",
+      "addIntoBom": false,
+      "convertToPCB": true
+    },
+    {
+      "ref": "J5",
+      "pinNets": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SWDIO",
+        "4": "SWDCLK",
+        "5": "NRESET"
+      },
+      "footprint": "BF_SWD5_POGO_1P27_FP",
+      "addIntoBom": false,
+      "convertToPCB": true
+    },
+    {
+      "ref": "J6",
+      "pinNets": {
+        "1": "UART_TX",
+        "2": "UART_RX",
+        "3": "GND"
+      },
+      "footprint": "BF_SOLDER3_2P2_FP",
+      "addIntoBom": false,
+      "convertToPCB": true
+    },
+    {
+      "ref": "ANT1",
+      "pinNets": {
+        "1": "RF_50OHM",
+        "2": "GND"
+      },
+      "footprint": "BF_SOLDER2_2P2_FP",
+      "addIntoBom": false,
+      "convertToPCB": true
+    }
+  ]
+}

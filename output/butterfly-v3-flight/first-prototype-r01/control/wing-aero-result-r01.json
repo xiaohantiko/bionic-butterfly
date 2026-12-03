@@ -1,0 +1,2732 @@
+{
+  "physical_flight": "UNVERIFIED",
+  "interpretation": "Prescribed motion, twist, airspeed and polars. Feasible cases are only model candidates.",
+  "limitations": "No deformation solution, rotation or wake forces, startup, pitching equilibrium, stability, temperature or battery.",
+  "target_mass_g": 35.0,
+  "vertical_goal_N": 0.4118793,
+  "total_discretized_area_m2": 0.10392198400586687,
+  "material_inertia": {
+    "nominal_film_g": 0.8841682399219153,
+    "nominal_rods_g": 0.9516456555966796,
+    "film_rod_inertia_kgm2": 4.39303835440243e-05,
+    "wing_inertia_if_reserve_near_root_kgm2": 4.560151152201402e-05,
+    "prior_3p2g_at_160mm_inertia_kgm2": 8.192e-05
+  },
+  "source_for_method": "https://arxiv.org/html/2302.09602v2",
+  "polar_parameters_are_illustrative": {
+    "conservative": [
+      0.8,
+      0.12,
+      1.95
+    ],
+    "reference": [
+      1.05,
+      0.085,
+      1.7
+    ],
+    "optimistic": [
+      1.35,
+      0.055,
+      1.45
+    ]
+  },
+  "assumed_body_drag_area_m2": 0.0012,
+  "assumed_span_efficiency": 0.72,
+  "numerical_check_vertical_delta_N": 9.291133951622177e-06,
+  "force_outer_screen": [
+    {
+      "assumed_U_m_s": 2.0,
+      "max_vertical_ignoring_forward_N": 0.3058061070573886,
+      "forward_upper_bound_if_meeting_vertical_goal_N": null
+    },
+    {
+      "assumed_U_m_s": 2.5,
+      "max_vertical_ignoring_forward_N": 0.445645799532487,
+      "forward_upper_bound_if_meeting_vertical_goal_N": -0.19339412810735834
+    },
+    {
+      "assumed_U_m_s": 3.0,
+      "max_vertical_ignoring_forward_N": 0.615923031273487,
+      "forward_upper_bound_if_meeting_vertical_goal_N": -0.09835101261211493
+    },
+    {
+      "assumed_U_m_s": 3.5,
+      "max_vertical_ignoring_forward_N": 0.8167908033484478,
+      "forward_upper_bound_if_meeting_vertical_goal_N": -0.062491944524512205
+    },
+    {
+      "assumed_U_m_s": 4.0,
+      "max_vertical_ignoring_forward_N": 1.0483353164838343,
+      "forward_upper_bound_if_meeting_vertical_goal_N": -0.045276596329791835
+    }
+  ],
+  "conditions": [
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.022152514447608757,
+        "net_forward_N": 0.024303908431633905,
+        "peak_root_torque_Nm": 0.022886192226455226,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13460240609909432
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.022152514447608757,
+        "net_forward_N": 0.024303908431633905,
+        "peak_root_torque_Nm": 0.022886192226455226,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13460240609909432
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.022152514447608757,
+        "net_forward_N": 0.024303908431633905,
+        "peak_root_torque_Nm": 0.02393563092070366,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13980958914122968
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.06581999275631266,
+        "net_forward_N": -0.015184089162947847,
+        "peak_root_torque_Nm": 0.02477705967920289,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.12323211546232567
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 10,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.035317702852405534,
+        "net_forward_N": 0.0024441386048191043,
+        "peak_root_torque_Nm": 0.020620375695493073,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.12361706504616647
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.035317702852405534,
+        "net_forward_N": 0.0024441386048191043,
+        "peak_root_torque_Nm": 0.022206537991188473,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.12882663801924182
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.10299841545460693,
+        "net_forward_N": -0.04908816671987044,
+        "peak_root_torque_Nm": 0.03052470969769026,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.14913204861932006
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.1538838087835135,
+        "net_forward_N": -0.09050746488000068,
+        "peak_root_torque_Nm": 0.03468866624348731,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.16034221291413484
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.21973756331853078,
+        "net_forward_N": -0.1481292949175429,
+        "peak_root_torque_Nm": 0.04539738011745587,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.21106266592763698
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.29913655502714837,
+        "net_forward_N": -0.21257336770791116,
+        "peak_root_torque_Nm": 0.05255066166931367,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24465242076136748
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 10,
+        "lag_deg": 0,
+        "vertical_N": 0.39273487507346455,
+        "net_forward_N": -0.29911824523966096,
+        "peak_root_torque_Nm": 0.06929602815449462,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.3257675392762021
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.01769419560121506,
+        "net_forward_N": 0.0318988798165195,
+        "peak_root_torque_Nm": 0.019969383536429054,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.11933591640081842
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.01769419560121506,
+        "net_forward_N": 0.0318988798165195,
+        "peak_root_torque_Nm": 0.019969383536429054,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.11933591640081842
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.01769419560121506,
+        "net_forward_N": 0.0318988798165195,
+        "peak_root_torque_Nm": 0.021159111913288713,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.1250733825096141
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.07045935676305937,
+        "net_forward_N": 0.0026551792941204174,
+        "peak_root_torque_Nm": 0.02503545984124628,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.1268583054161552
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.07045935676305937,
+        "net_forward_N": 0.0026551792941204174,
+        "peak_root_torque_Nm": 0.02503545984124628,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.1268583054161552
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.07045935676305937,
+        "net_forward_N": 0.0026551792941204174,
+        "peak_root_torque_Nm": 0.02634754861152628,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13301542850457976
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.12098541600002771,
+        "net_forward_N": -0.0277601791162926,
+        "peak_root_torque_Nm": 0.029196230472521113,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13661072884448175
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 10,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.06506279240673793,
+        "net_forward_N": 0.0060776564132767,
+        "peak_root_torque_Nm": 0.023048024000414034,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13086083924155592
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.06506279240673793,
+        "net_forward_N": 0.0060776564132767,
+        "peak_root_torque_Nm": 0.024895386942222777,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13582447429230007
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.18777294530894836,
+        "net_forward_N": -0.0663035149494864,
+        "peak_root_torque_Nm": 0.03858800220655462,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.1783919603271843
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 5,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.05122039297690486,
+        "net_forward_N": 0.001186827426837369,
+        "peak_root_torque_Nm": 0.025462791253906544,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.16916360627645136
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.05122039297690486,
+        "net_forward_N": 0.001186827426837369,
+        "peak_root_torque_Nm": 0.0271121249948083,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.17222398350841797
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.27336800813525675,
+        "net_forward_N": -0.11721419633349812,
+        "peak_root_torque_Nm": 0.045301841927327294,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.21256979529195155
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.377647736981257,
+        "net_forward_N": -0.17508466049209753,
+        "peak_root_torque_Nm": 0.061124090271200124,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.29071554513501024
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.5014084262696817,
+        "net_forward_N": -0.24588247144253897,
+        "peak_root_torque_Nm": 0.07157761482586525,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.3485299357520603
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.012470659348647726,
+        "net_forward_N": 0.041012845478382215,
+        "peak_root_torque_Nm": 0.017171827812838096,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.10592847923356097
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.012470659348647726,
+        "net_forward_N": 0.041012845478382215,
+        "peak_root_torque_Nm": 0.017171827812838096,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.10592847923356097
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.012470659348647726,
+        "net_forward_N": 0.041012845478382215,
+        "peak_root_torque_Nm": 0.01853905953787441,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.11220993900804478
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.07764375763186518,
+        "net_forward_N": 0.021169337320579736,
+        "peak_root_torque_Nm": 0.026132346733977987,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13524179934804217
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.07764375763186518,
+        "net_forward_N": 0.021169337320579736,
+        "peak_root_torque_Nm": 0.026132346733977987,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.13524179934804217
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.07764375763186518,
+        "net_forward_N": 0.021169337320579736,
+        "peak_root_torque_Nm": 0.0274527965901021,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.14083981341938695
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.14512571655623105,
+        "net_forward_N": -0.010143606967625549,
+        "peak_root_torque_Nm": 0.032593064656888104,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.15252971191680273
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 15,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.11384477367660821,
+        "net_forward_N": 0.010388606837601153,
+        "peak_root_torque_Nm": 0.029699080374325733,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.15089895560928818
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.11384477367660821,
+        "net_forward_N": 0.010388606837601153,
+        "peak_root_torque_Nm": 0.031236869160827022,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.15664576270196603
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.23228071436653833,
+        "net_forward_N": -0.05395038864808083,
+        "peak_root_torque_Nm": 0.038940988237983906,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.18196616005178376
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 10,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.12461681958097044,
+        "net_forward_N": 0.002985316820560668,
+        "peak_root_torque_Nm": 0.028399277059971775,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.1447075805403529
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.12461681958097044,
+        "net_forward_N": 0.002985316820560668,
+        "peak_root_torque_Nm": 0.030453880686876676,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.150866640724824
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.3424432182391106,
+        "net_forward_N": -0.09593319248307926,
+        "peak_root_torque_Nm": 0.05333011294487732,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2545089428673657
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 5,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.09327204874192223,
+        "net_forward_N": 0.009632429899984689,
+        "peak_root_torque_Nm": 0.031344231134477415,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.1966597956616165
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.09327204874192223,
+        "net_forward_N": 0.009632429899984689,
+        "peak_root_torque_Nm": 0.033011116643707844,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.19950770028282927
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.4764879197540102,
+        "net_forward_N": -0.1582549421880773,
+        "peak_root_torque_Nm": 0.06277474990224817,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.30911699452431646
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 0,
+        "tip_twist_amplitude_deg": 10,
+        "lag_deg": 0,
+        "vertical_N": 2.0238440553062748e-17,
+        "net_forward_N": 0.004031700453918053,
+        "peak_root_torque_Nm": 0.04777412812960387,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.4076064836353539
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 2.0238440553062748e-17,
+        "net_forward_N": 0.004031700453918053,
+        "peak_root_torque_Nm": 0.048577317354008547,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.4081666129045722
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 32,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.6344640181083838,
+        "net_forward_N": -0.21485169612101074,
+        "peak_root_torque_Nm": 0.08615641292709467,
+        "drive_limit_fraction": 0.026041666666666668,
+        "positive_mech_power_both_W": 0.42525545718388297
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.03398654384064873,
+        "net_forward_N": 0.03797485692442797,
+        "peak_root_torque_Nm": 0.035495118796345364,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.26115062038056697
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.03398654384064873,
+        "net_forward_N": 0.03797485692442797,
+        "peak_root_torque_Nm": 0.035495118796345364,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.26115062038056697
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.03398654384064873,
+        "net_forward_N": 0.03797485692442797,
+        "peak_root_torque_Nm": 0.0365454720200914,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.26787884242714766
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.08190452641906563,
+        "net_forward_N": -0.00869410077284695,
+        "peak_root_torque_Nm": 0.03725541551154423,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23827746258987034
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 15,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.06396140537553324,
+        "net_forward_N": 0.003266981177562993,
+        "peak_root_torque_Nm": 0.03471741197661229,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24199764150096217
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.06396140537553324,
+        "net_forward_N": 0.003266981177562993,
+        "peak_root_torque_Nm": 0.03605962512494115,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24915030226964432
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.11943654181966713,
+        "net_forward_N": -0.04118345175898303,
+        "peak_root_torque_Nm": 0.039683436496550935,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23972524811556906
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 5,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.032616387637413154,
+        "net_forward_N": 0.0041993711005318905,
+        "peak_root_torque_Nm": 0.02759678794188061,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23376882760760057
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.032616387637413154,
+        "net_forward_N": 0.0041993711005318905,
+        "peak_root_torque_Nm": 0.02963008999312336,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2397261478469598
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.1687819307682679,
+        "net_forward_N": -0.08816007599038776,
+        "peak_root_torque_Nm": 0.04863747595344583,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2926002780094883
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.2309514648902379,
+        "net_forward_N": -0.14141791387500102,
+        "peak_root_torque_Nm": 0.053896644464425256,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.31012606584597874
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.3079401350008565,
+        "net_forward_N": -0.21360081221817742,
+        "peak_root_torque_Nm": 0.06857328915503909,
+        "drive_limit_fraction": 0.109375,
+        "positive_mech_power_both_W": 0.4007937675339946
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.39790448007553764,
+        "net_forward_N": -0.28956586208948754,
+        "peak_root_torque_Nm": 0.07726238263444835,
+        "drive_limit_fraction": 0.140625,
+        "positive_mech_power_both_W": 0.4458716153323714
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.02715516049871373,
+        "net_forward_N": 0.04984199971331171,
+        "peak_root_torque_Nm": 0.03089968589383408,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23113095891767935
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.02715516049871373,
+        "net_forward_N": 0.04984199971331171,
+        "peak_root_torque_Nm": 0.03089968589383408,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23113095891767935
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.02715516049871373,
+        "net_forward_N": 0.04984199971331171,
+        "peak_root_torque_Nm": 0.03209230569295131,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2385958452202074
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.08221223075878432,
+        "net_forward_N": 0.018197389372420856,
+        "peak_root_torque_Nm": 0.0363845052037068,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23909852879325785
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.08221223075878432,
+        "net_forward_N": 0.018197389372420856,
+        "peak_root_torque_Nm": 0.0363845052037068,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23909852879325785
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.08221223075878432,
+        "net_forward_N": 0.018197389372420856,
+        "peak_root_torque_Nm": 0.03767782192390354,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24675915779345026
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.13387402549445182,
+        "net_forward_N": -0.012679331325310912,
+        "peak_root_torque_Nm": 0.04131285639334106,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2524093791547672
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 15,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.10493068730290224,
+        "net_forward_N": 0.009111493876049207,
+        "peak_root_torque_Nm": 0.038014225187105656,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.25459985701636334
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.10493068730290224,
+        "net_forward_N": 0.009111493876049207,
+        "peak_root_torque_Nm": 0.039539593483588,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2616813223951716
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.19952854589854227,
+        "net_forward_N": -0.05510828443888992,
+        "peak_root_torque_Nm": 0.04658634220948821,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2681681759933528
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 10,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.1072172909988729,
+        "net_forward_N": 0.0034962539942580678,
+        "peak_root_torque_Nm": 0.035931892945253174,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.25207541197832267
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.1072172909988729,
+        "net_forward_N": 0.0034962539942580678,
+        "peak_root_torque_Nm": 0.03790400088287218,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.25865548701232527
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.28144243581114947,
+        "net_forward_N": -0.10359924210857249,
+        "peak_root_torque_Nm": 0.05998947537880122,
+        "drive_limit_fraction": 0.06770833333333333,
+        "positive_mech_power_both_W": 0.34576389585774714
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 5,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.07678426793984681,
+        "net_forward_N": 0.0018544178544333823,
+        "peak_root_torque_Nm": 0.03936028434603081,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.329557178953815
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.07678426793984681,
+        "net_forward_N": 0.0018544178544333823,
+        "peak_root_torque_Nm": 0.041034639769423835,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.33313990750411066
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.3815974308697343,
+        "net_forward_N": -0.16575072902991764,
+        "peak_root_torque_Nm": 0.06831949189434214,
+        "drive_limit_fraction": 0.11458333333333333,
+        "positive_mech_power_both_W": 0.3996473760758141
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.4983670034621173,
+        "net_forward_N": -0.2342745087805679,
+        "peak_root_torque_Nm": 0.08903550222806311,
+        "drive_limit_fraction": 0.18229166666666666,
+        "positive_mech_power_both_W": 0.5252783227016399
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.019153842276658797,
+        "net_forward_N": 0.06408257105997221,
+        "peak_root_torque_Nm": 0.02648289301644647,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.20473247687274823
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.019153842276658797,
+        "net_forward_N": 0.06408257105997221,
+        "peak_root_torque_Nm": 0.02648289301644647,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.20473247687274823
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.019153842276658797,
+        "net_forward_N": 0.06408257105997221,
+        "peak_root_torque_Nm": 0.02785335411250939,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.21296930643934808
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.084749127663772,
+        "net_forward_N": 0.04693844413101406,
+        "peak_root_torque_Nm": 0.036573733592978594,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24821305916789838
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.084749127663772,
+        "net_forward_N": 0.04693844413101406,
+        "peak_root_torque_Nm": 0.036573733592978594,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24821305916789838
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.084749127663772,
+        "net_forward_N": 0.04693844413101406,
+        "peak_root_torque_Nm": 0.03789710674563492,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.25503816428265774
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.15381129372151056,
+        "net_forward_N": 0.015896646994356868,
+        "peak_root_torque_Nm": 0.04451605390035293,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.275242382539519
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.15381129372151056,
+        "net_forward_N": 0.015896646994356868,
+        "peak_root_torque_Nm": 0.04451605390035293,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.275242382539519
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.15381129372151056,
+        "net_forward_N": 0.015896646994356868,
+        "peak_root_torque_Nm": 0.045864188633675085,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2836864859301569
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.24144867687037178,
+        "net_forward_N": -0.027993918638786343,
+        "peak_root_torque_Nm": 0.0525715745717089,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.3027410303774101
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 15,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.18927522140203287,
+        "net_forward_N": 0.007392560904795006,
+        "peak_root_torque_Nm": 0.04739127381120518,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2943620137330328
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.18927522140203287,
+        "net_forward_N": 0.007392560904795006,
+        "peak_root_torque_Nm": 0.04899693964798783,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.3033037176624153
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.3478754246920359,
+        "net_forward_N": -0.08429748226262629,
+        "peak_root_torque_Nm": 0.060440834246628265,
+        "drive_limit_fraction": 0.07291666666666667,
+        "positive_mech_power_both_W": 0.35540265635114004
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 10,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.18666058473151906,
+        "net_forward_N": 0.004664557532126028,
+        "peak_root_torque_Nm": 0.04380834530677908,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.28007067136745717
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.18666058473151906,
+        "net_forward_N": 0.004664557532126028,
+        "peak_root_torque_Nm": 0.0459624334531734,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.288979561719849
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.4761984268288387,
+        "net_forward_N": -0.13257361409177768,
+        "peak_root_torque_Nm": 0.08012935153718562,
+        "drive_limit_fraction": 0.15625,
+        "positive_mech_power_both_W": 0.4765454314667945
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 5,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.1298354526377556,
+        "net_forward_N": 0.020562279187169567,
+        "peak_root_torque_Nm": 0.04818502492315884,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.3866634002391602
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.1298354526377556,
+        "net_forward_N": 0.020562279187169567,
+        "peak_root_torque_Nm": 0.04984595097118942,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.39002307914137413
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 0,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.628306226539553,
+        "net_forward_N": -0.2061695627765362,
+        "peak_root_torque_Nm": 0.09181419957135115,
+        "drive_limit_fraction": 0.19270833333333334,
+        "positive_mech_power_both_W": 0.5602920729662819
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 0,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 2.3707887505016363e-17,
+        "net_forward_N": 0.02162289618549522,
+        "peak_root_torque_Nm": 0.05293473350413513,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.5671513799678045
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 2.3707887505016363e-17,
+        "net_forward_N": 0.02162289618549522,
+        "peak_root_torque_Nm": 0.05411488710096277,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.5682102678496714
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.03080226933724244,
+        "net_forward_N": 0.03797485692442797,
+        "peak_root_torque_Nm": 0.035495118796345364,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.26115062038056697
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.03080226933724244,
+        "net_forward_N": 0.03797485692442797,
+        "peak_root_torque_Nm": 0.035495118796345364,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.26115062038056697
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.03080226933724244,
+        "net_forward_N": 0.03797485692442797,
+        "peak_root_torque_Nm": 0.0365454720200914,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.26787884242714766
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.0742307100871482,
+        "net_forward_N": -0.00869410077284695,
+        "peak_root_torque_Nm": 0.03725541551154423,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23827746258987034
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 15,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.05796871976165363,
+        "net_forward_N": 0.003266981177562993,
+        "peak_root_torque_Nm": 0.03471741197661229,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24199764150096217
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.05796871976165363,
+        "net_forward_N": 0.003266981177562993,
+        "peak_root_torque_Nm": 0.03605962512494115,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24915030226964432
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.10824626790789282,
+        "net_forward_N": -0.04118345175898303,
+        "peak_root_torque_Nm": 0.039683436496550935,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23972524811556906
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 5,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.02956048610079347,
+        "net_forward_N": 0.0041993711005318905,
+        "peak_root_torque_Nm": 0.02759678794188061,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23376882760760057
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.02956048610079347,
+        "net_forward_N": 0.0041993711005318905,
+        "peak_root_torque_Nm": 0.02963008999312336,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2397261478469598
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.15296837816636188,
+        "net_forward_N": -0.08816007599038776,
+        "peak_root_torque_Nm": 0.04863747595344583,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2926002780094883
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.2093131110575441,
+        "net_forward_N": -0.14141791387500102,
+        "peak_root_torque_Nm": 0.053896644464425256,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.31012606584597874
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.2790885422923935,
+        "net_forward_N": -0.21360081221817742,
+        "peak_root_torque_Nm": 0.06857328915503909,
+        "drive_limit_fraction": 0.109375,
+        "positive_mech_power_both_W": 0.4007937675339946
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.3606239287892293,
+        "net_forward_N": -0.28956586208948754,
+        "peak_root_torque_Nm": 0.07726238263444835,
+        "drive_limit_fraction": 0.140625,
+        "positive_mech_power_both_W": 0.4458716153323714
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.024610933418214298,
+        "net_forward_N": 0.04984199971331171,
+        "peak_root_torque_Nm": 0.03089968589383408,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23113095891767935
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.024610933418214298,
+        "net_forward_N": 0.04984199971331171,
+        "peak_root_torque_Nm": 0.03089968589383408,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23113095891767935
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.024610933418214298,
+        "net_forward_N": 0.04984199971331171,
+        "peak_root_torque_Nm": 0.03209230569295131,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2385958452202074
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.07450958492634023,
+        "net_forward_N": 0.018197389372420856,
+        "peak_root_torque_Nm": 0.0363845052037068,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23909852879325785
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.07450958492634023,
+        "net_forward_N": 0.018197389372420856,
+        "peak_root_torque_Nm": 0.0363845052037068,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.23909852879325785
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.07450958492634023,
+        "net_forward_N": 0.018197389372420856,
+        "peak_root_torque_Nm": 0.03767782192390354,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24675915779345026
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.12133107178756468,
+        "net_forward_N": -0.012679331325310912,
+        "peak_root_torque_Nm": 0.04131285639334106,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2524093791547672
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 15,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.09509949900172804,
+        "net_forward_N": 0.009111493876049207,
+        "peak_root_torque_Nm": 0.038014225187105656,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.25459985701636334
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.09509949900172804,
+        "net_forward_N": 0.009111493876049207,
+        "peak_root_torque_Nm": 0.039539593483588,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2616813223951716
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.18083427488394846,
+        "net_forward_N": -0.05510828443888992,
+        "peak_root_torque_Nm": 0.04658634220948821,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2681681759933528
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 10,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.09717186573725302,
+        "net_forward_N": 0.0034962539942580678,
+        "peak_root_torque_Nm": 0.035931892945253174,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.25207541197832267
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.09717186573725302,
+        "net_forward_N": 0.0034962539942580678,
+        "peak_root_torque_Nm": 0.03790400088287218,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.25865548701232527
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.2550734711782073,
+        "net_forward_N": -0.10359924210857249,
+        "peak_root_torque_Nm": 0.05998947537880122,
+        "drive_limit_fraction": 0.06770833333333333,
+        "positive_mech_power_both_W": 0.34576389585774714
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 5,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.06959017995579175,
+        "net_forward_N": 0.0018544178544333823,
+        "peak_root_torque_Nm": 0.03936028434603081,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.329557178953815
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.06959017995579175,
+        "net_forward_N": 0.0018544178544333823,
+        "peak_root_torque_Nm": 0.041034639769423835,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.33313990750411066
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.34584472311041997,
+        "net_forward_N": -0.16575072902991764,
+        "peak_root_torque_Nm": 0.06831949189434214,
+        "drive_limit_fraction": 0.11458333333333333,
+        "positive_mech_power_both_W": 0.3996473760758141
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.45167389603983804,
+        "net_forward_N": -0.2342745087805679,
+        "peak_root_torque_Nm": 0.08903550222806311,
+        "drive_limit_fraction": 0.18229166666666666,
+        "positive_mech_power_both_W": 0.5252783227016399
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.01735927640700766,
+        "net_forward_N": 0.06408257105997221,
+        "peak_root_torque_Nm": 0.02648289301644647,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.20473247687274823
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.01735927640700766,
+        "net_forward_N": 0.06408257105997221,
+        "peak_root_torque_Nm": 0.02648289301644647,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.20473247687274823
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.01735927640700766,
+        "net_forward_N": 0.06408257105997221,
+        "peak_root_torque_Nm": 0.02785335411250939,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.21296930643934808
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.07680879434623973,
+        "net_forward_N": 0.04693844413101406,
+        "peak_root_torque_Nm": 0.036573733592978594,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24821305916789838
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.07680879434623973,
+        "net_forward_N": 0.04693844413101406,
+        "peak_root_torque_Nm": 0.036573733592978594,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.24821305916789838
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.07680879434623973,
+        "net_forward_N": 0.04693844413101406,
+        "peak_root_torque_Nm": 0.03789710674563492,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.25503816428265774
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.1394003732339864,
+        "net_forward_N": 0.015896646994356868,
+        "peak_root_torque_Nm": 0.04451605390035293,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.275242382539519
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.1394003732339864,
+        "net_forward_N": 0.015896646994356868,
+        "peak_root_torque_Nm": 0.04451605390035293,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.275242382539519
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.1394003732339864,
+        "net_forward_N": 0.015896646994356868,
+        "peak_root_torque_Nm": 0.045864188633675085,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2836864859301569
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.21882681601731382,
+        "net_forward_N": -0.027993918638786343,
+        "peak_root_torque_Nm": 0.0525715745717089,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.3027410303774101
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 15,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.17154160704974838,
+        "net_forward_N": 0.007392560904795006,
+        "peak_root_torque_Nm": 0.04739127381120518,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.2943620137330328
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.17154160704974838,
+        "net_forward_N": 0.007392560904795006,
+        "peak_root_torque_Nm": 0.04899693964798783,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.3033037176624153
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.3152822063170739,
+        "net_forward_N": -0.08429748226262629,
+        "peak_root_torque_Nm": 0.060440834246628265,
+        "drive_limit_fraction": 0.07291666666666667,
+        "positive_mech_power_both_W": 0.35540265635114004
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 10,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.16917194147499015,
+        "net_forward_N": 0.004664557532126028,
+        "peak_root_torque_Nm": 0.04380834530677908,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.28007067136745717
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.16917194147499015,
+        "net_forward_N": 0.004664557532126028,
+        "peak_root_torque_Nm": 0.0459624334531734,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.288979561719849
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.4315823424095789,
+        "net_forward_N": -0.13257361409177768,
+        "peak_root_torque_Nm": 0.08012935153718562,
+        "drive_limit_fraction": 0.15625,
+        "positive_mech_power_both_W": 0.4765454314667945
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 5,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.11767088175902606,
+        "net_forward_N": 0.020562279187169567,
+        "peak_root_torque_Nm": 0.04818502492315884,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.3866634002391602
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 0.11767088175902606,
+        "net_forward_N": 0.020562279187169567,
+        "peak_root_torque_Nm": 0.04984595097118942,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.39002307914137413
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 40,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.5694388257564104,
+        "net_forward_N": -0.2061695627765362,
+        "peak_root_torque_Nm": 0.09181419957135115,
+        "drive_limit_fraction": 0.19270833333333334,
+        "positive_mech_power_both_W": 0.5602920729662819
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": {
+        "bias_deg": 0,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 2.544261098099317e-17,
+        "net_forward_N": 0.02162289618549522,
+        "peak_root_torque_Nm": 0.05293473350413513,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.5671513799678045
+      },
+      "feasible_cases_at_1p2_weight_in_model": 0,
+      "same_candidate_with_inertia_at_160mm": {
+        "vertical_N": 2.544261098099317e-17,
+        "net_forward_N": 0.02162289618549522,
+        "peak_root_torque_Nm": 0.05411488710096277,
+        "drive_limit_fraction": 0.0,
+        "positive_mech_power_both_W": 0.5682102678496714
+      }
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.0467643399976056,
+        "net_forward_N": 0.059335713944418715,
+        "peak_root_torque_Nm": 0.05519919372648795,
+        "drive_limit_fraction": 0.265625,
+        "positive_mech_power_both_W": 0.5078602997326631
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.09396883664281992,
+        "net_forward_N": 0.002924617747440253,
+        "peak_root_torque_Nm": 0.05671236714763872,
+        "drive_limit_fraction": 0.19270833333333334,
+        "positive_mech_power_both_W": 0.46500434299406807
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.1288736633680805,
+        "net_forward_N": -0.0320891095223917,
+        "peak_root_torque_Nm": 0.059284618037406395,
+        "drive_limit_fraction": 0.18229166666666666,
+        "positive_mech_power_both_W": 0.46236749393575494
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.17132752465072787,
+        "net_forward_N": -0.07644298040560522,
+        "peak_root_torque_Nm": 0.06252183424640773,
+        "drive_limit_fraction": 0.1875,
+        "positive_mech_power_both_W": 0.4661128896656089
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.2248932421126694,
+        "net_forward_N": -0.13775011873498086,
+        "peak_root_torque_Nm": 0.07570412748075507,
+        "drive_limit_fraction": 0.21354166666666666,
+        "positive_mech_power_both_W": 0.5679474990242664
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.2890580597459537,
+        "net_forward_N": -0.2027990099691082,
+        "peak_root_torque_Nm": 0.08219855981242906,
+        "drive_limit_fraction": 0.22395833333333334,
+        "positive_mech_power_both_W": 0.5935912245755911
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.36521730062799124,
+        "net_forward_N": -0.29156483569645303,
+        "peak_root_torque_Nm": 0.10177649075003133,
+        "drive_limit_fraction": 0.25,
+        "positive_mech_power_both_W": 0.753342452253706
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.03738347466340743,
+        "net_forward_N": 0.07787812455204955,
+        "peak_root_torque_Nm": 0.047972673419319906,
+        "drive_limit_fraction": 0.24479166666666666,
+        "positive_mech_power_both_W": 0.4489600941516721
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.08843622160520044,
+        "net_forward_N": 0.04300312826107161,
+        "peak_root_torque_Nm": 0.05379754490046454,
+        "drive_limit_fraction": 0.19791666666666666,
+        "positive_mech_power_both_W": 0.4552978352067816
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.13564723128580353,
+        "net_forward_N": 0.011213873841117113,
+        "peak_root_torque_Nm": 0.05948886877640755,
+        "drive_limit_fraction": 0.18229166666666666,
+        "positive_mech_power_both_W": 0.4744978909043584
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.19453491690613367,
+        "net_forward_N": -0.03158546439311184,
+        "peak_root_torque_Nm": 0.065818422561373,
+        "drive_limit_fraction": 0.19270833333333334,
+        "positive_mech_power_both_W": 0.49463170431471193
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.26511377149850884,
+        "net_forward_N": -0.08610669443576549,
+        "peak_root_torque_Nm": 0.0724100159895913,
+        "drive_limit_fraction": 0.21354166666666666,
+        "positive_mech_power_both_W": 0.5188535513870175
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.34899287741750956,
+        "net_forward_N": -0.14466294045166056,
+        "peak_root_torque_Nm": 0.09089447575962319,
+        "drive_limit_fraction": 0.23958333333333334,
+        "positive_mech_power_both_W": 0.6582780781015111
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.4493133484446917,
+        "net_forward_N": -0.21791829414349065,
+        "peak_root_torque_Nm": 0.10115500277239244,
+        "drive_limit_fraction": 0.2552083333333333,
+        "positive_mech_power_both_W": 0.7330439479131986
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.026401749888513903,
+        "net_forward_N": 0.10012901728120659,
+        "peak_root_torque_Nm": 0.04103208215005233,
+        "drive_limit_fraction": 0.21875,
+        "positive_mech_power_both_W": 0.39709833688235124
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.08427204364989137,
+        "net_forward_N": 0.0867268723041648,
+        "peak_root_torque_Nm": 0.05219880112619711,
+        "drive_limit_fraction": 0.21354166666666666,
+        "positive_mech_power_both_W": 0.4599719461177953
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.14706855516403702,
+        "net_forward_N": 0.056437481052298503,
+        "peak_root_torque_Nm": 0.061685902061734334,
+        "drive_limit_fraction": 0.1875,
+        "positive_mech_power_both_W": 0.5045455023994138
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.2259723166971984,
+        "net_forward_N": 0.012693994386227415,
+        "peak_root_torque_Nm": 0.07173703674347807,
+        "drive_limit_fraction": 0.20833333333333334,
+        "positive_mech_power_both_W": 0.5436328983085978
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.3202725729843769,
+        "net_forward_N": -0.04374049787310364,
+        "peak_root_torque_Nm": 0.08177753300011419,
+        "drive_limit_fraction": 0.22916666666666666,
+        "positive_mech_power_both_W": 0.5869899287816125
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.4302294666671009,
+        "net_forward_N": -0.11257868321146261,
+        "peak_root_torque_Nm": 0.0916115808534236,
+        "drive_limit_fraction": 0.24479166666666666,
+        "positive_mech_power_both_W": 0.6711877364920191
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "half_stroke_deg": 50,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.5565933867755235,
+        "net_forward_N": -0.1661778876325302,
+        "peak_root_torque_Nm": 0.11771171110803115,
+        "drive_limit_fraction": 0.28125,
+        "positive_mech_power_both_W": 0.8676263641064487
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.0553817474672793,
+        "net_forward_N": 0.06920917674476999,
+        "peak_root_torque_Nm": 0.06450907027227297,
+        "drive_limit_fraction": 0.3697916666666667,
+        "positive_mech_power_both_W": 0.6409203183337325
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.10673030141695672,
+        "net_forward_N": 0.008742538925759612,
+        "peak_root_torque_Nm": 0.06593578360059532,
+        "drive_limit_fraction": 0.34375,
+        "positive_mech_power_both_W": 0.58854792091054
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.14432153975861364,
+        "net_forward_N": -0.027519899061429633,
+        "peak_root_torque_Nm": 0.06856802132863526,
+        "drive_limit_fraction": 0.3333333333333333,
+        "positive_mech_power_both_W": 0.5838453141062523
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.18970329045297,
+        "net_forward_N": -0.07253400905237851,
+        "peak_root_torque_Nm": 0.07191034546358341,
+        "drive_limit_fraction": 0.3177083333333333,
+        "positive_mech_power_both_W": 0.5869495933158096
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.2450320271359239,
+        "net_forward_N": -0.13606120749038766,
+        "peak_root_torque_Nm": 0.08578880022984281,
+        "drive_limit_fraction": 0.34375,
+        "positive_mech_power_both_W": 0.7069955048421791
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.31275167452387753,
+        "net_forward_N": -0.20109034820618674,
+        "peak_root_torque_Nm": 0.09257507509822402,
+        "drive_limit_fraction": 0.328125,
+        "positive_mech_power_both_W": 0.7344459484663443
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "conservative",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 20,
+        "lag_deg": 0,
+        "vertical_N": 0.3909001249417117,
+        "net_forward_N": -0.2927135192309342,
+        "peak_root_torque_Nm": 0.11285588246805134,
+        "drive_limit_fraction": 0.3802083333333333,
+        "positive_mech_power_both_W": 0.9190607858691958
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.044260363247063755,
+        "net_forward_N": 0.0908370444775106,
+        "peak_root_torque_Nm": 0.05610705282741963,
+        "drive_limit_fraction": 0.3489583333333333,
+        "positive_mech_power_both_W": 0.5668626919329345
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.09862105979802076,
+        "net_forward_N": 0.054620197255694836,
+        "peak_root_torque_Nm": 0.062043439400717916,
+        "drive_limit_fraction": 0.34375,
+        "positive_mech_power_both_W": 0.5716331518148322
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.14896673591111445,
+        "net_forward_N": 0.022396202945157345,
+        "peak_root_torque_Nm": 0.06799125405608898,
+        "drive_limit_fraction": 0.3385416666666667,
+        "positive_mech_power_both_W": 0.5934457590554574
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.21164754216283124,
+        "net_forward_N": -0.020657857689366864,
+        "peak_root_torque_Nm": 0.07470417684971992,
+        "drive_limit_fraction": 0.3229166666666667,
+        "positive_mech_power_both_W": 0.61735797730542
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.2864755102578147,
+        "net_forward_N": -0.07524360517404013,
+        "peak_root_torque_Nm": 0.08176474585170444,
+        "drive_limit_fraction": 0.2864583333333333,
+        "positive_mech_power_both_W": 0.6431887283753907
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.37379221973728244,
+        "net_forward_N": -0.14191042772073822,
+        "peak_root_torque_Nm": 0.08899203452086608,
+        "drive_limit_fraction": 0.2604166666666667,
+        "positive_mech_power_both_W": 0.6835474364182322
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "reference",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 30,
+        "lag_deg": 0,
+        "vertical_N": 0.4782451154373875,
+        "net_forward_N": -0.20815992740825595,
+        "peak_root_torque_Nm": 0.11188267102025648,
+        "drive_limit_fraction": 0.28125,
+        "positive_mech_power_both_W": 0.8663961508777182
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 0.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.031237507518083397,
+        "net_forward_N": 0.11679048575679936,
+        "peak_root_torque_Nm": 0.04802592039109543,
+        "drive_limit_fraction": 0.328125,
+        "positive_mech_power_both_W": 0.5016940616241631
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.09164128124376002,
+        "net_forward_N": 0.10495740363656669,
+        "peak_root_torque_Nm": 0.059546358220695476,
+        "drive_limit_fraction": 0.34375,
+        "positive_mech_power_both_W": 0.5720391375248098
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 1.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.15830183502977957,
+        "net_forward_N": 0.07508390837243002,
+        "peak_root_torque_Nm": 0.06956325910016123,
+        "drive_limit_fraction": 0.34375,
+        "positive_mech_power_both_W": 0.6247218392342929
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.2422076568787673,
+        "net_forward_N": 0.03149292028744573,
+        "peak_root_torque_Nm": 0.08034939634684142,
+        "drive_limit_fraction": 0.3385416666666667,
+        "positive_mech_power_both_W": 0.6726100723461221
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 2.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.34224589103639674,
+        "net_forward_N": -0.0249420393092531,
+        "peak_root_torque_Nm": 0.09123550285589918,
+        "drive_limit_fraction": 0.296875,
+        "positive_mech_power_both_W": 0.7184718630852113
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.0,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.45850984193373506,
+        "net_forward_N": -0.09384906220617047,
+        "peak_root_torque_Nm": 0.10197636653705151,
+        "drive_limit_fraction": 0.2708333333333333,
+        "positive_mech_power_both_W": 0.7943951531186867
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    },
+    {
+      "freq_hz": 3,
+      "half_stroke_deg": 45,
+      "mean_dihedral_deg": 25,
+      "hypothetical_polar": "optimistic",
+      "prescribed_forward_speed_m_s": 3.5,
+      "most_vertical_of_all": {
+        "bias_deg": 20,
+        "tip_twist_amplitude_deg": 40,
+        "lag_deg": 0,
+        "vertical_N": 0.5913840336065214,
+        "net_forward_N": -0.1750998708398751,
+        "peak_root_torque_Nm": 0.11249059287927969,
+        "drive_limit_fraction": 0.2916666666666667,
+        "positive_mech_power_both_W": 0.9013118382720627
+      },
+      "best_with_nonnegative_net_forward_and_no_speed_torque_clip": null,
+      "feasible_cases_at_1p2_weight_in_model": 0
+    }
+  ]
+}

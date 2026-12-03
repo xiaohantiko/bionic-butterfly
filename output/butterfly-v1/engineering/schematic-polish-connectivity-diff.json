@@ -1,0 +1,176 @@
+[
+  {
+    "ref": "C1",
+    "pin": "1",
+    "expected": "DEC1",
+    "observed": "$1N31"
+  },
+  {
+    "ref": "C12",
+    "pin": "1",
+    "expected": "3V3",
+    "observed": "$2N6"
+  },
+  {
+    "ref": "C15",
+    "pin": "1",
+    "expected": "SW_CT",
+    "observed": "$2N21"
+  },
+  {
+    "ref": "C4",
+    "pin": "1",
+    "expected": "DEC4",
+    "observed": "$1N36"
+  },
+  {
+    "ref": "C6",
+    "pin": "1",
+    "expected": "3V3",
+    "observed": "$1N41"
+  },
+  {
+    "ref": "C9",
+    "pin": "2",
+    "expected": "GND",
+    "observed": "$1N51"
+  },
+  {
+    "ref": "JP2",
+    "pin": "1",
+    "expected": "SERVO_EXT",
+    "observed": "$2N11"
+  },
+  {
+    "ref": "R1",
+    "pin": "2",
+    "expected": "3V3",
+    "observed": "$3N16"
+  },
+  {
+    "ref": "R11",
+    "pin": "2",
+    "expected": "GND",
+    "observed": "$3N26"
+  },
+  {
+    "ref": "R12",
+    "pin": "1",
+    "expected": "PWM_L_MCU",
+    "observed": "$3N31"
+  },
+  {
+    "ref": "R15",
+    "pin": "2",
+    "expected": "GND",
+    "observed": "$3N36"
+  },
+  {
+    "ref": "R2",
+    "pin": "2",
+    "expected": "3V3",
+    "observed": "$1N56"
+  },
+  {
+    "ref": "R3",
+    "pin": "1",
+    "expected": "SERVO_EN_MCU",
+    "observed": "$2N26"
+  },
+  {
+    "ref": "R6",
+    "pin": "2",
+    "expected": "SERVO_V",
+    "observed": "$2N31"
+  },
+  {
+    "ref": "R7",
+    "pin": "1",
+    "expected": "CURRENT_OUT",
+    "observed": "$2N41"
+  },
+  {
+    "ref": "R9",
+    "pin": "1",
+    "expected": "VBAT_SENSE",
+    "observed": "$3N21"
+  },
+  {
+    "ref": "U1",
+    "pin": "17",
+    "expected": "IMU_INT",
+    "observed": "$1N21"
+  },
+  {
+    "ref": "U1",
+    "pin": "22",
+    "expected": "UART_TX",
+    "observed": "$1N16"
+  },
+  {
+    "ref": "U1",
+    "pin": "30",
+    "expected": "RF_SOC",
+    "observed": "$1N11"
+  },
+  {
+    "ref": "U1",
+    "pin": "35",
+    "expected": "HFXO_2",
+    "observed": "$1N6"
+  },
+  {
+    "ref": "U1",
+    "pin": "49",
+    "expected": "GND",
+    "observed": "$1N1"
+  },
+  {
+    "ref": "U1",
+    "pin": "6",
+    "expected": "ISERVO_SENSE",
+    "observed": "$1N26"
+  },
+  {
+    "ref": "U2",
+    "pin": "1",
+    "expected": "SPI_MISO",
+    "observed": "$3N1"
+  },
+  {
+    "ref": "U2",
+    "pin": "14",
+    "expected": "SPI_MOSI",
+    "observed": "$3N11"
+  },
+  {
+    "ref": "U2",
+    "pin": "6",
+    "expected": "GND",
+    "observed": "$3N6"
+  },
+  {
+    "ref": "U3",
+    "pin": "1",
+    "expected": "BAT_RAW",
+    "observed": "$2N1"
+  },
+  {
+    "ref": "U4",
+    "pin": "5",
+    "expected": "SERVO_EN",
+    "observed": "$2N16"
+  },
+  {
+    "ref": "U5",
+    "pin": "4",
+    "expected": "SERVO_V",
+    "observed": "$2N36"
+  },
+  {
+    "ref": "Y1",
+    "pin": "4",
+    "expected": "GND",
+    "observed": "$1N46"
+  }
+]

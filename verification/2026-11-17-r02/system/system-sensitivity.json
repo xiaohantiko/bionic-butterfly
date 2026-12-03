@@ -1,0 +1,46 @@
+{
+  "scope": "Computed scenarios and host-only failure replay",
+  "measured_physical_values": null,
+  "usb_charging": {
+    "estimated_static_input_limit_mA": [
+      298.34777898282664,
+      358.0905405175705,
+      423.6180035698004
+    ],
+    "example_input_mA_at_4p75V_75pct_32p7mA": 87.2,
+    "candidate_output_status": "unvalidated and not finalized"
+  },
+  "weight": {
+    "planning_total_g": 35.0,
+    "side_film_and_rods_g_calculated": 2.030749355782676,
+    "remaining_side_assembly_budget_g": 1.1692506442173243,
+    "actual_airframe_g": null
+  },
+  "power": {
+    "example_100mAh_70pct_8W_energy_minutes": 3.8850000000000002,
+    "assumed_terminal_average_voltage_V": 7.4,
+    "actual_battery_runtime_s": null
+  },
+  "wing": {
+    "rigid_planar_minimum_gap_mm": 4.0,
+    "actual_minimum_loaded_gap_mm": null,
+    "clamp_and_body_clearance": "unmeasured"
+  },
+  "radio": {
+    "virtual_timeout_s": 0.25,
+    "timeout_checkpoints_ms": [
+      50.0,
+      150.0,
+      240.0,
+      250.0,
+      251.0,
+      300.0,
+      400.0,
+      1000.0
+    ],
+    "fspl_dB_10m": 60.0520080561155,
+    "fspl_dB_30m": 69.59443315050875,
+    "actual_RF_signal_strength_dBm": null,
+    "actual_reliable_range_m": null
+  }
+}

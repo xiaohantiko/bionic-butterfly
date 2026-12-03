@@ -13,6 +13,9 @@
 | 蓝牙、Wi-Fi、红外怎样接 | [使用模式与接线](hardware/mb05/extensions/README.md) · [手机状态与扩展原理图](hardware/mb05/extensions/comms/README.md) · [红外舵机试动及 11 项测试](hardware/mb05/extensions/ir-motion/README.md) |
 | 电池装在哪里 | [J1 正极、温感、负极以及板外托盘](hardware/mb05/extensions/battery/README.md) · [Type-C 充电与首板上电步骤](hardware/mb05/power-review.md) |
 | 板的信号和动作验证到了哪一步 | [主控指令回放](hardware/mb05/control/README.md) · [串口遥测样本](hardware/mb05/extensions/telemetry/results.json) · [红外动作数据](hardware/mb05/extensions/ir-motion/result.json) · [飞行与驱动验证 PDF](hardware/mb05/飞行验证.pdf) |
+| 怎么制作四片翼、分批采购与测试 | [制作与验证流程](docs/build-and-validation.md) · [采购与制作总册 PDF](output/pdf/butterfly-r02-four-wing-procurement-and-build.pdf) · [四片翼 A3 裁切图](output/pdf/butterfly-r02-four-wing-templates-a3.pdf) |
+| 白皮书和两周学习安排 | [白皮书 PDF](output/pdf/butterfly-whitepaper-v1-1.pdf) · [工程操作说明 PDF](output/pdf/butterfly-engineering-operations-v1-1.pdf) · [新手两周指南 PDF](output/pdf/butterfly-beginner-two-week-guide-v1-0.pdf) · [可编辑 Word 文件](output/docx/) |
+| 按版本查实验与历史资料 | [R02 四翼动态报告与实测记录模板](verification/2026-11-18-dynamics/engineering.md) · [动力与飞行筛查计算](verification/2026-12-03-flight/README.md) · [历版设计与材料](output/) |
 
 ## 更新记录
 

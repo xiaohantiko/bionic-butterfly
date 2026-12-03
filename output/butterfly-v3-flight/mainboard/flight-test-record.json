@@ -1,0 +1,52 @@
+{
+  "status": "UNMEASURED",
+  "description": "所有 null 和空数组均表示待测，不是零值或通过。",
+  "proposed_acceptance": {
+    "configuration": "final assembled airframe with flight mainboard, receiver and onboard battery",
+    "continuous_free_flight_seconds_per_trial": 60,
+    "independent_trials_required": 5,
+    "maneuvers_required": ["controlled_turns", "commanded_climb", "commanded_descent"],
+    "no_tether_or_external_power_or_physical_assistance_after_launch": true,
+    "no_required_battery_or_controller_thermal_limit_exceeded": true,
+    "status": "NOT_TESTED"
+  },
+  "configuration": {
+    "airframe_revision": null,
+    "wing_revision": null,
+    "actuator_exact_part_revision": null,
+    "mainboard_revision": null,
+    "flight_firmware_revision": null,
+    "battery_part_revision": null,
+    "receiver_firmware_revision": null
+  },
+  "geometry_mass": {
+    "total_mass_with_battery_g": null,
+    "left_wing_mass_g": null,
+    "right_wing_mass_g": null,
+    "wingspan_m": null,
+    "reference_area_m2": null,
+    "area_definition_and_overlap_handling": null,
+    "reference_chord_m": null,
+    "center_of_mass_xyz_m": null,
+    "body_axis_and_origin_definition": null,
+    "wing_root_inertia_kg_m2": null
+  },
+  "bench": {
+    "force_sensor_calibration": null,
+    "temperature_measurement_method": null,
+    "airflow_speed_m_s": null,
+    "air_density_kg_m3": null,
+    "air_kinematic_viscosity_m2_s": null,
+    "desired_actual_wing_angle_time_series_path": null,
+    "voltage_current_time_series_path": null,
+    "mean_force_and_moment_body_axes": null,
+    "differential_command_effectiveness": null,
+    "continuous_loaded_run_seconds": null,
+    "max_actuator_temperature_c": null,
+    "minimum_battery_and_rail_voltages": null,
+    "usable_battery_energy_wh_under_actual_load": null,
+    "results": []
+  },
+  "free_flights": [],
+  "flight_acceptance_passed": false
+}

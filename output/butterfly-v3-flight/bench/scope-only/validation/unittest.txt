@@ -1,0 +1,43 @@
+test_brief_falling_irq_stays_disabled_after_raw_contact_recovers (test_scope_boot.BootTests.test_brief_falling_irq_stays_disabled_after_raw_contact_recovers) ... ok
+test_low_at_boot_is_maintenance_without_pwm_or_watchdog (test_scope_boot.BootTests.test_low_at_boot_is_maintenance_without_pwm_or_watchdog) ... ok
+test_normal_boot_fixed_pwm_finishes_and_gp3_never_rises (test_scope_boot.BootTests.test_normal_boot_fixed_pwm_finishes_and_gp3_never_rises) ... ok
+test_40ms_inflight_pong_at_run_deadline_preserves_completion (test_scope_core.ControllerTests.test_40ms_inflight_pong_at_run_deadline_preserves_completion) ... ok
+test_arm_alone_never_requests_a_pulse (test_scope_core.ControllerTests.test_arm_alone_never_requests_a_pulse) ... ok
+test_arm_requires_both_exact_true_declarations (test_scope_core.ControllerTests.test_arm_requires_both_exact_true_declarations) ... ok
+test_challenge_expires_at_200_ms (test_scope_core.ControllerTests.test_challenge_expires_at_200_ms) ... ok
+test_constant_output_ends_at_3000_ms_and_cannot_resume (test_scope_core.ControllerTests.test_constant_output_ends_at_3000_ms_and_cannot_resume) ... ok
+test_falling_edge_latch_survives_contact_reclosure (test_scope_core.ControllerTests.test_falling_edge_latch_survives_contact_reclosure) ... ok
+test_hardware_latch_cannot_be_released_by_core_reset (test_scope_core.ControllerTests.test_hardware_latch_cannot_be_released_by_core_reset) ... ok
+test_inflight_pong_after_apply_completed_is_acknowledged_once (test_scope_core.ControllerTests.test_inflight_pong_after_apply_completed_is_acknowledged_once) ... ok
+test_invalid_or_expired_completion_pong_is_rejected (test_scope_core.ControllerTests.test_invalid_or_expired_completion_pong_is_rejected) ... ok
+test_low_contact_restarts_stability_period (test_scope_core.ControllerTests.test_low_contact_restarts_stability_period) ... ok
+test_no_configuration_or_duration_override (test_scope_core.ControllerTests.test_no_configuration_or_duration_override) ... ok
+test_no_heartbeat_at_300_ms_faults_even_without_challenges (test_scope_core.ControllerTests.test_no_heartbeat_at_300_ms_faults_even_without_challenges) ... ok
+test_nonce_source_is_64_bit_and_fails_closed_on_repetition (test_scope_core.ControllerTests.test_nonce_source_is_64_bit_and_fails_closed_on_repetition) ... ok
+test_old_session_cannot_control_new_arm (test_scope_core.ControllerTests.test_old_session_cannot_control_new_arm) ... ok
+test_pong_replay_and_wrong_nonce_revoke_permission (test_scope_core.ControllerTests.test_pong_replay_and_wrong_nonce_revoke_permission) ... ok
+test_repeated_run_faults_instead_of_extending (test_scope_core.ControllerTests.test_repeated_run_faults_instead_of_extending) ... ok
+test_run_proof_is_strictly_younger_than_150_ms (test_scope_core.ControllerTests.test_run_proof_is_strictly_younger_than_150_ms) ... ok
+test_run_requires_proof_and_correct_session (test_scope_core.ControllerTests.test_run_requires_proof_and_correct_session) ... ok
+test_stable_contact_required_at_exact_boundary (test_scope_core.ControllerTests.test_stable_contact_required_at_exact_boundary) ... ok
+test_status_explicitly_is_not_connection_or_power_detection (test_scope_core.ControllerTests.test_status_explicitly_is_not_connection_or_power_detection) ... ok
+test_status_traffic_does_not_refresh_proof (test_scope_core.ControllerTests.test_status_traffic_does_not_refresh_proof) ... ok
+test_stop_reset_and_invalid_input_all_revoke_active_output (test_scope_core.ControllerTests.test_stop_reset_and_invalid_input_all_revoke_active_output) ... ok
+test_stop_reset_or_estop_cancels_completion_receipt (test_scope_core.ControllerTests.test_stop_reset_or_estop_cancels_completion_receipt) ... ok
+test_ticks_wrap_does_not_extend_run (test_scope_core.ControllerTests.test_ticks_wrap_does_not_extend_run) ... ok
+test_crlf_and_exact_limit (test_scope_core.LineBufferTests.test_crlf_and_exact_limit) ... ok
+test_non_ascii_discards_partial_message (test_scope_core.LineBufferTests.test_non_ascii_discards_partial_message) ... ok
+test_overflow_discards_suffix_until_newline (test_scope_core.LineBufferTests.test_overflow_discards_suffix_until_newline) ... ok
+test_both_declarations_required_before_open (test_scope_host.HostTests.test_both_declarations_required_before_open) ... ok
+test_ctrl_c_after_start_sends_stop (test_scope_host.HostTests.test_ctrl_c_after_start_sends_stop) ... ok
+test_estop_fault_is_not_reported_as_success (test_scope_host.HostTests.test_estop_fault_is_not_reported_as_success) ... ok
+test_full_burst_with_fragmented_serial_and_stop (test_scope_host.HostTests.test_full_burst_with_fragmented_serial_and_stop) ... ok
+test_no_response_times_out_and_closes (test_scope_host.HostTests.test_no_response_times_out_and_closes) ... ok
+test_status_is_read_only (test_scope_host.HostTests.test_status_is_read_only) ... ok
+test_stop_sent_before_bad_input_is_read (test_scope_host.HostTests.test_stop_sent_before_bad_input_is_read) ... ok
+test_wrong_firmware_never_arms (test_scope_host.HostTests.test_wrong_firmware_never_arms) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.020s
+
+OK

@@ -1,0 +1,43 @@
+{
+  "source": "output/butterfly-v1-slim/engineering/actual-slim-pcb-inventory.json",
+  "evidence": "Actual GUI-exported PCB inventory",
+  "components": 52,
+  "pads": 183,
+  "duplicateRefs": [],
+  "connectivity": {
+    "passed": true,
+    "scope": "Named pin-net equality only; no ERC/DRC/flight approval",
+    "expected_components": 52,
+    "actual_components": 52,
+    "compared_pins": 183,
+    "expected_pins": 183,
+    "expected_named_nets": 38,
+    "actual_named_nets": 38,
+    "errors": [],
+    "warnings": [],
+    "actual_singleton_nets": {}
+  },
+  "bottomMirrorFit": {
+    "X": {
+      "maxErrorMm": 3.22129164912616,
+      "meanErrorMm": 1.368404165386715,
+      "padCount": 48
+    },
+    "Y": {
+      "maxErrorMm": 0.0016569175574419467,
+      "meanErrorMm": 0.0010066966197720688,
+      "padCount": 48
+    }
+  },
+  "padClearanceThresholdMm": 0.15,
+  "crossComponentPadClearanceIssues": [],
+  "padEdgeIssues": [],
+  "primitiveBoundingBoxOutsideBoard": [],
+  "nominalBodyCheck": {
+    "checkedComponents": 45,
+    "overlaps": [],
+    "outsideBoard": [],
+    "limitation": "Nominal package dimensions only; maximum mechanical tolerances, courtyards, connector wires, height and shell still require separate review."
+  },
+  "scope": "Actual pad-net and copper-pad envelope plus nominal-body checks only. No tracks/pours, maximum-tolerance courtyard, soldermask/paste, drill or full DRC validation."
+}

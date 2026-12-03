@@ -1,0 +1,319 @@
+{
+    "version": "2.0.0",
+    "components": {},
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "GND": {
+                "net": "GND",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "BAT_RAW": {
+                "net": "BAT_RAW",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "5V": {
+                "net": "5V",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "BUCK_SW": {
+                "net": "BUCK_SW",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "5V_PG": {
+                "net": "5V_PG",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "3V3": {
+                "net": "3V3",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "BAT_MID": {
+                "net": "BAT_MID",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "HSE_IN": {
+                "net": "HSE_IN",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "HSE_OUT": {
+                "net": "HSE_OUT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "NRST": {
+                "net": "NRST",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "VDDA": {
+                "net": "VDDA",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "VBAT_ADC": {
+                "net": "VBAT_ADC",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "VMID_ADC": {
+                "net": "VMID_ADC",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LOG_TX": {
+                "net": "LOG_TX",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LOG_RX": {
+                "net": "LOG_RX",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "IMU_CS": {
+                "net": "IMU_CS",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SPI_SCK": {
+                "net": "SPI_SCK",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SPI_MISO": {
+                "net": "SPI_MISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SPI_MOSI": {
+                "net": "SPI_MOSI",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CURRENT_ADC": {
+                "net": "CURRENT_ADC",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "BOOT1": {
+                "net": "BOOT1",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "VCAP1": {
+                "net": "VCAP1",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ACT_PWR_EN": {
+                "net": "ACT_PWR_EN",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ACT_SIG_EN": {
+                "net": "ACT_SIG_EN",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "IMU_INT": {
+                "net": "IMU_INT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CRSF_TX_MCU": {
+                "net": "CRSF_TX_MCU",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CRSF_RX_MCU": {
+                "net": "CRSF_RX_MCU",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SWDIO": {
+                "net": "SWDIO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SWCLK": {
+                "net": "SWCLK",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PWM_L_MCU": {
+                "net": "PWM_L_MCU",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PWM_R_MCU": {
+                "net": "PWM_R_MCU",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "BOOT0": {
+                "net": "BOOT0",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "FB_SCL": {
+                "net": "FB_SCL",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "FB_SDA": {
+                "net": "FB_SDA",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CRSF_RX": {
+                "net": "CRSF_RX",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CRSF_TX": {
+                "net": "CRSF_TX",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ACT_SW": {
+                "net": "ACT_SW",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ACT_QOD": {
+                "net": "ACT_QOD",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ACT_CT": {
+                "net": "ACT_CT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ACT_IN": {
+                "net": "ACT_IN",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CURRENT_OUT": {
+                "net": "CURRENT_OUT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ACT_V": {
+                "net": "ACT_V",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PWM_OE_N": {
+                "net": "PWM_OE_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PWM_L_BUF": {
+                "net": "PWM_L_BUF",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PWM_R_BUF": {
+                "net": "PWM_R_BUF",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PWM_L": {
+                "net": "PWM_L",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PWM_R": {
+                "net": "PWM_R",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {}
+}

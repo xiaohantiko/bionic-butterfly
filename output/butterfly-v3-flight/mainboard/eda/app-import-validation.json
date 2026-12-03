@@ -1,0 +1,14 @@
+{
+  "app": "嘉立创EDA(专业版) V3.2.186",
+  "project": "Butterfly-V3-Mainboard-schematic-draft",
+  "local_project_created": true,
+  "four_schematic_pages_visible": true,
+  "imported_archive_sha256": "c98410719479ceee900a640af208f0af8496fd56e795ac11d5d970eeab92d84d",
+  "native_enet_exported": true,
+  "enet_component_count": 0,
+  "enet_named_net_count": 47,
+  "pin_level_native_export_verified": false,
+  "reason": "Convert to PCB=no on all review symbols; native ENET contains named nets but filters out components. This export does not establish native pin-net equivalence. The separate native record validator checks serialized schematic pins.",
+  "erc_run": false,
+  "pcb_drc_run": false
+}

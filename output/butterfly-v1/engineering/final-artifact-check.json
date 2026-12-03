@@ -1,0 +1,15 @@
+{
+  "artifact": "eda/Butterfly-V1-flight-layout-draft.epro2",
+  "sha256": "cfa5e1b891923a750f9a0a291a043be1a424bfa83c99b8891ba98625914ccb82",
+  "native_export_checked": {
+    "pcb_components": 52,
+    "pcb_pad_network_records": 183,
+    "oversized_font_700_remaining": 0
+  },
+  "schematic_values_recovered": {
+    "C1": "100nF",
+    "C11": "1uF",
+    "C13": "100nF"
+  },
+  "delivery_state": "Schematic and PCB placement draft; not routed, manufactured or flight-tested."
+}

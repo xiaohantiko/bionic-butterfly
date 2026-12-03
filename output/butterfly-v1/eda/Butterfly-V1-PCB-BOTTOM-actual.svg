@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="845" viewBox="0 0 1080 845"><style>text{font-family:Arial,"PingFang SC","Noto Sans CJK SC",sans-serif}.title{font-size:34px;font-weight:700;fill:#173b37}.sub{font-size:19px;fill:#546663}.pt{font-size:24px;font-weight:700;fill:#173b37}.ps{font-size:17px;fill:#667a76}.copper{fill:#eac879}.ref{font-size:13px;font-weight:700;text-anchor:middle;dominant-baseline:central;fill:#123f3b;stroke:#ebf3e8;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}.dim{font-size:16px;text-anchor:middle;fill:#677975}.foot{font-size:16px;fill:#667a76}</style><rect width="100%" height="100%" fill="#f6f7f2"/><g transform="translate(10,14)">
+<text x="18" y="28" class="pt">背面 · BOTTOM</text>
+<text x="18" y="54" class="ps">24 个器件 · 58 个焊盘 · 翻板视角</text>
+<rect x="25" y="92" width="990" height="630" fill="#123f3b" stroke="#32645e" stroke-width="2"/>
+<g class="copper" data-pad="C2.2" transform="translate(754.8532,433.9640) rotate(180)"><title>C2.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C2.1" transform="translate(717.1342,433.9640) rotate(180)"><title>C2.1 · DEC2_DNP</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C11.2" transform="translate(468.3031,609.5288) rotate(180)"><title>C11.2 · GND</title><rect x="-18.0022" y="-20.2311" width="36.0045" height="40.4622" rx="0.0000"/></g>
+<g class="copper" data-pad="C11.1" transform="translate(405.2095,609.5288) rotate(180)"><title>C11.1 · BAT_RAW</title><rect x="-18.0022" y="-20.2311" width="36.0045" height="40.4622" rx="0.0000"/></g>
+<g class="copper" data-pad="C12.2" transform="translate(82.6549,616.2725) rotate(0)"><title>C12.2 · GND</title><rect x="-31.7182" y="-30.3467" width="63.4365" height="60.6933" rx="0.0000"/></g>
+<g class="copper" data-pad="C12.1" transform="translate(172.6090,616.2725) rotate(0)"><title>C12.1 · 3V3</title><rect x="-31.7182" y="-30.3467" width="63.4365" height="60.6933" rx="0.0000"/></g>
+<g class="copper" data-pad="C18.2" transform="translate(105.0577,348.4676) rotate(0)"><title>C18.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C18.1" transform="translate(142.8910,348.4676) rotate(0)"><title>C18.1 · 3V3</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C19.2" transform="translate(376.8631,325.9505) rotate(180)"><title>C19.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C19.1" transform="translate(339.1441,325.9505) rotate(180)"><title>C19.1 · ISERVO_SENSE</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C20.2" transform="translate(480.4189,389.0441) rotate(180)"><title>C20.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C20.1" transform="translate(442.5856,389.0441) rotate(180)"><title>C20.1 · VBAT_SENSE</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C21.2" transform="translate(403.9522,389.0441) rotate(180)"><title>C21.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C21.1" transform="translate(366.1189,389.0441) rotate(180)"><title>C21.1 · VMID_SENSE</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="J5.1" transform="translate(495.7351,150.5000) rotate(180)"><title>J5.1 · 3V3</title><ellipse cx="0" cy="0" rx="20.2311" ry="20.2311"/></g>
+<g class="copper" data-pad="J5.2" transform="translate(552.8851,150.5000) rotate(180)"><title>J5.2 · GND</title><ellipse cx="0" cy="0" rx="20.2311" ry="20.2311"/></g>
+<g class="copper" data-pad="J5.3" transform="translate(610.0351,150.5000) rotate(180)"><title>J5.3 · SWDIO</title><ellipse cx="0" cy="0" rx="20.2311" ry="20.2311"/></g>
+<g class="copper" data-pad="J5.4" transform="translate(667.1851,150.5000) rotate(180)"><title>J5.4 · SWDCLK</title><ellipse cx="0" cy="0" rx="20.2311" ry="20.2311"/></g>
+<g class="copper" data-pad="J5.5" transform="translate(724.3351,150.5000) rotate(180)"><title>J5.5 · NRESET</title><ellipse cx="0" cy="0" rx="20.2311" ry="20.2311"/></g>
+<g class="copper" data-pad="J6.1" transform="translate(565.0009,668.0504) rotate(180)"><title>J6.1 · UART_TX</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J6.2" transform="translate(663.9847,668.0504) rotate(180)"><title>J6.2 · UART_RX</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J6.3" transform="translate(762.9685,668.0504) rotate(180)"><title>J6.3 · GND</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="R1.2" transform="translate(651.9832,235.9964) rotate(180)"><title>R1.2 · 3V3</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R1.1" transform="translate(613.0069,235.9964) rotate(180)"><title>R1.1 · IMU_CS</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R2.2" transform="translate(719.4202,272.0009) rotate(180)"><title>R2.2 · 3V3</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R2.1" transform="translate(680.5582,272.0009) rotate(180)"><title>R2.1 · NRESET</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R3.2" transform="translate(476.5327,317.0351) rotate(180)"><title>R3.2 · SERVO_EN</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R3.1" transform="translate(437.5564,317.0351) rotate(180)"><title>R3.1 · SERVO_EN_MCU</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R4.2" transform="translate(323.4850,262.9712) rotate(180)"><title>R4.2 · GND</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R4.1" transform="translate(284.5087,262.9712) rotate(180)"><title>R4.1 · SERVO_EN</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R7.2" transform="translate(300.9679,325.9505) rotate(180)"><title>R7.2 · ISERVO_SENSE</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R7.1" transform="translate(261.9916,325.9505) rotate(180)"><title>R7.1 · CURRENT_OUT</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R8.2" transform="translate(480.9904,505.9730) rotate(180)"><title>R8.2 · VBAT_SENSE</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R8.1" transform="translate(442.0141,505.9730) rotate(180)"><title>R8.1 · BAT_RAW</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R9.2" transform="translate(480.9904,447.4514) rotate(180)"><title>R9.2 · GND</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R9.1" transform="translate(442.0141,447.4514) rotate(180)"><title>R9.1 · VBAT_SENSE</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R10.2" transform="translate(404.5237,496.9433) rotate(180)"><title>R10.2 · VMID_SENSE</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R10.1" transform="translate(365.5474,496.9433) rotate(180)"><title>R10.1 · BAT_MID</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R11.2" transform="translate(404.5237,442.9937) rotate(180)"><title>R11.2 · GND</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R11.1" transform="translate(365.5474,442.9937) rotate(180)"><title>R11.1 · VMID_SENSE</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R12.2" transform="translate(485.4481,272.0009) rotate(180)"><title>R12.2 · PWM_L</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R12.1" transform="translate(446.4718,272.0009) rotate(180)"><title>R12.1 · PWM_L_MCU</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R13.2" transform="translate(413.4391,272.0009) rotate(180)"><title>R13.2 · PWM_R</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R13.1" transform="translate(374.5771,272.0009) rotate(180)"><title>R13.1 · PWM_R_MCU</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R14.2" transform="translate(485.4481,213.4793) rotate(180)"><title>R14.2 · GND</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R14.1" transform="translate(446.4718,213.4793) rotate(180)"><title>R14.1 · PWM_L</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R15.2" transform="translate(413.4391,213.4793) rotate(180)"><title>R15.2 · GND</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R15.1" transform="translate(374.5771,213.4793) rotate(180)"><title>R15.1 · PWM_R</title><rect x="-12.7445" y="-12.1729" width="25.4889" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="U3.5" transform="translate(236.5027,616.2725) rotate(180)"><title>U3.5 · 3V3</title><rect x="-24.7459" y="-13.4874" width="49.4919" height="26.9748" rx="0.0000"/></g>
+<g class="copper" data-pad="U3.4" transform="translate(236.5027,530.7761) rotate(180)"><title>U3.4 · NC</title><rect x="-24.7459" y="-13.4874" width="49.4919" height="26.9748" rx="0.0000"/></g>
+<g class="copper" data-pad="U3.3" transform="translate(353.5459,530.7761) rotate(180)"><title>U3.3 · NC</title><rect x="-24.7459" y="-13.4874" width="49.4919" height="26.9748" rx="0.0000"/></g>
+<g class="copper" data-pad="U3.2" transform="translate(353.5459,573.5243) rotate(180)"><title>U3.2 · GND</title><rect x="-24.7459" y="-13.4874" width="49.4919" height="26.9748" rx="0.0000"/></g>
+<g class="copper" data-pad="U3.1" transform="translate(353.5459,616.2725) rotate(180)"><title>U3.1 · BAT_RAW</title><rect x="-24.7459" y="-13.4874" width="49.4919" height="26.9748" rx="0.0000"/></g>
+<g class="copper" data-pad="U5.1" transform="translate(184.7248,481.3985) rotate(180)"><title>U5.1 · CURRENT_OUT</title><rect x="-11.0299" y="-26.0604" width="22.0599" height="52.1208" rx="0.0000"/></g>
+<g class="copper" data-pad="U5.2" transform="translate(227.4730,481.3985) rotate(180)"><title>U5.2 · GND</title><rect x="-11.0299" y="-26.0604" width="22.0599" height="52.1208" rx="0.0000"/></g>
+<g class="copper" data-pad="U5.3" transform="translate(270.2212,481.3985) rotate(180)"><title>U5.3 · SERVO_SW</title><rect x="-11.0299" y="-26.0604" width="22.0599" height="52.1208" rx="0.0000"/></g>
+<g class="copper" data-pad="U5.4" transform="translate(270.2212,377.6141) rotate(180)"><title>U5.4 · SERVO_V</title><rect x="-11.0299" y="-26.4604" width="22.0599" height="52.9209" rx="0.0000"/></g>
+<g class="copper" data-pad="U5.5" transform="translate(184.7248,377.6141) rotate(180)"><title>U5.5 · 3V3</title><rect x="-11.0299" y="-26.4604" width="22.0599" height="52.9209" rx="0.0000"/></g>
+<text class="ref" x="735.994" y="433.964">C2</text>
+<text class="ref" x="436.756" y="609.529">C11</text>
+<text class="ref" x="127.632" y="616.273">C12</text>
+<text class="ref" x="123.974" y="348.468">C18</text>
+<text class="ref" x="358.004" y="325.951">C19</text>
+<text class="ref" x="461.502" y="389.044">C20</text>
+<text class="ref" x="385.036" y="389.044">C21</text>
+<text class="ref" x="610.035" y="150.500">J5</text>
+<text class="ref" x="663.985" y="668.050">J6</text>
+<text class="ref" x="632.495" y="235.996">R1</text>
+<text class="ref" x="699.989" y="272.001">R2</text>
+<text class="ref" x="457.045" y="317.035">R3</text>
+<text class="ref" x="303.997" y="262.971">R4</text>
+<text class="ref" x="281.480" y="325.951">R7</text>
+<text class="ref" x="461.502" y="505.973">R8</text>
+<text class="ref" x="461.502" y="447.451">R9</text>
+<text class="ref" x="385.036" y="496.943">R10</text>
+<text class="ref" x="385.036" y="442.994">R11</text>
+<text class="ref" x="465.960" y="272.001">R12</text>
+<text class="ref" x="394.008" y="272.001">R13</text>
+<text class="ref" x="465.960" y="213.479">R14</text>
+<text class="ref" x="394.008" y="213.479">R15</text>
+<text class="ref" x="306.729" y="573.524">U3</text>
+<text class="ref" x="227.473" y="439.885">U5</text>
+<path d="M 25,750 H 1015" stroke="#8a9698"/><path d="M 25,744 V 756 M 1015,744 V 756" stroke="#8a9698"/>
+<text x="520.0" y="772" class="dim">22 mm</text>
+<text x="1037" y="407.0" class="dim" transform="rotate(-90 1037 407.0)">14 mm</text>
+</g><text x="35" y="817" class="foot">实际铜焊盘位置 · 位号仅为预览标注 · 未布线工程草稿</text></svg>

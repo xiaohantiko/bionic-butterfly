@@ -1,0 +1,2236 @@
+{
+  "title": "Butterfly V3 Mainboard - schematic draft",
+  "revision": "V3-MB-0.1",
+  "date": "2026-09-08",
+  "sheets": [
+    {
+      "id": "power",
+      "title": "01 POWER"
+    },
+    {
+      "id": "core",
+      "title": "02 MCU AND DEBUG"
+    },
+    {
+      "id": "sense",
+      "title": "03 IMU CRSF AND SENSE"
+    },
+    {
+      "id": "actuator",
+      "title": "04 POSITION SERVO INTERFACE"
+    }
+  ],
+  "components": [
+    {
+      "ref": "U1",
+      "value": "STM32F411CEU6",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "VBAT",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "PC13",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "PC14-OSC32_IN",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "PC15-OSC32_OUT",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "5",
+          "name": "PH0-OSC_IN",
+          "net": "HSE_IN",
+          "type": "Passive"
+        },
+        {
+          "number": "6",
+          "name": "PH1-OSC_OUT",
+          "net": "HSE_OUT",
+          "type": "Passive"
+        },
+        {
+          "number": "7",
+          "name": "NRST",
+          "net": "NRST",
+          "type": "IN"
+        },
+        {
+          "number": "8",
+          "name": "VSSA/VREF−",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "9",
+          "name": "VDDA/VREF+",
+          "net": "VDDA",
+          "type": "Passive"
+        },
+        {
+          "number": "10",
+          "name": "PA0",
+          "net": "VBAT_ADC",
+          "type": "IN"
+        },
+        {
+          "number": "11",
+          "name": "PA1",
+          "net": "VMID_ADC",
+          "type": "IN"
+        },
+        {
+          "number": "12",
+          "name": "PA2",
+          "net": "LOG_TX",
+          "type": "OUT"
+        },
+        {
+          "number": "13",
+          "name": "PA3",
+          "net": "LOG_RX",
+          "type": "IN"
+        },
+        {
+          "number": "14",
+          "name": "PA4",
+          "net": "IMU_CS",
+          "type": "OUT"
+        },
+        {
+          "number": "15",
+          "name": "PA5",
+          "net": "SPI_SCK",
+          "type": "OUT"
+        },
+        {
+          "number": "16",
+          "name": "PA6",
+          "net": "SPI_MISO",
+          "type": "IN"
+        },
+        {
+          "number": "17",
+          "name": "PA7",
+          "net": "SPI_MOSI",
+          "type": "OUT"
+        },
+        {
+          "number": "18",
+          "name": "PB0",
+          "net": "CURRENT_ADC",
+          "type": "IN"
+        },
+        {
+          "number": "19",
+          "name": "PB1",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "20",
+          "name": "PB2",
+          "net": "BOOT1",
+          "type": "IN"
+        },
+        {
+          "number": "21",
+          "name": "PB10",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "22",
+          "name": "VCAP_1",
+          "net": "VCAP1",
+          "type": "Passive"
+        },
+        {
+          "number": "23",
+          "name": "VSS",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "24",
+          "name": "VDD",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "25",
+          "name": "PB12",
+          "net": "ACT_PWR_EN",
+          "type": "OUT"
+        },
+        {
+          "number": "26",
+          "name": "PB13",
+          "net": "ACT_SIG_EN",
+          "type": "OUT"
+        },
+        {
+          "number": "27",
+          "name": "PB14",
+          "net": "5V_PG",
+          "type": "IN"
+        },
+        {
+          "number": "28",
+          "name": "PB15",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "29",
+          "name": "PA8",
+          "net": "IMU_INT",
+          "type": "IN"
+        },
+        {
+          "number": "30",
+          "name": "PA9",
+          "net": "CRSF_TX_MCU",
+          "type": "OUT"
+        },
+        {
+          "number": "31",
+          "name": "PA10",
+          "net": "CRSF_RX_MCU",
+          "type": "IN"
+        },
+        {
+          "number": "32",
+          "name": "PA11",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "33",
+          "name": "PA12",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "34",
+          "name": "PA13",
+          "net": "SWDIO",
+          "type": "BI"
+        },
+        {
+          "number": "35",
+          "name": "VSS",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "36",
+          "name": "VDD",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "37",
+          "name": "PA14",
+          "net": "SWCLK",
+          "type": "Passive"
+        },
+        {
+          "number": "38",
+          "name": "PA15",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "39",
+          "name": "PB3",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "40",
+          "name": "PB4",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "41",
+          "name": "PB5",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "42",
+          "name": "PB6",
+          "net": "PWM_L_MCU",
+          "type": "OUT"
+        },
+        {
+          "number": "43",
+          "name": "PB7",
+          "net": "PWM_R_MCU",
+          "type": "OUT"
+        },
+        {
+          "number": "44",
+          "name": "BOOT0",
+          "net": "BOOT0",
+          "type": "IN"
+        },
+        {
+          "number": "45",
+          "name": "PB8",
+          "net": "FB_SCL",
+          "type": "BI"
+        },
+        {
+          "number": "46",
+          "name": "PB9",
+          "net": "FB_SDA",
+          "type": "BI"
+        },
+        {
+          "number": "47",
+          "name": "VSS",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "48",
+          "name": "VDD",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "EP",
+          "name": "exposed pad",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "UFQFPN-48 7x7mm + EP; EP mapping not yet bound",
+      "note": "84MHz HSE/PLL design. Single VCAP1 requires 4.7uF. Pin numbering from ST DS10314."
+    },
+    {
+      "ref": "U2",
+      "value": "LSM6DSOTR",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "SDO/SA0",
+          "net": "SPI_MISO",
+          "type": "OUT"
+        },
+        {
+          "number": "2",
+          "name": "SDx",
+          "net": "GND",
+          "type": "BI"
+        },
+        {
+          "number": "3",
+          "name": "SCx",
+          "net": "GND",
+          "type": "OUT"
+        },
+        {
+          "number": "4",
+          "name": "INT1",
+          "net": "IMU_INT",
+          "type": "OUT"
+        },
+        {
+          "number": "5",
+          "name": "VDDIO",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "6",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "8",
+          "name": "VDD",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "9",
+          "name": "INT2",
+          "net": null,
+          "type": "OUT"
+        },
+        {
+          "number": "10",
+          "name": "OCS_Aux",
+          "net": null,
+          "type": "IN"
+        },
+        {
+          "number": "11",
+          "name": "SDO_Aux",
+          "net": null,
+          "type": "OUT"
+        },
+        {
+          "number": "12",
+          "name": "CS",
+          "net": "IMU_CS",
+          "type": "IN"
+        },
+        {
+          "number": "13",
+          "name": "SCL/SPC",
+          "net": "SPI_SCK",
+          "type": "IN"
+        },
+        {
+          "number": "14",
+          "name": "SDA/SDI",
+          "net": "SPI_MOSI",
+          "type": "IN"
+        }
+      ],
+      "footprint_candidate": "LGA-14L 2.5x3mm",
+      "note": "Primary 4-wire SPI, clock mode3, 5.25MHz initial clock. Auxiliary pins per DS12140."
+    },
+    {
+      "ref": "U3",
+      "value": "TPS62163DSGR",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "PGND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "VIN",
+          "net": "BAT_RAW",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "EN",
+          "net": "BAT_RAW",
+          "type": "IN"
+        },
+        {
+          "number": "4",
+          "name": "AGND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "5",
+          "name": "FB",
+          "net": "GND",
+          "type": "IN"
+        },
+        {
+          "number": "6",
+          "name": "VOS",
+          "net": "5V",
+          "type": "IN"
+        },
+        {
+          "number": "7",
+          "name": "SW",
+          "net": "BUCK_SW",
+          "type": "OUT"
+        },
+        {
+          "number": "8",
+          "name": "PG",
+          "net": "5V_PG",
+          "type": "OUT"
+        },
+        {
+          "number": "EP",
+          "name": "PAD",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "WSON-8 DSG 2x2 mm; EP numbering to verify",
+      "note": "Fixed 5 V variant: FB tied to GND. VOS senses after inductor."
+    },
+    {
+      "ref": "U4",
+      "value": "TLV75533PDBVR",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "IN",
+          "net": "5V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "EN",
+          "net": "5V",
+          "type": "IN"
+        },
+        {
+          "number": "4",
+          "name": "NC",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "5",
+          "name": "OUT",
+          "net": "3V3",
+          "type": "OUT"
+        }
+      ],
+      "footprint_candidate": "SOT-23-5 DBV",
+      "note": "3.3 V logic supply, not actuator power."
+    },
+    {
+      "ref": "J1",
+      "value": "2S battery + mid sense",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BAT_RAW",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "BAT_MID",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "Pin order is our board definition, not an existing battery connector pinout."
+    },
+    {
+      "ref": "C1",
+      "value": "10uF 16V X7R",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BAT_RAW",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0805",
+      "note": "Effective capacitance under DC bias must be checked."
+    },
+    {
+      "ref": "C2",
+      "value": "22uF 10V X7R",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "5V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0805",
+      "note": "Effective output C and stability must follow TPS6216x datasheet."
+    },
+    {
+      "ref": "L1",
+      "value": "2.2uH power inductor",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BUCK_SW",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "5V",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "TBD",
+      "note": "Saturation rating above worst-case peak current, including current-limit tolerance; vendor part not selected."
+    },
+    {
+      "ref": "R1",
+      "value": "10k 1%",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "5V_PG",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C3",
+      "value": "1uF 10V X7R",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "5V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0603",
+      "note": ""
+    },
+    {
+      "ref": "C4",
+      "value": "4.7uF 10V X7R",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0603",
+      "note": "LDO output effective capacitance and ESR per datasheet."
+    },
+    {
+      "ref": "TP1",
+      "value": "BAT_RAW test",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BAT_RAW",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": ""
+    },
+    {
+      "ref": "TP2",
+      "value": "5V test",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "5V",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": ""
+    },
+    {
+      "ref": "TP3",
+      "value": "3V3 test",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": ""
+    },
+    {
+      "ref": "TP4",
+      "value": "GND test",
+      "sheet": "power",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": ""
+    },
+    {
+      "ref": "C5",
+      "value": "100nF 10V X7R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C6",
+      "value": "100nF 10V X7R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C7",
+      "value": "100nF 10V X7R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C8",
+      "value": "4.7uF 10V X7R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0603",
+      "note": ""
+    },
+    {
+      "ref": "C9",
+      "value": "4.7uF low ESR",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "VCAP1",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0603",
+      "note": "UFQFPN48 single-VCAP package requirement. Do not feed any load from VCAP1."
+    },
+    {
+      "ref": "R2",
+      "value": "0R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "VDDA",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "Analog feed link; assess supply filtering and placement."
+    },
+    {
+      "ref": "C10",
+      "value": "100nF 10V X7R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "VDDA",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C11",
+      "value": "1uF 10V X7R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "VDDA",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0603",
+      "note": ""
+    },
+    {
+      "ref": "C12",
+      "value": "100nF 10V X7R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "VBAT bypass, not battery input."
+    },
+    {
+      "ref": "R3",
+      "value": "10k",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "NRST",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C13",
+      "value": "100nF 10V X7R",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "NRST",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R4",
+      "value": "10k",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BOOT0",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R24",
+      "value": "10k",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BOOT1",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "JP1",
+      "value": "BOOT0 service pads",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BOOT0",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "3V3",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "Open in normal operation; service access only."
+    },
+    {
+      "ref": "Y1",
+      "value": "8MHz quartz CL=8pF candidate",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "OSC",
+          "net": "HSE_IN",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "CASE",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "OSC",
+          "net": "HSE_OUT",
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "CASE",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "2016 4-pad candidate; exact part unselected",
+      "note": "Pin numbering, ESR, drive level and load caps must match final crystal."
+    },
+    {
+      "ref": "C14",
+      "value": "12pF C0G provisional",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "HSE_IN",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "For CL=8pF and assumed 2pF parasitic. Not a selected crystal qualification."
+    },
+    {
+      "ref": "C15",
+      "value": "12pF C0G provisional",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "HSE_OUT",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "J2",
+      "value": "SWD + reset",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "net": "SWDIO",
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "net": "SWCLK",
+          "type": "Passive"
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "net": "NRST",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "3V3 is debugger target-voltage reference; do not inject a second supply."
+    },
+    {
+      "ref": "J3",
+      "value": "Independent log UART",
+      "sheet": "core",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "LOG_TX",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "LOG_RX",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "3.3 V logic USB-UART only; power pin intentionally absent."
+    },
+    {
+      "ref": "C16",
+      "value": "100nF 10V X7R",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "At U2 VDDIO."
+    },
+    {
+      "ref": "C17",
+      "value": "100nF 10V X7R",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "At U2 VDD."
+    },
+    {
+      "ref": "R5",
+      "value": "10k",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "IMU_CS",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "3V3",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "J4",
+      "value": "ELRS receiver - board view",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "5V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "net": "CRSF_RX",
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "net": "CRSF_TX",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "Board RX connects receiver TX; board TX connects receiver RX. 5 V is supply, UART is 3.3 V logic pending exact receiver revision check."
+    },
+    {
+      "ref": "R6",
+      "value": "100R",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "CRSF_TX_MCU",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "CRSF_TX",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R7",
+      "value": "100R",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "CRSF_RX",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "CRSF_RX_MCU",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C18",
+      "value": "4.7uF 10V X7R",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "5V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0603",
+      "note": "At receiver supply pads; validate WiFi/startup transients."
+    },
+    {
+      "ref": "R8",
+      "value": "100k 0.1%",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BAT_RAW",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "VBAT_ADC",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R9",
+      "value": "33k 0.1%",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "VBAT_ADC",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C19",
+      "value": "10nF 10V X7R",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "VBAT_ADC",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R10",
+      "value": "68k 0.1%",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "BAT_MID",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "VMID_ADC",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R11",
+      "value": "33k 0.1%",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "VMID_ADC",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C20",
+      "value": "10nF 10V X7R",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "VMID_ADC",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "J5",
+      "value": "Future feedback test pads",
+      "sheet": "sense",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "FB_SCL",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "FB_SDA",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "GPIO/I2C resource reservation only: no selected feedback sensor, no pullups, no completed motor-position loop."
+    },
+    {
+      "ref": "U5",
+      "value": "TPS22810DRVR",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "VOUT",
+          "net": "ACT_SW",
+          "type": "OUT"
+        },
+        {
+          "number": "2",
+          "name": "QOD",
+          "net": "ACT_QOD",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "CT",
+          "net": "ACT_CT",
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "5",
+          "name": "EN/UVLO",
+          "net": "ACT_PWR_EN",
+          "type": "IN"
+        },
+        {
+          "number": "6",
+          "name": "VIN",
+          "net": "ACT_IN",
+          "type": "Passive"
+        },
+        {
+          "number": "7",
+          "name": "EP",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "WSON-6 DRV 2x2 mm + EP",
+      "note": "3 A silicon rating is not a validated board current rating; no active current limiting."
+    },
+    {
+      "ref": "U6",
+      "value": "INA180A2IDBVR",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "OUT",
+          "net": "CURRENT_OUT",
+          "type": "OUT"
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "IN+",
+          "net": "ACT_SW",
+          "type": "IN"
+        },
+        {
+          "number": "4",
+          "name": "IN-",
+          "net": "ACT_V",
+          "type": "IN"
+        },
+        {
+          "number": "5",
+          "name": "VS",
+          "net": "3V3",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "SOT-23-5 DBV pinout A",
+      "note": "Gain 50. Measurement only; reverse/regenerative current not quantified by this unidirectional circuit."
+    },
+    {
+      "ref": "U7",
+      "value": "SN74AHCT1G125DBVR",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "/OE",
+          "net": "PWM_OE_N",
+          "type": "IN"
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "net": "PWM_L_MCU",
+          "type": "IN"
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "Y",
+          "net": "PWM_L_BUF",
+          "type": "OUT"
+        },
+        {
+          "number": "5",
+          "name": "VCC",
+          "net": "5V",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "SOT-23-5 DBV",
+      "note": "No Ioff isolation claim. Selected servo must accept 5 V logic and its power-off behavior must be tested."
+    },
+    {
+      "ref": "U8",
+      "value": "SN74AHCT1G125DBVR",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "/OE",
+          "net": "PWM_OE_N",
+          "type": "IN"
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "net": "PWM_R_MCU",
+          "type": "IN"
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "Y",
+          "net": "PWM_R_BUF",
+          "type": "OUT"
+        },
+        {
+          "number": "5",
+          "name": "VCC",
+          "net": "5V",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "SOT-23-5 DBV",
+      "note": "No Ioff isolation claim. Selected servo must accept 5 V logic and its power-off behavior must be tested."
+    },
+    {
+      "ref": "U9",
+      "value": "SN74LVC1G06DBVR",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "NC",
+          "net": null,
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "net": "ACT_SIG_EN",
+          "type": "IN"
+        },
+        {
+          "number": "3",
+          "name": "GND",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "4",
+          "name": "Y",
+          "net": "PWM_OE_N",
+          "type": "OUT"
+        },
+        {
+          "number": "5",
+          "name": "VCC",
+          "net": "3V3",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "SOT-23-5 DBV",
+      "note": "Open-drain inverter powered at 3.3 V; high ACT_SIG_EN pulls 5 V /OE low. Confirm output tolerance from official datasheet."
+    },
+    {
+      "ref": "J6",
+      "value": "Matched actuator power input",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "ACT_IN",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "Only a verified voltage source for the selected actuator. No connection to BAT_RAW in this revision."
+    },
+    {
+      "ref": "J7",
+      "value": "Left position servo",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "ACT_V",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "net": "PWM_L",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "Not a bare motor connection; connector pin order must be adapted to real servo."
+    },
+    {
+      "ref": "J8",
+      "value": "Right position servo",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "GND",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "ACT_V",
+          "type": "Passive"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "net": "PWM_R",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "Direct solder pads; geometry TBD",
+      "note": "Not a bare motor connection."
+    },
+    {
+      "ref": "R12",
+      "value": "47k",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "ACT_PWR_EN",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C21",
+      "value": "10nF 25V X7R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "ACT_CT",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "Slew rate starting point for bench validation."
+    },
+    {
+      "ref": "C22",
+      "value": "10uF 16V X7R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "ACT_IN",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0805",
+      "note": ""
+    },
+    {
+      "ref": "C23",
+      "value": "22uF 16V X5R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "ACT_V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0805",
+      "note": "Capacitance is provisional, not a validated anti-brownout design."
+    },
+    {
+      "ref": "R13",
+      "value": "100R pulse-rated TBD",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "ACT_SW",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "ACT_QOD",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0603",
+      "note": "Check discharge current and pulse energy against total load capacitance."
+    },
+    {
+      "ref": "R14",
+      "value": "10mOhm 1% >=0.25W",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "ACT_SW",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "ACT_V",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0805",
+      "note": "Kelvin connections. 3 A gives 90mW nominal shunt dissipation; qualify pulse and thermal limits."
+    },
+    {
+      "ref": "C24",
+      "value": "100nF 10V X7R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "At INA180."
+    },
+    {
+      "ref": "R15",
+      "value": "1k",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "CURRENT_OUT",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "CURRENT_ADC",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C25",
+      "value": "10nF 10V X7R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "CURRENT_ADC",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R16",
+      "value": "1k",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "5V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "PWM_OE_N",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "Verify /OE rise time against AHCT input transition limit, including layout capacitance."
+    },
+    {
+      "ref": "R17",
+      "value": "47k",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "ACT_SIG_EN",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R18",
+      "value": "100R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "PWM_L_BUF",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "PWM_L",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R19",
+      "value": "100R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "PWM_R_BUF",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "PWM_R",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R20",
+      "value": "100k",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "PWM_L",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R21",
+      "value": "100k",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "PWM_R",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C26",
+      "value": "100nF 10V X7R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "5V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "At U7."
+    },
+    {
+      "ref": "C27",
+      "value": "100nF 10V X7R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "5V",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "At U8."
+    },
+    {
+      "ref": "R22",
+      "value": "100k",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "PWM_L_MCU",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "R23",
+      "value": "100k",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "PWM_R_MCU",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": ""
+    },
+    {
+      "ref": "C28",
+      "value": "100nF 10V X7R",
+      "sheet": "actuator",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "net": "3V3",
+          "type": "Passive"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "net": "GND",
+          "type": "Passive"
+        }
+      ],
+      "footprint_candidate": "0402",
+      "note": "At U9."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ST STM32F411xC/xE datasheet",
+      "url": "https://www.st.com/resource/en/datasheet/stm32f411ce.pdf"
+    },
+    {
+      "title": "ST STM32F411 reference manual RM0383",
+      "url": "https://www.st.com/resource/en/reference_manual/dm00119316-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf"
+    },
+    {
+      "title": "ST LSM6DSO datasheet",
+      "url": "https://www.st.com/resource/en/datasheet/lsm6dso.pdf"
+    },
+    {
+      "title": "TI TPS6216x datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/tps62160.pdf"
+    },
+    {
+      "title": "TI TLV755P datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+    },
+    {
+      "title": "TI TPS22810 datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/tps22810.pdf"
+    },
+    {
+      "title": "TI INA180 datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/ina180.pdf"
+    },
+    {
+      "title": "TI SN74AHCT1G125 datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf"
+    },
+    {
+      "title": "TI SN74LVC1G06 datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf"
+    },
+    {
+      "title": "ExpressLRS receiver wiring",
+      "url": "https://www.expresslrs.org/quick-start/receivers/wiring-up/"
+    },
+    {
+      "title": "ExpressLRS flight controller configuration",
+      "url": "https://www.expresslrs.org/quick-start/receivers/configuring-fc/"
+    },
+    {
+      "title": "Happymodel EP2 TCXO specifications",
+      "url": "https://www.happymodel.cn/index.php/2022/11/07/2-4g-elrs-ep1-ep2-ep1dual-tcxo-receiver/"
+    }
+  ],
+  "manufacturing_ready": false
+}

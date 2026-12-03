@@ -1,0 +1,130 @@
+{
+  "blender_version": "5.1.2",
+  "blend_file": "Butterfly-V3-Bench.blend",
+  "metres_per_unit": 1,
+  "display_length": "MILLIMETERS",
+  "editable_print_meshes": 4,
+  "scenes": [
+    "01_Assembly",
+    "02_Parts"
+  ],
+  "source_geometry": {
+    "base": {
+      "file": "base.stl",
+      "triangles": 1308,
+      "closed_edges": true,
+      "consistentFaceWinding": true,
+      "noDegenerateTriangles": true,
+      "singleConnectedShell": true,
+      "bounds_mm": [
+        [
+          -60.0,
+          0.0,
+          0.0
+        ],
+        [
+          60.0,
+          100.0,
+          8.0
+        ]
+      ],
+      "size_mm": [
+        120.0,
+        100.0,
+        8.0
+      ],
+      "volume_mm3": 95393.0343,
+      "mass_is_measured": false
+    },
+    "riser": {
+      "file": "riser.stl",
+      "triangles": 1400,
+      "closed_edges": true,
+      "consistentFaceWinding": true,
+      "noDegenerateTriangles": true,
+      "singleConnectedShell": true,
+      "bounds_mm": [
+        [
+          -38.0,
+          0.0,
+          0.0
+        ],
+        [
+          38.0,
+          36.0,
+          110.0
+        ]
+      ],
+      "size_mm": [
+        76.0,
+        36.0,
+        110.0
+      ],
+      "volume_mm3": 72596.0827,
+      "mass_is_measured": false
+    },
+    "plate": {
+      "file": "plate.stl",
+      "triangles": 780,
+      "closed_edges": true,
+      "consistentFaceWinding": true,
+      "noDegenerateTriangles": true,
+      "singleConnectedShell": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          68.0,
+          80.0,
+          6.0
+        ]
+      ],
+      "size_mm": [
+        68.0,
+        80.0,
+        6.0
+      ],
+      "volume_mm3": 27946.0413,
+      "mass_is_measured": false
+    },
+    "clamp_bar": {
+      "file": "clamp_bar.stl",
+      "triangles": 356,
+      "closed_edges": true,
+      "consistentFaceWinding": true,
+      "noDegenerateTriangles": true,
+      "singleConnectedShell": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          42.0,
+          8.0,
+          4.0
+        ]
+      ],
+      "size_mm": [
+        42.0,
+        8.0,
+        4.0
+      ],
+      "volume_mm3": 1211.3471,
+      "mass_is_measured": false
+    }
+  },
+  "source_stl_modified": false,
+  "hardware_tested": false,
+  "actually_printed": false,
+  "rendered": true,
+  "render_files": [
+    "assembly-render.png",
+    "exploded-render.png",
+    "parts-render.png"
+  ]
+}

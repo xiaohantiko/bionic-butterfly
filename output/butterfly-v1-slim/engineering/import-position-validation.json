@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "actual_components": 52,
+  "checked_pads": 183,
+  "max_pad_position_delta_mm": 0.00266248004686954,
+  "errors": [],
+  "scope": "GUI readback vs planned transformed actual pads; not routing or full DRC."
+}

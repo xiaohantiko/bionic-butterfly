@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1280" viewBox="0 0 1800 1280" role="img" aria-labelledby="title desc">
+  <title id="title">Butterfly V0-B — functional electrical connections</title>
+  <desc id="desc">Concept diagram of a two-cell battery with midpoint measurement, 3.3 volt logic regulator, nRF52832 controller, IMU, antenna, SWD, switched dual servo power with current sensing, and two PWM signals. Servo voltage must match the actual hardware; a 2S battery does not imply direct servo supply. Not an EDA schematic.</desc>
+  <defs>
+    <marker id="powerArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#b84e3d"/></marker>
+    <marker id="signalArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#255b8b"/></marker>
+    <marker id="senseArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#9c7328"/></marker>
+    <style>
+      text {font-family:Arial,"Helvetica Neue",sans-serif;fill:#172b40}
+      .title {font-size:39px;font-weight:700}
+      .subtitle {font-size:22px;fill:#566675}
+      .node {fill:#ffffff;stroke:#c5d0d8;stroke-width:2}
+      .powerNode {fill:#fff8f4;stroke:#ce998b;stroke-width:2}
+      .core {fill:#ecf3f9;stroke:#497da4;stroke-width:2.5}
+      .senseNode {fill:#fbf8ee;stroke:#c7ad77;stroke-width:2}
+      .h {font-size:24px;font-weight:700}
+      .body {font-size:21px}
+      .small {font-size:18px;fill:#526574}
+      .tiny {font-size:16px;fill:#526574}
+      .power {fill:none;stroke:#b84e3d;stroke-width:4;stroke-linejoin:round;marker-end:url(#powerArrow)}
+      .sig {fill:none;stroke:#255b8b;stroke-width:3;stroke-linejoin:round;marker-end:url(#signalArrow)}
+      .sense {fill:none;stroke:#9c7328;stroke-width:3;stroke-linejoin:round;marker-end:url(#senseArrow)}
+      .junction {fill:#b84e3d}
+      .ground {fill:none;stroke:#51606b;stroke-width:2}
+      .label {font-size:19px;paint-order:stroke;stroke:#f7f9fb;stroke-width:7px;stroke-linejoin:round}
+      .rail {font-size:19px;font-weight:700;fill:#b84e3d}
+    </style>
+  </defs>
+
+  <rect width="1800" height="1280" fill="#f7f9fb"/>
+  <text x="60" y="62" class="title">BUTTERFLY V0-B</text>
+  <text x="60" y="98" class="subtitle">Functional electrical connections · dual actuator concept · 2026-09-08</text>
+  <rect x="1045" y="31" width="695" height="78" rx="12" fill="#e7eef4"/>
+  <text x="1069" y="64" class="body" font-weight="700">DESIGN INPUT — NOT A PRODUCTION SCHEMATIC</text>
+  <text x="1069" y="92" class="small">No routed PCB, firmware or flight validation is implied.</text>
+
+  <rect x="60" y="130" width="1680" height="47" rx="9" fill="#f9eadb"/>
+  <text x="80" y="161" class="body" font-weight="700">SERVO SUPPLY IS CONDITIONAL: measure the proven core first. 2S battery ≠ permission to connect an 8.4 V servo rail.</text>
+
+  <!-- Power paths. Node overlays follow so connections terminate at boundaries. -->
+  <path class="power" d="M280 305H370"/>
+  <path class="power" d="M610 305H700"/>
+  <path class="power" d="M930 305H1020"/>
+  <path class="power" d="M1190 305H1305V270H1390"/>
+  <path class="power" d="M1305 305V430H1390"/>
+  <circle cx="1305" cy="305" r="5" class="junction"/>
+  <path class="power" d="M325 305V565H370"/>
+  <circle cx="325" cy="305" r="5" class="junction"/>
+  <path class="power" d="M610 565H650V720H700"/>
+
+  <!-- Battery voltage sense, BAT+ and midpoint are separate measurements. -->
+  <path class="sense" d="M165 420V690"/>
+  <path class="sense" d="M240 420V690"/>
+  <path class="sense" d="M300 790H700"/>
+
+  <!-- High-side Kelvin current measurement taps. -->
+  <path class="sense" d="M990 305V445H1095V480"/>
+  <path class="sense" d="M1220 305V445H1225V480"/>
+  <circle cx="990" cy="305" r="5" class="junction"/>
+  <circle cx="1220" cy="305" r="5" class="junction"/>
+  <path class="sense" d="M1050 570H1020V838H1000"/>
+
+  <!-- Servo command / enable paths. -->
+  <path class="sig" d="M780 700V655H810V370"/>
+  <path class="sig" d="M870 700V650H1330V220H1390"/>
+  <path class="sig" d="M920 700V680H1360V380H1390"/>
+
+  <!-- Logic interfaces. -->
+  <path class="sig" marker-start="url(#signalArrow)" d="M1000 770H1320"/>
+  <path class="sig" marker-start="url(#signalArrow)" d="M620 1070H670V920H700"/>
+  <path class="sig" marker-start="url(#signalArrow)" d="M975 970V1070H1030"/>
+
+  <!-- Power nodes. -->
+  <rect x="60" y="240" width="220" height="180" rx="14" class="powerNode"/>
+  <text x="80" y="276" class="h">2S BATTERY</text>
+  <text x="80" y="309" class="body">90 mAh allocation</text>
+  <text x="80" y="341" class="small">6.4–8.4 V example</text>
+  <text x="80" y="373" class="small">BAT+ / MID / BAT−</text>
+  <text x="145" y="404" class="tiny">BAT+</text><text x="217" y="404" class="tiny">MID</text>
+
+  <rect x="370" y="240" width="240" height="130" rx="14" class="powerNode"/>
+  <text x="391" y="276" class="h">MATCH SERVO V</text>
+  <text x="391" y="309" class="body">Direct only if rated</text>
+  <text x="391" y="340" class="tiny">Else use original regulator</text>
+
+  <rect x="700" y="240" width="230" height="130" rx="14" class="powerNode"/>
+  <text x="721" y="276" class="h">TPS22810</text>
+  <text x="721" y="309" class="body">Servo load switch</text>
+  <text x="721" y="340" class="tiny">EN pull-down · default OFF</text>
+
+  <rect x="1020" y="240" width="170" height="130" rx="14" class="senseNode"/>
+  <text x="1041" y="276" class="h">10 mΩ</text>
+  <text x="1041" y="309" class="small" style="font-size:17px">High-side shunt</text>
+  <text x="1041" y="340" class="small">Kelvin sensing</text>
+
+  <rect x="1390" y="180" width="300" height="130" rx="14" class="powerNode"/>
+  <text x="1412" y="215" class="h">LEFT WING SERVO</text>
+  <text x="1412" y="247" class="body">PWM position command*</text>
+  <text x="1412" y="279" class="small">SERVO_V · GND · PWM_L</text>
+
+  <rect x="1390" y="340" width="300" height="130" rx="14" class="powerNode"/>
+  <text x="1412" y="375" class="h">RIGHT WING SERVO</text>
+  <text x="1412" y="407" class="body">PWM position command*</text>
+  <text x="1412" y="439" class="small">SERVO_V · GND · PWM_R</text>
+
+  <rect x="370" y="500" width="240" height="135" rx="14" class="powerNode"/>
+  <text x="391" y="536" class="h">TPS70933</text>
+  <text x="391" y="569" class="body">3.3 V logic LDO</text>
+  <text x="391" y="600" class="small">Logic + sensor rails</text>
+  <text x="370" y="664" class="small">No servo current through the logic rail</text>
+
+  <rect x="1050" y="480" width="220" height="140" rx="14" class="senseNode"/>
+  <text x="1071" y="516" class="h">INA180A2</text>
+  <text x="1071" y="549" class="small">Current sense · ×50</text>
+  <text x="1071" y="580" class="small">0.5 V/A nominal</text>
+  <text x="1071" y="606" class="tiny">3V3 / GND</text>
+
+  <!-- Logic / sensor nodes. -->
+  <rect x="60" y="690" width="240" height="180" rx="14" class="senseNode"/>
+  <text x="80" y="726" class="h">TWO DIVIDERS</text>
+  <text x="80" y="758" class="body">BAT+ and MID → RC</text>
+  <text x="80" y="790" class="small">Cell 1 = MID voltage</text>
+  <text x="80" y="820" class="small">Cell 2 = BAT − MID</text>
+  <text x="80" y="850" class="tiny">GND / BAT− reference</text>
+
+  <rect x="700" y="700" width="300" height="270" rx="18" class="core"/>
+  <text x="725" y="742" class="h" style="font-size:32px">nRF52832</text>
+  <text x="725" y="777" class="body">MCU + 2.4 GHz radio</text>
+  <text x="725" y="815" class="small">Two calibrated PWM channels</text>
+  <text x="725" y="847" class="small">ADC · control · failsafe · WDT</text>
+  <text x="725" y="879" class="small">3.3 V logic / common GND</text>
+  <rect x="723" y="901" width="254" height="46" rx="8" fill="#d9e8f2"/>
+  <text x="737" y="930" class="small" font-weight="700">No auto-arm after recovery</text>
+
+  <rect x="1320" y="720" width="370" height="135" rx="14" class="node"/>
+  <text x="1342" y="756" class="h">RF MATCH + ANTENNA</text>
+  <text x="1342" y="789" class="body">Paired proprietary 2.4 GHz link</text>
+  <text x="1342" y="821" class="small">Antenna clearance inside enclosure</text>
+
+  <rect x="360" y="1010" width="260" height="125" rx="14" class="node"/>
+  <text x="382" y="1046" class="h">LSM6DSO IMU</text>
+  <text x="382" y="1079" class="body">Gyro + accelerometer</text>
+  <text x="382" y="1110" class="small">SPI + interrupt · 3V3 / GND</text>
+
+  <rect x="1030" y="1010" width="260" height="125" rx="14" class="node"/>
+  <text x="1052" y="1046" class="h" style="font-size:21px">INTERNAL SWD PADS</text>
+  <text x="1052" y="1079" class="body">SWDIO / CLK / RESET</text>
+  <text x="1052" y="1110" class="tiny">3V3 / GND · no header</text>
+
+  <rect x="1320" y="920" width="370" height="215" rx="14" fill="#edf2ed" stroke="#b8cbbb" stroke-width="2"/>
+  <text x="1342" y="956" class="h">PAIRED HANDSET</text>
+  <text x="1342" y="990" class="body">Joysticks + ARM + red STOP</text>
+  <text x="1342" y="1023" class="body" font-weight="700">HOLD-TO-RUN required</text>
+  <text x="1342" y="1056" class="small">Release → stop and disarm</text>
+  <text x="1342" y="1087" class="small">Hold again → manual re-arm needed</text>
+  <text x="1342" y="1116" class="tiny">Video transmitter protocol is unconfirmed</text>
+  <path class="sig" marker-start="url(#signalArrow)" d="M1670 920V855"/>
+
+  <!-- Connection labels. -->
+  <text x="650" y="704" class="rail">3V3</text>
+  <text x="85" y="549" class="label" fill="#9c7328">BAT+</text>
+  <text x="210" y="578" class="label" fill="#9c7328">MID</text>
+  <text x="333" y="776" class="label" fill="#9c7328">VBAT / VMID → two ADC inputs</text>
+  <text x="1028" y="698" class="label" fill="#9c7328">I_SERVO</text>
+  <text x="825" y="453" class="label" fill="#255b8b">SERVO_EN</text>
+  <text x="1175" y="638" class="label" fill="#255b8b">PWM_L</text>
+  <text x="1195" y="713" class="label" fill="#255b8b">PWM_R</text>
+  <text x="1100" y="756" class="label" fill="#255b8b">Matched RF feed</text>
+  <text x="640" y="1000" class="label" fill="#255b8b">SPI + INT</text>
+  <text x="992" y="1000" class="label" fill="#255b8b">SWD</text>
+  <text x="1321" y="880" class="tiny">50 Hz · stale &gt;150 ms → stop / power OFF</text>
+
+  <!-- Explicit common-ground symbol at source. -->
+  <path class="ground" d="M90 420V459M76 459H104M80 466H100M85 473H95"/>
+  <text x="70" y="496" class="tiny">BAT− / GND</text>
+
+  <!-- Legend and caveats. -->
+  <path d="M60 920H125" class="power"/><text x="145" y="927" class="small">Power</text>
+  <path d="M60 958H125" class="sig"/><text x="145" y="965" class="small">Command / data</text>
+  <path d="M60 996H125" class="sense"/><text x="145" y="1003" class="small">Analog measurement</text>
+  <text x="60" y="1077" class="small">22 × 14 × 0.4 mm PCB envelope</text>
+  <text x="60" y="1107" class="tiny">1.4 g assembled allocation, unverified</text>
+  <line x1="60" y1="1170" x2="1740" y2="1170" stroke="#c6d0d8" stroke-width="2"/>
+  <text x="60" y="1203" class="small">* Confirm the actual servo accepts 3.3 V position PWM; duplicate proven pulse ranges, frame timing, supply and wing trajectory.</text>
+  <text x="60" y="1234" class="small">All GND references connect to BAT−. Route servo return separately from sensor ground. TPS22810 is not a programmable current limiter.</text>
+  <text x="60" y="1264" class="small">STOP target ≤100 ms applies with a healthy link and must be measured. Power OFF stops flapping; it does not provide an automatic landing.</text>
+</svg>

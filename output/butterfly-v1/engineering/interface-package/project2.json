@@ -1,0 +1,8 @@
+{
+  "title": "Butterfly-Copper-Interfaces-V1",
+  "cbb_project": false,
+  "editorVersion": "3.2.186",
+  "introduction": "Supplemental copper-only interface project. Four custom devices, no purchased BOM items.",
+  "description": "Original generated interface symbols and footprints for copying into the Butterfly V1 main schematic. No PCB routing or production approval.",
+  "tags": "[\"Butterfly V1\",\"Copper interfaces\"]"
+}

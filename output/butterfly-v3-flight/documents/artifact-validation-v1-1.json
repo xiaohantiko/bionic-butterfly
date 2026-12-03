@@ -1,0 +1,39 @@
+{
+  "records": [
+    {
+      "kind": "whitepaper",
+      "docx": "output/docx/butterfly-whitepaper-v1-1.docx",
+      "pdf": "output/pdf/butterfly-whitepaper-v1-1.pdf",
+      "pages": 6,
+      "author": "赵栩晗",
+      "all_fonts_embedded": true,
+      "docx_sha256": "6026147a7d2ead16b0b5ddf29a54fcfe16a3c78dfcb14ed6a10c754e0190b877",
+      "pdf_sha256": "7c74d1a26524b77569493169b56c75ead58e53f7c8f885338d32cfb31af1a0ba",
+      "bytes": 1183526,
+      "docx_bytes": 931346
+    },
+    {
+      "kind": "engineering",
+      "docx": "output/docx/butterfly-engineering-operations-v1-1.docx",
+      "pdf": "output/pdf/butterfly-engineering-operations-v1-1.pdf",
+      "pages": 25,
+      "author": "赵栩晗",
+      "all_fonts_embedded": true,
+      "docx_sha256": "48cb231fa90014e8ca3fcef0546afa4cad641f6d7d996963992f988f95d1455c",
+      "pdf_sha256": "d7d033e3b9c852218a922d79a1c92fd3d7dedaad3c8a9d0370febcf2b6056585",
+      "bytes": 2290062,
+      "docx_bytes": 1156092
+    }
+  ],
+  "structural_checks": "passed",
+  "bom_groups": 45,
+  "bom_components_and_interfaces": 76,
+  "document_version": "1.1",
+  "author": "赵栩晗",
+  "document_structural_checks": "passed",
+  "visual_review": "All 6 whitepaper and 25 operations pages visually checked. Final operations pages 19-25 rechecked; pages 1-18 body pixels identical to reviewed version and updated footer numbers checked. Whitepaper final body pixels identical to reviewed pages.",
+  "board_status": "Not manufacturing-ready; no physical board or flight verification.",
+  "bench_or_flight_tests_run_this_document_task": false,
+  "mainboard_audit": "Native archive read-only check passed at 76 components/246 pins/47 named nets; native ENET has zero components. Saved-value audit and two temporary-copy fault checks performed. ADC /4 requirement recorded but not implemented in firmware.",
+  "publication_scope": "文件哈希与字节数按 2026-12-03 公开副本核对。原版与公开版差异见 publication-artifacts.json。设计、试验及首版文档检查保留历史记录。"
+}

@@ -1,0 +1,172 @@
+{
+  "status": "PASS_GEOMETRY_ONLY",
+  "parts": [
+    {
+      "file": "base.stl",
+      "triangles": 1308,
+      "closed_edges": true,
+      "consistentFaceWinding": true,
+      "noDegenerateTriangles": true,
+      "singleConnectedShell": true,
+      "bounds_mm": [
+        [
+          -60.0,
+          0.0,
+          0.0
+        ],
+        [
+          60.0,
+          100.0,
+          8.0
+        ]
+      ],
+      "size_mm": [
+        120.0,
+        100.0,
+        8.0
+      ],
+      "volume_mm3": 95393.0343,
+      "mass_is_measured": false
+    },
+    {
+      "file": "riser.stl",
+      "triangles": 1400,
+      "closed_edges": true,
+      "consistentFaceWinding": true,
+      "noDegenerateTriangles": true,
+      "singleConnectedShell": true,
+      "bounds_mm": [
+        [
+          -38.0,
+          0.0,
+          0.0
+        ],
+        [
+          38.0,
+          36.0,
+          110.0
+        ]
+      ],
+      "size_mm": [
+        76.0,
+        36.0,
+        110.0
+      ],
+      "volume_mm3": 72596.0827,
+      "mass_is_measured": false
+    },
+    {
+      "file": "plate.stl",
+      "triangles": 780,
+      "closed_edges": true,
+      "consistentFaceWinding": true,
+      "noDegenerateTriangles": true,
+      "singleConnectedShell": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          68.0,
+          80.0,
+          6.0
+        ]
+      ],
+      "size_mm": [
+        68.0,
+        80.0,
+        6.0
+      ],
+      "volume_mm3": 27946.0413,
+      "mass_is_measured": false
+    },
+    {
+      "file": "clamp_bar.stl",
+      "triangles": 356,
+      "closed_edges": true,
+      "consistentFaceWinding": true,
+      "noDegenerateTriangles": true,
+      "singleConnectedShell": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          42.0,
+          8.0,
+          4.0
+        ]
+      ],
+      "size_mm": [
+        42.0,
+        8.0,
+        4.0
+      ],
+      "volume_mm3": 1211.3471,
+      "mass_is_measured": false
+    }
+  ],
+  "m3NominalClearanceMm": 3.5,
+  "plateBottomAdjustmentMm": [
+    26,
+    54
+  ],
+  "candidateBodyEnvelopeMm": [
+    20,
+    8,
+    18
+  ],
+  "purpose": "Ground single-wing motion testing only; no force measurement",
+  "structuralLoadTested": false,
+  "slicerVerified": false,
+  "actuallyPrinted": false,
+  "actualMotorMountingHolesKnown": false,
+  "assemblyInterfaceChecks": {
+    "fourM3AdjustmentBoltsAlignedAtTravelLimits": true,
+    "clampNutAnd9mmWasherAccessAtDefaultBarCenter": true,
+    "strapAccessAcrossPlateTravel": true,
+    "checkedConfigurations": [
+      {
+        "plateBottomMm": 26,
+        "riserBoltsInPlateMm": [
+          36,
+          68
+        ],
+        "clampCenterWorldMm": 66,
+        "strapOpeningWorldRangeMm": [
+          58,
+          74
+        ]
+      },
+      {
+        "plateBottomMm": 40,
+        "riserBoltsInPlateMm": [
+          22,
+          54
+        ],
+        "clampCenterWorldMm": 80,
+        "strapOpeningWorldRangeMm": [
+          72,
+          88
+        ]
+      },
+      {
+        "plateBottomMm": 54,
+        "riserBoltsInPlateMm": [
+          8,
+          40
+        ],
+        "clampCenterWorldMm": 94,
+        "strapOpeningWorldRangeMm": [
+          86,
+          102
+        ]
+      }
+    ],
+    "scope": "Parametric coordinates only; no actual hardware fit, strength or wing sweep verification"
+  }
+}

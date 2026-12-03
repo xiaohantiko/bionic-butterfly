@@ -1,0 +1,40 @@
+{
+  "assumed_initial_height_m": 1,
+  "mass_kg": 0.035,
+  "held_mean_Fx_Fz_N": [
+    0.005188657356004913,
+    0.20666170159655217
+  ],
+  "weight_N": 0.34323275000000003,
+  "cases": 36,
+  "baseline_to_z0_s": 1.9869923470155801,
+  "baseline_x_m": 4.584907895699393,
+  "time_range_s": [
+    0.6421677281615015,
+    2.0159450323501873
+  ],
+  "max_dt_delta_s": 7.592674730894089e-05,
+  "max_dt_delta_x_m": 0.00022783102078527406,
+  "design_case": {
+    "freq_hz": 2.5,
+    "single_amplitude_deg": 40,
+    "polar": "optimistic",
+    "prescribed_speed_m_s": 2.5,
+    "best_with_thrust_and_drive": {
+      "force_z_N": 0.20666170159655206,
+      "net_force_x_N": 0.00518865735600491,
+      "fore_bias_tip_twist_lag_deg": [
+        10,
+        30,
+        0
+      ],
+      "hind_bias_tip_twist_lag_deg": [
+        15,
+        30,
+        0
+      ]
+    },
+    "passing_1p2_weight": 0
+  },
+  "status": "MODEL_ONLY_FIXED_ATTITUDE_NO_FLIGHT_CLEARANCE"
+}

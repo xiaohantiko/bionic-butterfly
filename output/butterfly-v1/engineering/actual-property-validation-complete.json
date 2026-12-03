@@ -1,0 +1,115 @@
+{
+  "source": "Butterfly-V1-complete.enet",
+  "checked_components": 52,
+  "instance_property_differences": [],
+  "previous_property_fixes": {
+    "C2": {
+      "Value": "DNP",
+      "Qualification": "UNQUALIFIED",
+      "Frequency": "",
+      "Load Capacitance": ""
+    },
+    "L1": {
+      "Value": "3.9nH",
+      "Qualification": null,
+      "Frequency": null,
+      "Load Capacitance": null
+    },
+    "Y1": {
+      "Value": "32MHz CL8pF UNQUALIFIED",
+      "Qualification": "UNQUALIFIED",
+      "Frequency": "32MHz",
+      "Load Capacitance": "8pF"
+    }
+  },
+  "dnp_to_pcb": {
+    "C2": {
+      "Add into BOM": "no",
+      "Convert to PCB": "yes"
+    },
+    "JP1": {
+      "Add into BOM": "no",
+      "Convert to PCB": "yes"
+    },
+    "JP2": {
+      "Add into BOM": "no",
+      "Convert to PCB": "yes"
+    }
+  },
+  "ep_pins": {
+    "U1.49": "GND",
+    "U4.7": "GND"
+  },
+  "interfaces": {
+    "J1": {
+      "footprint": "BF_SOLDER3_2P2_FP",
+      "pins": {
+        "1": "BAT_RAW",
+        "2": "BAT_MID",
+        "3": "GND"
+      },
+      "addIntoBom": "no",
+      "convertToPcb": "yes"
+    },
+    "J2": {
+      "footprint": "BF_SOLDER3_2P2_FP",
+      "pins": {
+        "1": "GND",
+        "2": "SERVO_V",
+        "3": "PWM_L"
+      },
+      "addIntoBom": "no",
+      "convertToPcb": "yes"
+    },
+    "J3": {
+      "footprint": "BF_SOLDER3_2P2_FP",
+      "pins": {
+        "1": "GND",
+        "2": "SERVO_V",
+        "3": "PWM_R"
+      },
+      "addIntoBom": "no",
+      "convertToPcb": "yes"
+    },
+    "J4": {
+      "footprint": "BF_SOLDER2_2P2_FP",
+      "pins": {
+        "1": "SERVO_EXT",
+        "2": "GND"
+      },
+      "addIntoBom": "no",
+      "convertToPcb": "yes"
+    },
+    "J5": {
+      "footprint": "BF_SWD5_POGO_1P27_FP",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SWDIO",
+        "4": "SWDCLK",
+        "5": "NRESET"
+      },
+      "addIntoBom": "no",
+      "convertToPcb": "yes"
+    },
+    "J6": {
+      "footprint": "BF_SOLDER3_2P2_FP",
+      "pins": {
+        "1": "UART_TX",
+        "2": "UART_RX",
+        "3": "GND"
+      },
+      "addIntoBom": "no",
+      "convertToPcb": "yes"
+    },
+    "ANT1": {
+      "footprint": "BF_SOLDER2_2P2_FP",
+      "pins": {
+        "1": "RF_50OHM",
+        "2": "GND"
+      },
+      "addIntoBom": "no",
+      "convertToPcb": "yes"
+    }
+  }
+}

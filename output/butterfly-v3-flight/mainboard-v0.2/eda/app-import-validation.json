@@ -1,0 +1,27 @@
+{
+  "author": "赵栩晗",
+  "date": "2026-09-08",
+  "app": "嘉立创EDA(专业版)",
+  "version": "3.2.186",
+  "native_project_name": "Butterfly-V3-MB0.2-review-draft",
+  "native_project_id": "e4c95f363604526d4575050a017a0f955577073fb1b39f0f5bdf0ac2e3d0b0dd",
+  "source_archive_sha256": "ae2e3a9726ec042bcf12918fd38e0d8829409bc7dd55c5fbc7e204e469fca1e0",
+  "nativeAppImportVerified": true,
+  "import_method": "File > Import > LCEDA Pro; new local project; auto footprint/3D association disabled",
+  "observed_sheets_open": [
+    "power_01 POWER",
+    "core_02 MCU AND DEBUG",
+    "sense_03 IMU CRSF AND SENSE",
+    "actuator_04 POSITION SERVO INTERFACE"
+  ],
+  "earlier_open_project_attempt": "Open Project failed with file error; use Import entry instead.",
+  "native_erc_run": false,
+  "native_pin_net_membership_verified": false,
+  "pcb_drc_run": false,
+  "hardware_tested": false,
+  "manufacturing_ready": false,
+  "limits": [
+    "App import and opening four sheets verified by UI. No native ERC or physical validation.",
+    "All footprint/PCB conversion remains disabled; file round-trip members are not an app-generated electrical netlist."
+  ]
+}

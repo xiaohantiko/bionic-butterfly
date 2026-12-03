@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "local_document_links": "valid",
+  "json_files": "parseable",
+  "stl_count": 7,
+  "old_slim_native_sha256_unchanged": "7af1721393b3763f224f8bfcca783c4f5c39dbd0a04c914382edeed116e0bc14",
+  "verified_scope": [
+    "STL geometry",
+    "document consistency",
+    "local links",
+    "old EDA unchanged"
+  ],
+  "not_verified": [
+    "supplier complete matching BOM",
+    "stock and complete quote",
+    "slicer",
+    "physical print",
+    "hardware electrical behavior",
+    "flight",
+    "pet-use suitability"
+  ]
+}

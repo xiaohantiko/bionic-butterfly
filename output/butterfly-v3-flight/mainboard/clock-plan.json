@@ -1,0 +1,38 @@
+{
+  "author": "赵栩晗",
+  "date": "2026-09-08",
+  "design_revision": "V3-MB-0.1",
+  "status": "design_requirements_not_executable_firmware",
+  "hse_hz_candidate": 8000000,
+  "hse_part_selected": false,
+  "pll": {
+    "M": 8,
+    "N": 336,
+    "P": 4,
+    "Q": 7
+  },
+  "sysclk_hz": 84000000,
+  "ahb_divisor": 1,
+  "apb1_divisor": 2,
+  "apb1_hz": 42000000,
+  "apb2_divisor": 1,
+  "apb2_hz": 84000000,
+  "tim4_hz": 84000000,
+  "tim4_ch1_ch2_share_period": true,
+  "usart1_brr": 200,
+  "usart1_ideal_baud": 420000,
+  "spi1_initial_divisor": 16,
+  "spi1_initial_hz": 5250000,
+  "spi1_mode": 3,
+  "adc_common_prescaler_required": 4,
+  "adc_clock_hz": 21000000,
+  "adc_max_hz": 36000000,
+  "adc_sample_time_cycles": null,
+  "firmware_implemented": false,
+  "hardware_tested": false,
+  "notes": [
+    "ADC /2 would be 42 MHz and exceed 36 MHz; explicitly program /4.",
+    "Crystal part, ESR, C0, drive level, load capacitors and startup margin need qualification.",
+    "ADC acquisition time and source impedance need measurement; an unspecified value does not mean default is accepted."
+  ]
+}

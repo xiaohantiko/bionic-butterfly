@@ -1,0 +1,207 @@
+{
+  "scope": "PCB-only protective cover; not the complete butterfly",
+  "status": "Concept geometry; no physical test or manufacturing validation",
+  "meshes": {
+    "top_thin_02_concept.stl": {
+      "triangles": 924,
+      "bounds_mm": [
+        [
+          -6.0,
+          -15.0,
+          3.0
+        ],
+        [
+          6.0,
+          15.0,
+          6.0
+        ]
+      ],
+      "size_mm": [
+        12.0,
+        30.0,
+        3.0
+      ],
+      "signed_volume_mm3": 116.817097,
+      "every_edge_has_two_incident_faces": true,
+      "opposed_winding_on_shared_edges": true,
+      "degenerate_triangles": 0,
+      "connected_surface_components": 1,
+      "euler_characteristic": 2,
+      "mesh_checks_pass": true
+    },
+    "bottom_thin_02_concept.stl": {
+      "triangles": 924,
+      "bounds_mm": [
+        [
+          -6.0,
+          -15.0,
+          0.0
+        ],
+        [
+          6.0,
+          15.0,
+          3.0
+        ]
+      ],
+      "size_mm": [
+        12.0,
+        30.0,
+        3.0
+      ],
+      "signed_volume_mm3": 116.81677,
+      "every_edge_has_two_incident_faces": true,
+      "opposed_winding_on_shared_edges": true,
+      "degenerate_triangles": 0,
+      "connected_surface_components": 1,
+      "euler_characteristic": 2,
+      "mesh_checks_pass": true
+    },
+    "top_ground_06.stl": {
+      "triangles": 924,
+      "bounds_mm": [
+        [
+          -6.0,
+          -15.0,
+          3.0
+        ],
+        [
+          6.0,
+          15.0,
+          6.0
+        ]
+      ],
+      "size_mm": [
+        12.0,
+        30.0,
+        3.0
+      ],
+      "signed_volume_mm3": 329.130312,
+      "every_edge_has_two_incident_faces": true,
+      "opposed_winding_on_shared_edges": true,
+      "degenerate_triangles": 0,
+      "connected_surface_components": 1,
+      "euler_characteristic": 2,
+      "mesh_checks_pass": true
+    },
+    "bottom_ground_06.stl": {
+      "triangles": 924,
+      "bounds_mm": [
+        [
+          -6.0,
+          -15.0,
+          0.0
+        ],
+        [
+          6.0,
+          15.0,
+          3.0
+        ]
+      ],
+      "size_mm": [
+        12.0,
+        30.0,
+        3.0
+      ],
+      "signed_volume_mm3": 329.130015,
+      "every_edge_has_two_incident_faces": true,
+      "opposed_winding_on_shared_edges": true,
+      "degenerate_triangles": 0,
+      "connected_surface_components": 1,
+      "euler_characteristic": 2,
+      "mesh_checks_pass": true
+    },
+    "pcb_10x28_placeholder.stl": {
+      "triangles": 12,
+      "bounds_mm": [
+        [
+          -5.0,
+          -14.0,
+          2.8
+        ],
+        [
+          5.0,
+          14.0,
+          3.2
+        ]
+      ],
+      "size_mm": [
+        10.0,
+        28.0,
+        0.4
+      ],
+      "signed_volume_mm3": 112.000027,
+      "every_edge_has_two_incident_faces": true,
+      "opposed_winding_on_shared_edges": true,
+      "degenerate_triangles": 0,
+      "connected_surface_components": 1,
+      "euler_characteristic": 2,
+      "mesh_checks_pass": true
+    }
+  },
+  "clearance": {
+    "thin_02": {
+      "outer_mm": [
+        12,
+        30,
+        6
+      ],
+      "wall_mm": 0.2,
+      "cavity_xy_mm": [
+        11.6,
+        29.6
+      ],
+      "board_bottom_z_mm": 2.8,
+      "board_top_z_mm": 3.2,
+      "available_above_board_mm": 2.6,
+      "available_below_board_mm": 2.6,
+      "assumed_component_height_each_side_mm": 2.05,
+      "remaining_component_to_shell_each_side_mm": 0.55,
+      "board_to_side_flat_clearance_mm": 0.8,
+      "board_to_end_flat_clearance_mm": 0.8,
+      "board_corner_radial_margin_mm": 0.717157,
+      "nominal_envelopes_fit": true,
+      "note": "Nominal envelopes only; excludes tolerances, adhesive, insulation, solder and wires."
+    },
+    "ground_06": {
+      "outer_mm": [
+        12,
+        30,
+        6
+      ],
+      "wall_mm": 0.6,
+      "cavity_xy_mm": [
+        10.8,
+        28.8
+      ],
+      "board_bottom_z_mm": 2.8,
+      "board_top_z_mm": 3.2,
+      "available_above_board_mm": 2.2,
+      "available_below_board_mm": 2.2,
+      "assumed_component_height_each_side_mm": 2.05,
+      "remaining_component_to_shell_each_side_mm": 0.15,
+      "board_to_side_flat_clearance_mm": 0.4,
+      "board_to_end_flat_clearance_mm": 0.4,
+      "board_corner_radial_margin_mm": 0.317157,
+      "nominal_envelopes_fit": true,
+      "note": "Nominal envelopes only; excludes tolerances, adhesive, insulation, solder and wires."
+    }
+  },
+  "ideal_geometric_mass": {
+    "thin_02": {
+      "two_shell_halves_volume_mm3": 233.633867,
+      "assumed_density_g_cm3": 1.4,
+      "ideal_mass_g_at_assumed_density": 0.3271,
+      "note": "Illustrative density, not a selected material or weighed flight mass. Excludes tape, insulation, strain relief, PCB and wires."
+    },
+    "ground_06": {
+      "two_shell_halves_volume_mm3": 658.260327,
+      "assumed_density_g_cm3": 1.4,
+      "ideal_mass_g_at_assumed_density": 0.9216,
+      "note": "Illustrative density, not a selected material or weighed flight mass. Excludes tape, insulation, strain relief, PCB and wires."
+    }
+  },
+  "limits": [
+    "No self-intersection or manufacturing-tolerance guarantee from basic mesh checks",
+    "No retention, insulation, strain relief, thermal or flight validation"
+  ]
+}

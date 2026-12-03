@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "scope": "Named pin-net equality only; no ERC/DRC/flight approval",
+  "expected_components": 52,
+  "actual_components": 52,
+  "compared_pins": 183,
+  "expected_pins": 183,
+  "expected_named_nets": 38,
+  "actual_named_nets": 38,
+  "errors": [],
+  "warnings": [],
+  "actual_singleton_nets": {},
+  "netlist_file": "output/butterfly-v1/eda/Butterfly-V1-final.enet",
+  "design_file": "output/butterfly-v1/engineering/schematic-design.json",
+  "format": "EasyEDA Pro components/pinInfoMap",
+  "aliases": {
+    "NRESET": "nRESET"
+  }
+}

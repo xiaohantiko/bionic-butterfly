@@ -1,0 +1,97 @@
+{
+  "full_aero_grid": 576,
+  "distinct_aero_trims": 156,
+  "drive_screens": 624,
+  "drive_pass": 0,
+  "reference_crosscheck_Fx_Fz_N": [
+    0.005188657356004917,
+    0.2066617015965521
+  ],
+  "measured_samples": 0,
+  "best_any": {
+    "f_Hz": 4.0,
+    "wing_half_deg": 35,
+    "mass_g": 35,
+    "U_ms": 3.0,
+    "polar": "optimistic",
+    "bias_deg": 10.789764629391684,
+    "twist_deg": 46.43121320966136,
+    "CG_aft_mm": -44.381744919138015,
+    "ratio": 2.0,
+    "speed_use_7v4": 0.5131268000863329,
+    "torque_use_7v4": 1.5675544967069255,
+    "torque_use_6v": 2.141308433494055,
+    "positive_servo_shaft_W": 0.7052035998780354,
+    "screen": "drive_reject"
+  },
+  "best_reference": {
+    "f_Hz": 4.0,
+    "wing_half_deg": 45,
+    "mass_g": 35,
+    "U_ms": 2.5,
+    "polar": "reference",
+    "bias_deg": 17.28722315303628,
+    "twist_deg": 31.3717420145315,
+    "CG_aft_mm": -49.692183571515834,
+    "ratio": 2.5,
+    "speed_use_7v4": 0.5277875658030854,
+    "torque_use_7v4": 3.9123255246279087,
+    "torque_use_6v": 5.423383473543246,
+    "positive_servo_shaft_W": 1.890908935324114,
+    "screen": "drive_reject"
+  },
+  "candidate": {
+    "architecture": "central continuous motor, 40:1 reduction, sinusoidal dual follower; not fitted to MB0.5 PWM servo outputs",
+    "mass_kg": 0.04,
+    "f_hz": 4.75,
+    "wing_half_angle_deg": 55,
+    "airspeed_ms": 2.5,
+    "bias_and_tip_twist_deg": [
+      20.995541335022335,
+      17.31982351287186
+    ],
+    "F_N": [
+      1.597790823260059e-11,
+      0.39226600000858336
+    ],
+    "fine_F_N": [
+      -3.339311494111614e-05,
+      0.3921824451834964
+    ],
+    "CG_aft_of_drawing_origin_mm": -50.54640468774515,
+    "peak_hinge_torque_one_side_Nm": 0.25382857302516726,
+    "motor_rpm": 11400.0,
+    "reduction_ratio": 40.0,
+    "assumed_transmission_efficiency": 0.75,
+    "motor_peak_positive_torque_Nm": 0.016194051856969285,
+    "motor_peak_braking_torque_Nm": 0.0005631465426049517,
+    "motor_mean_positive_shaft_W": 6.754444281980789,
+    "motor_peak_positive_shaft_W": 19.3325434513686
+  },
+  "planar_endpoints": [
+    {
+      "case": "trim",
+      "t_s": 8.00000000000008,
+      "x_m": 20.000000004072774,
+      "z_m": 2.0000000023591116,
+      "vx_ms": 2.5000000006324097,
+      "vz_ms": 3.6665110947353677e-10
+    },
+    {
+      "case": "speed_minus_10pct",
+      "t_s": 8.00000000000008,
+      "x_m": 19.659049449915774,
+      "z_m": 1.8159433423112954,
+      "vx_ms": 2.4984349647340416,
+      "vz_ms": -0.0009107967568394438
+    },
+    {
+      "case": "initial_sink",
+      "t_s": 8.00000000000008,
+      "x_m": 19.89237239587276,
+      "z_m": 1.921251345631354,
+      "vx_ms": 2.499489081277943,
+      "vz_ms": -0.0002973753599102002
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+00:00.221  blend            | Read blend: "output/butterfly-v3-flight/bench/blender/Butterfly-V3-Bench.blend"
+{"status": "PASS_BLENDER_FILE_ONLY", "check_count": 155, "report": "output/butterfly-v3-flight/bench/blender/blender-validation.json", "failure": null}
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:30:33)
+
+Blender quit

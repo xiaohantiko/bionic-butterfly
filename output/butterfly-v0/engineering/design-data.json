@@ -1,0 +1,31 @@
+{
+  "version": "0.1",
+  "date": "2026-09-08",
+  "status": "概念与工程预算，尚无硬件称重或试飞",
+  "span_mm": 500,
+  "body_mm": [80, 26, 28],
+  "pcb_mm": [22, 14, 0.4],
+  "target_mass_g": 30,
+  "review_mass_g": 32,
+  "shell_thickness_mm": [0.12, 0.15],
+  "battery": "2S 90mAh，占位与容量候选；必须按实测核心匹配",
+  "camera": "地面手机或摄像头，机载新增质量0g",
+  "mass_budget": [
+    {"item":"四片膜翼与碳杆", "g":5.4, "note":"沿用已飞行核心翼型、柔度和尺寸"},
+    {"item":"左右扑翼执行器", "g":9.2, "note":"两只总预算；电压、速度、寿命与翼载均待验证"},
+    {"item":"框架、翼根与传动", "g":3.0, "note":"成熟核心优先，CAD仅占位"},
+    {"item":"2S 90mAh电池", "g":6.0, "note":"电芯预算；含电池导线/插头计入线束"},
+    {"item":"装配后控制板", "g":1.4, "note":"含元件、射频天线、电源开关，待布局和称重"},
+    {"item":"飞行薄壳与软鼻", "g":1.5, "note":"PET 0.12–0.15mm；地面打印壳不计入此值"},
+    {"item":"全部线束与接头", "g":1.0, "note":"包括舵机/电池/充电及调试必要连线"},
+    {"item":"胶、绝缘与固定件", "g":1.0, "note":"包括支撑、搭接和固定胶带"}
+  ],
+  "acceptance": {
+    "shell_added_g_max": 2,
+    "radio_hz": 50,
+    "radio_timeout_ms": 150,
+    "stop_target_ms": 100,
+    "continuous_flight_s": 60,
+    "repeat_flights": 5
+  }
+}

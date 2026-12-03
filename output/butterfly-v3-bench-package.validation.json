@@ -1,0 +1,12 @@
+{
+  "status": "PASS_PACKAGE_CONTENTS",
+  "file": "butterfly-v3-bench-package.zip",
+  "file_count": 42,
+  "bytes": 6564262,
+  "sha256": "1bbb4a74351d850b12e64fb26de441ce39116569dd02f1af6006263f10340b27",
+  "crc_verified": true,
+  "internal_markdown_links_verified": true,
+  "unconfirmed_profile_preserved": true,
+  "physical_tests_performed": false,
+  "publication_note": "Historical archive rebuilt with portable paths. Its 42 original member names and historical version were preserved. Blender geometry and animation checks were rerun (155 passed)."
+}

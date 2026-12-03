@@ -1,0 +1,86 @@
+{
+  "evidence_type": "host-only synthetic CRSF fixtures",
+  "scenario": "While armed, LQ=0, LQ=100 and an arm-high command arrive in one batch at t=0.02 s.",
+  "before_fix": [
+    {
+      "time_s": 0.0,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.01,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.02,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.03,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.04,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.05,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    }
+  ],
+  "after_fix": [
+    {
+      "time_s": 0.0,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.01,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.02,
+      "reason": "LINK_LOST",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.03,
+      "reason": "NEEDS_VALID_ARM_LOW",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.04,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.05,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    }
+  ]
+}

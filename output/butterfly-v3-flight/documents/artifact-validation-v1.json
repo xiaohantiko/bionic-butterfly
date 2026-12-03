@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "kind": "whitepaper",
+      "docx": "output/docx/butterfly-whitepaper-v1.docx",
+      "pdf": "output/pdf/butterfly-whitepaper-v1.pdf",
+      "pages": 6,
+      "all_fonts_embedded": true,
+      "bytes": 1180659,
+      "pdf_sha256": "19b38ad89dfdcff3a6ed6ae2a9bba0c10ed720936cedea5ec4ddb32247f955a9",
+      "docx_bytes": 931197,
+      "docx_sha256": "9213bb13565b612cb554b714210e90b9da7233b8bdac5b400c8aed29b5bcc871"
+    },
+    {
+      "kind": "engineering",
+      "docx": "output/docx/butterfly-engineering-report-v1.docx",
+      "pdf": "output/pdf/butterfly-engineering-report-v1.pdf",
+      "pages": 20,
+      "all_fonts_embedded": true,
+      "bytes": 2064137,
+      "pdf_sha256": "b8514a356f19414f747dc6c54506b120fc3713ab7c75b15b041c9f489d429a72",
+      "docx_bytes": 1148623,
+      "docx_sha256": "3260ce50f73b07cbe4aa878f63e7fba9c3512eaa9e59288c03726eedd4ce509a"
+    }
+  ],
+  "document_structural_checks": "passed",
+  "bom_groups": 45,
+  "bom_components_and_interfaces": 76,
+  "bench_or_flight_tests_run_this_document_task": false,
+  "visual_review": "All 6 whitepaper and 20 engineering pages reviewed. Final engineering pages 5 and 6 rechecked after wording fixes; all other page PNGs byte-identical to reviewed version.",
+  "publication_scope": "文件哈希与字节数按 2026-12-03 公开副本核对。原版与公开版差异见 publication-artifacts.json。设计、试验及首版文档检查保留历史记录。"
+}

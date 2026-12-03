@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<defs>
+  <style>text{font-family:"PingFang SC","Noto Sans CJK SC",Arial,sans-serif;fill:#17283a}.title{font-size:32px;font-weight:700}.sub{font-size:18px;fill:#526478}.h{font-size:24px;font-weight:700}.t{font-size:19px}.small{font-size:17px}.micro{font-size:15px}.panel{fill:#fff;stroke:#b8c8d8;stroke-width:2}.sig{fill:none;stroke:#246bad;stroke-width:3}.power{fill:none;stroke:#c35338;stroke-width:4}.logic{fill:none;stroke:#885caa;stroke-width:3}.gnd{fill:none;stroke:#637769;stroke-width:3}.rail{fill:none;stroke:#159185;stroke-width:3}.dot{fill:#246bad}.note{fill:#f3f6f9;stroke:#cad5df;stroke-width:1.5}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#246bad"/></marker>
+  <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c35338"/></marker>
+</defs>
+<rect width="1600" height="1200" fill="#edf2f7"/>
+<text x="55" y="58" class="title">单翼地面试验台 · 电源与信号接线</text>
+<text x="55" y="92" class="sub">功能图｜USB 只供 Pico｜CH2 供逻辑：4.75 V / 0.1 A｜最终舵机规格未确认，当前只做空载逻辑验证</text>
+
+<rect x="55" y="130" width="365" height="365" rx="16" class="panel"/>
+<text x="80" y="170" class="h">Raspberry Pi Pico 2</text>
+<text x="80" y="200" class="small">RP2350 · USB 只供 Pico，VBUS 不外接</text>
+<text x="80" y="250" class="t">GP2 / pin 4　PWM1</text>
+<text x="80" y="300" class="t">GP3 / pin 5　PWM2（预留）</text>
+<text x="80" y="350" class="t">GP4 / pin 6　使能，高有效</text>
+<text x="80" y="400" class="t">GP5 / pin 7　ESTOP_N</text>
+<text x="80" y="438" class="small">GPIO 3.3 V；GP4 外接 10 kΩ 下拉</text>
+<text x="80" y="470" class="small">GP2 / GP3 输入端各 10 kΩ 下拉</text>
+
+<rect x="585" y="130" width="440" height="365" rx="16" class="panel"/>
+<text x="610" y="170" class="h">U1 · SN74AHCT125N</text>
+<text x="610" y="200" class="sub">两路非反相三态缓冲 · PDIP-14</text>
+<text x="610" y="250" class="t">1A pin 2 → 1Y pin 3</text>
+<text x="610" y="300" class="t">2A pin 5 → 2Y pin 6</text>
+<text x="610" y="350" class="t">/OE pin 1 + pin 4</text>
+<text x="610" y="386" class="small">/OE = 0：输出跟随输入</text>
+<text x="610" y="417" class="small">/OE = 1：高阻，由外部电阻拉低</text>
+<text x="610" y="459" class="small">VCC pin 14 · GND pin 7 · 100 nF</text>
+<path d="M420 244H585M420 294H585" class="sig" marker-end="url(#a)"/>
+<text x="448" y="232" class="small">3.3 V</text>
+<text x="448" y="282" class="small">3.3 V</text>
+
+<rect x="1220" y="130" width="325" height="365" rx="16" class="panel"/>
+<text x="1245" y="170" class="h">J1：单只舵机</text>
+<text x="1245" y="205" class="sub">第一轮验证后才可接入</text>
+<text x="1245" y="252" class="t">SIG1　PWM1</text>
+<text x="1245" y="302" class="t">SIG2　PWM2 → J2 留空</text>
+<text x="1245" y="351" class="t">V+　仅来自独立电源</text>
+<text x="1245" y="402" class="t">GND　共地</text>
+<text x="1245" y="444" class="small">SIG1 / SIG2 各 10 kΩ 下拉</text>
+<text x="1245" y="474" class="micro">这里的功能标签不是插头左右针序</text>
+<path d="M1025 244H1060M1160 244H1220M1025 294H1060M1160 294H1220" class="sig"/>
+<rect x="1060" y="232" width="100" height="24" fill="#fff" stroke="#246bad" stroke-width="2"/>
+<rect x="1060" y="282" width="100" height="24" fill="#fff" stroke="#246bad" stroke-width="2"/>
+<text x="1080" y="250" class="micro">220 Ω</text><text x="1080" y="300" class="micro">220 Ω</text>
+<text x="1048" y="215" class="micro">4.75 V 域＊</text>
+
+<rect x="55" y="545" width="440" height="265" rx="16" class="panel"/>
+<text x="80" y="585" class="h">S1 · 常闭信号急停回路</text>
+<text x="80" y="624" class="t">3V3 → NC 触点 → ESTOP_N</text>
+<text x="80" y="661" class="t">ESTOP_N → 板端 10 kΩ → GND</text>
+<text x="80" y="700" class="small">正常：GP5 = 1</text>
+<text x="80" y="732" class="small">按下 / 断线：GP5 = 0，硬件关 PWM</text>
+<text x="80" y="776" class="small">GP5 禁内部上拉；恢复后须重新解锁</text>
+<path d="M365 545V520H452V394H420" class="sig"/>
+
+<rect x="585" y="545" width="440" height="265" rx="16" class="panel"/>
+<text x="610" y="585" class="h">U2 · 74HCT132D</text>
+<text x="610" y="620" class="sub">施密特 NAND · SO14 转接板</text>
+<text x="610" y="661" class="t">pin 1 ← 1 kΩ ← GP4</text>
+<text x="610" y="700" class="t">pin 2 ← 1 kΩ ← ESTOP_N</text>
+<text x="610" y="742" class="small">pin 3：/OE = NOT(GP4 AND GP5)</text>
+<text x="610" y="781" class="small">VCC pin 14 · 100 nF · /OE 上拉 10 kΩ</text>
+<path d="M420 344H540V646H585" class="sig"/>
+<path d="M495 692H565V676H585" class="sig"/>
+<path d="M815 545V518H1060V343H1025" class="logic"/>
+<text x="1069" y="454" class="small" fill="#885caa">/OE</text>
+
+<rect x="1130" y="545" width="415" height="265" rx="16" class="panel"/>
+<text x="1155" y="585" class="h">双路实验电源（可借用）</text>
+<text x="1155" y="622" class="small">CH1：动力电压和限流按确切舵机设定</text>
+<rect x="1155" y="646" width="365" height="69" rx="8" fill="#fff0eb" stroke="#c35338" stroke-width="2"/>
+<text x="1177" y="675" class="t">S2 · 独立动力急停</text>
+<text x="1177" y="702" class="small">在正极线路物理开断，额定值须匹配</text>
+<text x="1155" y="754" class="small">CH2：4.75 V / 0.1 A → U1 / U2</text>
+<text x="1155" y="786" class="small">芯片脚实测验收：4.65–4.85 V</text>
+<path d="M1460 646V525H1518V495" class="power" marker-end="url(#r)"/>
+<text x="1390" y="516" class="micro">到舵机 V+</text>
+<path d="M1130 750H1085V508H780V495M1085 750V820H815V810" class="rail"/>
+<text x="837" y="837" class="micro" style="fill:#087a6f">CH2 → VLOGIC_4V75</text>
+
+<rect x="55" y="846" width="1490" height="96" rx="12" class="note"/>
+<text x="80" y="880" class="t">各路正极不互连：CH1+、CH2+、USB VBUS、VSYS、3V3；VBUS pin 40 不外接。</text>
+<text x="80" y="918" class="small">星形共地：CH1− + CH2− + Pico GND + U1/U2 GND + 舵机 GND；动力回流不串过 Pico。</text>
+
+<rect x="55" y="973" width="1490" height="172" rx="12" fill="#fff9ee" stroke="#dac49c" stroke-width="1.5"/>
+<text x="80" y="1010" class="h">信号禁能 ≠ 舵机断力</text>
+<text x="80" y="1048" class="t">急停、拆装和卡翼处理须切 S2 动力。硬件门不锁存；固件必须把 GP4 拉低并保持，防止恢复后重启。</text>
+<text x="80" y="1086" class="small">＊逻辑电源合格窗口 4.65–4.85 V；信号高低电平及过冲另行验收，未知舵机仍须确认厂家允许范围。</text>
+<text x="80" y="1119" class="small">BlueArrow 输入电平/脉宽/帧率待确认，当前留空不接。先 CH2 后 USB；关机先切 S2，再 USB，最后 CH2。</text>
+<text x="55" y="1181" class="micro">BUTTERFLY V3 · GROUND BENCH · 2026-09-08 · 此图为可读功能连接图，不是安全认证电路或生产原理图</text>
+</svg>

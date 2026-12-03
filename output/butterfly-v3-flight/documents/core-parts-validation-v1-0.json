@@ -1,0 +1,33 @@
+{
+  "author": "赵栩晗",
+  "version": "1.0",
+  "pages": 3,
+  "visual_review": "All 3 final page PNGs inspected; Chinese text, table cells and footers readable; no clipping or split rows observed.",
+  "tables": 2,
+  "sample_rows": 7,
+  "mainboard_rows": 7,
+  "missing_required_text": [],
+  "pdf_clickable_source_links": 11,
+  "pdf_fonts": {
+    "/BAAAAA+ArialUnicodeMS": true,
+    "/CAAAAA+ArialUnicodeMS": true,
+    "/DAAAAA+ArialUnicodeMS": true,
+    "/EAAAAA+ArialUnicodeMS": true,
+    "/FAAAAA+ArialUnicodeMS": true,
+    "/GAAAAA+ArialUnicodeMS": true,
+    "/HAAAAA+ArialUnicodeMS": true,
+    "/IAAAAA+ArialUnicodeMS": true,
+    "/JAAAAA+ArialUnicodeMS": true
+  },
+  "fontconfig_used": "tmp/docs/butterfly-fonts.conf",
+  "files": {
+    "output/docx/butterfly-core-parts-v1-0.docx": {
+      "bytes": 43191,
+      "sha256": "eff9d29a8ca3efe336aff4cf09800c17f52849f191775932669fa492ef574973"
+    },
+    "output/pdf/butterfly-core-parts-v1-0.pdf": {
+      "bytes": 453337,
+      "sha256": "cfc6eefd7b92aa981b97c1a78c299f47b2f6a9fe19485a9520df58af1863e75f"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "project": "Butterfly-Copper-Interfaces-V1",
+  "specs": [
+    {
+      "name": "BF_SOLDER3_2P2",
+      "ref": "J1",
+      "count": 3,
+      "pitch": 2.2,
+      "w": 1.4,
+      "h": 1.8,
+      "shape": "RECT",
+      "part": "BF_SOLDER3_2P2.1",
+      "symbolUuid": "05d965c76239c12f",
+      "footprintUuid": "43f8f48714cdd2a7",
+      "deviceUuid": "b725f37268321437"
+    },
+    {
+      "name": "BF_SOLDER2_2P2",
+      "ref": "J2",
+      "count": 2,
+      "pitch": 2.2,
+      "w": 1.4,
+      "h": 1.8,
+      "shape": "RECT",
+      "part": "BF_SOLDER2_2P2.1",
+      "symbolUuid": "31730b6ace0a7a7f",
+      "footprintUuid": "d9c2d260c8668348",
+      "deviceUuid": "d6a074dbd55e7238"
+    },
+    {
+      "name": "BF_SWD5_POGO_1P27",
+      "ref": "J3",
+      "count": 5,
+      "pitch": 1.27,
+      "w": 0.9,
+      "h": 0.9,
+      "shape": "ELLIPSE",
+      "part": "BF_SWD5_POGO_1P27.1",
+      "symbolUuid": "a94892c0696aad68",
+      "footprintUuid": "2bf365aacd521e9b",
+      "deviceUuid": "f715e1a9b6212e47"
+    },
+    {
+      "name": "BF_TP1_0P9",
+      "ref": "TP1",
+      "count": 1,
+      "pitch": 0,
+      "w": 0.9,
+      "h": 0.9,
+      "shape": "ELLIPSE",
+      "part": "BF_TP1_0P9.1",
+      "symbolUuid": "2aa0e03f6651c109",
+      "footprintUuid": "215725df4477417f",
+      "deviceUuid": "4494e6ed7677d04e"
+    }
+  ],
+  "schematicUuid": "5967d607c66c68e0",
+  "pageUuid": "0adc1b0ee4f49a11",
+  "boardUuid": "84fc1f8cea18c066",
+  "generatedAt": 1788802258635
+}

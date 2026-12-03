@@ -1,0 +1,85 @@
+{
+  "basis": "Predicted transformed actual pad geometry; pad envelopes use rectangles conservatively for oval/rounded shapes. Distance is straight-line pad centers, NOT routed wire length.",
+  "shapeNetIdChanges": [],
+  "minimumCrossComponentPadEnvelopeGapMm": 0.15742,
+  "closestPair": [
+    "J6.3",
+    "U5.4"
+  ],
+  "minimumPadEdgeClearanceMm": 0.20847,
+  "closestPadToEdge": "C9.2",
+  "criticalAdjacency": [
+    {
+      "a": "U1.1",
+      "b": "C1.1",
+      "padCenterDistanceMm": 1.0828,
+      "sameSide": true
+    },
+    {
+      "a": "U1.33",
+      "b": "C3.1",
+      "padCenterDistanceMm": 1.002,
+      "sameSide": true
+    },
+    {
+      "a": "U1.46",
+      "b": "C4.1",
+      "padCenterDistanceMm": 1.0756,
+      "sameSide": true
+    },
+    {
+      "a": "U1.13",
+      "b": "C5.1",
+      "padCenterDistanceMm": 0.9178,
+      "sameSide": true
+    },
+    {
+      "a": "U1.36",
+      "b": "C6.1",
+      "padCenterDistanceMm": 0.9206,
+      "sameSide": true
+    },
+    {
+      "a": "U1.48",
+      "b": "C7.1",
+      "padCenterDistanceMm": 1.0766,
+      "sameSide": true
+    },
+    {
+      "a": "U1.30",
+      "b": "C10.1",
+      "padCenterDistanceMm": 1.0187,
+      "sameSide": true
+    },
+    {
+      "a": "U1.31",
+      "b": "C10.2",
+      "padCenterDistanceMm": 1.102,
+      "sameSide": true
+    },
+    {
+      "a": "U1.34",
+      "b": "Y1.1",
+      "padCenterDistanceMm": 2.6986,
+      "sameSide": true
+    },
+    {
+      "a": "U1.35",
+      "b": "Y1.3",
+      "padCenterDistanceMm": 2.3399,
+      "sameSide": true
+    },
+    {
+      "a": "U2.5",
+      "b": "C13.1",
+      "padCenterDistanceMm": 0.0658,
+      "sameSide": false
+    },
+    {
+      "a": "U2.8",
+      "b": "C14.1",
+      "padCenterDistanceMm": 0.8268,
+      "sameSide": true
+    }
+  ]
+}

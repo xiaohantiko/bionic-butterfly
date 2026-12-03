@@ -1,0 +1,26 @@
+{
+  "status": "imported_into_EDA_and_verified_unrouted_layout",
+  "board_target_mm": {
+    "width": 10,
+    "length": 28,
+    "thickness": 0.4
+  },
+  "previous_board_mm": [
+    22,
+    14,
+    0.4
+  ],
+  "width_change_percent": -28.57142857142857,
+  "area_change_percent": -9.090909090909093,
+  "preserved_components": 52,
+  "preserved_pin_nets": 183,
+  "requested_form": "slender butterfly onboard PCB enclosed in slim protective cover",
+  "scope": "PCB layout revision and standalone cover concept; not whole-aircraft scaling",
+  "shell_target_mm": [
+    12,
+    30,
+    6
+  ],
+  "camera": "ground",
+  "manufacture_release": false
+}

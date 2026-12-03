@@ -1,0 +1,172 @@
+{
+  "status": "artifact_and_model_reproduction_passed",
+  "physical_flight": "UNVERIFIED",
+  "model_flight_screen": "no_candidate_at_either_resolution",
+  "source_commit": "84537ca70769b1fdc7578d4a79a56a055ffcbb3a",
+  "python": "3.12.14",
+  "four_panel_geometry": {
+    "span_mm": 600,
+    "total_area_m2": 0.10220322678375751,
+    "each_side_nearest_panel_gap_mm": [
+      3.9999999999999987,
+      3.9999999999999987
+    ],
+    "side_film_and_rods_g": 2.0307493557826763,
+    "side_inertia_with_hardware_assumption_kg_m2": 4.891862326864751e-05,
+    "rod_count_four_panels": 32,
+    "panels": {
+      "fore": {
+        "area_cm2": 357.2284954519675,
+        "rod_count": 10,
+        "film_g": 0.6078600078610678,
+        "rods_g": 0.7644179124704487,
+        "film_and_rods_g": 1.3722779203315165,
+        "rms_area_radius_m": 0.1685208667197244,
+        "film_and_rods_inertia_kg_m2": 3.736248585054907e-05,
+        "archive_inertia_relative_difference": 5.388185793142597e-05,
+        "rod_centerline_components": [
+          [
+            "F1",
+            "F10",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "F9"
+          ]
+        ]
+      },
+      "hind": {
+        "area_cm2": 153.78763846682003,
+        "rod_count": 6,
+        "film_g": 0.26168504561514094,
+        "rods_g": 0.3967863898360186,
+        "film_and_rods_g": 0.6584714354511596,
+        "rms_area_radius_m": 0.1268706227244861,
+        "film_and_rods_inertia_kg_m2": 1.0123805378932213e-05,
+        "archive_inertia_relative_difference": 3.653943468284737e-05,
+        "rod_centerline_components": [
+          [
+            "H1",
+            "H2",
+            "H3",
+            "H4",
+            "H5"
+          ],
+          [
+            "H6"
+          ]
+        ]
+      }
+    }
+  },
+  "template": {
+    "pages": [
+      {
+        "side": "right",
+        "page_dimensions_mm": [
+          419.999936111111,
+          297.0000127777778
+        ],
+        "closed_cut_contours": 2,
+        "rod_vector_lines": 16,
+        "reference_bars_mm": {
+          "x": 50.00000583333326,
+          "y": 49.999998777777776
+        },
+        "peak_contour_coord_error_mm": 1.9150556792322966e-05
+      },
+      {
+        "side": "left",
+        "page_dimensions_mm": [
+          419.999936111111,
+          297.0000127777778
+        ],
+        "closed_cut_contours": 2,
+        "rod_vector_lines": 16,
+        "reference_bars_mm": {
+          "x": 49.99999172222222,
+          "y": 49.999998777777776
+        },
+        "peak_contour_coord_error_mm": 0.00016990071170365438
+      }
+    ],
+    "book_pages": 9,
+    "matching_decoded_streams_and_media_boxes": true
+  },
+  "aerodynamic_screen": {
+    "combinations_per_resolution": 472500,
+    "weight_N": 0.34323275000000003,
+    "weight_with_reserve_N": 0.4118793,
+    "baseline_grid_80x192": {
+      "modeled_eligible_scenarios": 27,
+      "total_scenarios": 84,
+      "passing_1p2_weight": 0,
+      "best": {
+        "freq_hz": 2.5,
+        "single_amplitude_deg": 40,
+        "polar": "optimistic",
+        "prescribed_speed_m_s": 2.5,
+        "best_with_thrust_and_drive": {
+          "force_z_N": 0.20666170159655206,
+          "net_force_x_N": 0.00518865735600491,
+          "fore_bias_tip_twist_lag_deg": [
+            10,
+            30,
+            0
+          ],
+          "hind_bias_tip_twist_lag_deg": [
+            15,
+            30,
+            0
+          ]
+        },
+        "passing_1p2_weight": 0
+      }
+    },
+    "refined_grid_160x384": {
+      "modeled_eligible_scenarios": 27,
+      "total_scenarios": 84,
+      "passing_1p2_weight": 0,
+      "best": {
+        "freq_hz": 2.5,
+        "single_amplitude_deg": 40,
+        "polar": "optimistic",
+        "prescribed_speed_m_s": 2.5,
+        "best_with_thrust_and_drive": {
+          "force_z_N": 0.2066287804544677,
+          "net_force_x_N": 0.005178803971543075,
+          "fore_bias_tip_twist_lag_deg": [
+            10,
+            30,
+            0
+          ],
+          "hind_bias_tip_twist_lag_deg": [
+            15,
+            30,
+            0
+          ]
+        },
+        "passing_1p2_weight": 0
+      }
+    },
+    "eligible_scenario_changes": 0,
+    "max_abs_comparable_scenario_lift_change_N": 3.2921142084363364e-05
+  },
+  "archived_sha256": {
+    "output/butterfly-v3-flight/first-prototype-r01/four-wing-r02.json": "2dc2f6d12b1b4b675e9e9fe6741a2a30cb18f084c6fd3120f42cf5d60aa8ec35",
+    "output/butterfly-v3-flight/first-prototype-r01/four-wing-cuts-r02.csv": "9d5c14f45cfda58801819f60648574afb9596454acfc92f4c23891341a7d2082",
+    "output/pdf/butterfly-r02-four-wing-templates-a3.pdf": "2c211d25a1f2a44aa164830c39507e733ea4731be0b6937411b8cf12e9064dd4",
+    "output/pdf/butterfly-r02-four-wing-procurement-and-build.pdf": "5a02dead5e3e0aa89ffeae0b1d30eb887286ce706f06a31b35c939b973c49f02"
+  },
+  "limits": [
+    "Independent geometry and PDF checks are digital.",
+    "Film and rod masses are nominal and omit hardware and adhesive.",
+    "Clearance is for planar geometry and does not prove moving clearance.",
+    "Lift model uses illustrative polars, prescribed synchronous stroke and imposed twist.",
+    "Resolution check does not validate model assumptions, installed servo behavior, or flight."
+  ]
+}

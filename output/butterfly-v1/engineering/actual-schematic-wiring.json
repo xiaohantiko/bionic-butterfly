@@ -1,0 +1,1021 @@
+{
+  "pages": [
+    {
+      "uuid": "5e143def43d87f4d",
+      "name": "01_MCU_RF",
+      "wired": [
+        {
+          "ref": "U1",
+          "pin": "49",
+          "net": "GND",
+          "wire": "342e229da30da284",
+          "port": "8d79333df78f61d7"
+        },
+        {
+          "ref": "U1",
+          "pin": "48",
+          "net": "3V3",
+          "wire": "e4d2be2e28874710",
+          "port": "81bfbdf10caa8fcf"
+        },
+        {
+          "ref": "U1",
+          "pin": "46",
+          "net": "DEC4",
+          "wire": "2f19fb0fb79c71ad",
+          "port": "2874c7c083e63aa9"
+        },
+        {
+          "ref": "U1",
+          "pin": "45",
+          "net": "GND",
+          "wire": "bde5b95e42e72088",
+          "port": "d93c0ddb3c80229b"
+        },
+        {
+          "ref": "U1",
+          "pin": "36",
+          "net": "3V3",
+          "wire": "4d847bacf24a4102",
+          "port": "7fd610c37862e155"
+        },
+        {
+          "ref": "U1",
+          "pin": "35",
+          "net": "HFXO_2",
+          "wire": "d750658ed74c0c6b",
+          "port": "f6eb085e45df3fb0"
+        },
+        {
+          "ref": "U1",
+          "pin": "34",
+          "net": "HFXO_1",
+          "wire": "b3d88a904465bf7f",
+          "port": "18a72d241419e01d"
+        },
+        {
+          "ref": "U1",
+          "pin": "33",
+          "net": "DEC3",
+          "wire": "c660f0a08bc23e09",
+          "port": "95a2aaca1f18d905"
+        },
+        {
+          "ref": "U1",
+          "pin": "32",
+          "net": "DEC2_DNP",
+          "wire": "02d9cc141ed853be",
+          "port": "ebb8395cd854a7fc"
+        },
+        {
+          "ref": "U1",
+          "pin": "31",
+          "net": "GND",
+          "wire": "4859c0694f5aae1d",
+          "port": "478d138f2c3ed496"
+        },
+        {
+          "ref": "U1",
+          "pin": "30",
+          "net": "RF_SOC",
+          "wire": "fa28e8ff4448424c",
+          "port": "85b640964187ba61"
+        },
+        {
+          "ref": "U1",
+          "pin": "26",
+          "net": "SWDIO",
+          "wire": "aecba6ae17155667",
+          "port": "9fe7fe111578f107"
+        },
+        {
+          "ref": "U1",
+          "pin": "25",
+          "net": "SWDCLK",
+          "wire": "8e910aa76f80233a",
+          "port": "598519f9d237c638"
+        },
+        {
+          "ref": "U1",
+          "pin": "24",
+          "net": "nRESET",
+          "wire": "99321ae2968e6416",
+          "port": "7b9ac9eb4ab698fd"
+        },
+        {
+          "ref": "U1",
+          "pin": "23",
+          "net": "UART_RX",
+          "wire": "27355a9669062706",
+          "port": "5a51e2e7b17896e5"
+        },
+        {
+          "ref": "U1",
+          "pin": "22",
+          "net": "UART_TX",
+          "wire": "792beca3bdd4008f",
+          "port": "5d6a32a7cb1fc7c3"
+        },
+        {
+          "ref": "U1",
+          "pin": "21",
+          "net": "SPI_MISO",
+          "wire": "0ef963dee055c46f",
+          "port": "5348b05d6ac09ece"
+        },
+        {
+          "ref": "U1",
+          "pin": "20",
+          "net": "SPI_MOSI",
+          "wire": "fa6c6d06a337fd0f",
+          "port": "182d38fe03edf73a"
+        },
+        {
+          "ref": "U1",
+          "pin": "19",
+          "net": "SPI_SCK",
+          "wire": "b5adf970952f7357",
+          "port": "560b483850c63ef4"
+        },
+        {
+          "ref": "U1",
+          "pin": "18",
+          "net": "IMU_CS",
+          "wire": "a71c1a09bf385ea4",
+          "port": "fb4631b4316435c4"
+        },
+        {
+          "ref": "U1",
+          "pin": "17",
+          "net": "IMU_INT",
+          "wire": "f609eaf7dbc4044f",
+          "port": "e6a265541c843f6b"
+        },
+        {
+          "ref": "U1",
+          "pin": "16",
+          "net": "SERVO_EN_MCU",
+          "wire": "4e3b101a11ffc9ad",
+          "port": "25f02635fd8694e6"
+        },
+        {
+          "ref": "U1",
+          "pin": "15",
+          "net": "PWM_R_MCU",
+          "wire": "2dbe96dc010df1e9",
+          "port": "9b543c247102d781"
+        },
+        {
+          "ref": "U1",
+          "pin": "14",
+          "net": "PWM_L_MCU",
+          "wire": "35e552e83806b77a",
+          "port": "c8aef1e07f129fb7"
+        },
+        {
+          "ref": "U1",
+          "pin": "13",
+          "net": "3V3",
+          "wire": "3303cc8d38b34354",
+          "port": "d612a8535e0b5010"
+        },
+        {
+          "ref": "U1",
+          "pin": "6",
+          "net": "ISERVO_SENSE",
+          "wire": "98b6fbabbc062a7e",
+          "port": "95c0059892e64e12"
+        },
+        {
+          "ref": "U1",
+          "pin": "5",
+          "net": "VMID_SENSE",
+          "wire": "b99654905b6bf7da",
+          "port": "7c4b3323ba64643d"
+        },
+        {
+          "ref": "U1",
+          "pin": "4",
+          "net": "VBAT_SENSE",
+          "wire": "4cd231b7d9a4d0dc",
+          "port": "fb41aa79dfbdfc17"
+        },
+        {
+          "ref": "U1",
+          "pin": "1",
+          "net": "DEC1",
+          "wire": "125c94d18dc18aa7",
+          "port": "a69a81e4cd87af85"
+        },
+        {
+          "ref": "C1",
+          "pin": "2",
+          "net": "GND",
+          "wire": "52652703b47229c2",
+          "port": "e3c53b1e2eebf90f"
+        },
+        {
+          "ref": "C1",
+          "pin": "1",
+          "net": "DEC1",
+          "wire": "b3fd31631106bbff",
+          "port": "4469b572dc0b903a"
+        },
+        {
+          "ref": "C2",
+          "pin": "1",
+          "net": "DEC2_DNP",
+          "wire": "565f9396d5a1121f",
+          "port": "fcfb8b822ea62c60"
+        },
+        {
+          "ref": "C2",
+          "pin": "2",
+          "net": "GND",
+          "wire": "7006531b2b74db43",
+          "port": "3652d11d0fa57c8c"
+        },
+        {
+          "ref": "C3",
+          "pin": "1",
+          "net": "DEC3",
+          "wire": "8c9086732f64873f",
+          "port": "2a33b00dbe5c0c7b"
+        },
+        {
+          "ref": "C3",
+          "pin": "2",
+          "net": "GND",
+          "wire": "99a5bb5d2d66b321",
+          "port": "9c25775a8103ee46"
+        },
+        {
+          "ref": "C4",
+          "pin": "1",
+          "net": "DEC4",
+          "wire": "d9a3438377b387a3",
+          "port": "f6b9305df0ce40dc"
+        },
+        {
+          "ref": "C4",
+          "pin": "2",
+          "net": "GND",
+          "wire": "4a312ef3a53ff8ee",
+          "port": "b0bbb7725570337a"
+        },
+        {
+          "ref": "C5",
+          "pin": "2",
+          "net": "GND",
+          "wire": "39e4bb79d19fb642",
+          "port": "2f3622318cf1d32f"
+        },
+        {
+          "ref": "C5",
+          "pin": "1",
+          "net": "3V3",
+          "wire": "1dbe459690f0b8ef",
+          "port": "6891d818b6d29abb"
+        },
+        {
+          "ref": "C6",
+          "pin": "2",
+          "net": "GND",
+          "wire": "c4a778999e131469",
+          "port": "98fc50d5eee7cd81"
+        },
+        {
+          "ref": "C6",
+          "pin": "1",
+          "net": "3V3",
+          "wire": "ef90a85318c6336b",
+          "port": "9bded46384911000"
+        },
+        {
+          "ref": "C7",
+          "pin": "1",
+          "net": "3V3",
+          "wire": "66a10f295d3d022a",
+          "port": "794ea2b1dd634c81"
+        },
+        {
+          "ref": "C7",
+          "pin": "2",
+          "net": "GND",
+          "wire": "88903654a22c6bf3",
+          "port": "00d9e58956967f08"
+        },
+        {
+          "ref": "Y1",
+          "pin": "1",
+          "net": "HFXO_1",
+          "wire": "18b3d5642a362f7b",
+          "port": "4389c8617889cc75"
+        },
+        {
+          "ref": "Y1",
+          "pin": "3",
+          "net": "HFXO_2",
+          "wire": "03b8b6919b020d5f",
+          "port": "523846fc750a72b9"
+        },
+        {
+          "ref": "Y1",
+          "pin": "4",
+          "net": "GND",
+          "wire": "b58ed3100ccf978f",
+          "port": "ab6a93d3b2046680"
+        },
+        {
+          "ref": "Y1",
+          "pin": "2",
+          "net": "GND",
+          "wire": "1df7237048c71058",
+          "port": "cf0812864c8561cf"
+        },
+        {
+          "ref": "C8",
+          "pin": "1",
+          "net": "HFXO_1",
+          "wire": "56627757a65ea165",
+          "port": "3664d2514e016b57"
+        },
+        {
+          "ref": "C8",
+          "pin": "2",
+          "net": "GND",
+          "wire": "0d80df8713567e03",
+          "port": "1454feeb46b6e0db"
+        },
+        {
+          "ref": "C9",
+          "pin": "1",
+          "net": "HFXO_2",
+          "wire": "76c0eea82f7bda05",
+          "port": "1c09c95cf45084d1"
+        },
+        {
+          "ref": "C9",
+          "pin": "2",
+          "net": "GND",
+          "wire": "72283b99f17b6ff9",
+          "port": "57ff507d8922c251"
+        },
+        {
+          "ref": "C10",
+          "pin": "1",
+          "net": "RF_SOC",
+          "wire": "f7b8f667a503819d",
+          "port": "ce6c5c2ed6176206"
+        },
+        {
+          "ref": "C10",
+          "pin": "2",
+          "net": "GND",
+          "wire": "003530ca990fbb58",
+          "port": "02981f5e0d981309"
+        },
+        {
+          "ref": "L1",
+          "pin": "2",
+          "net": "RF_50OHM",
+          "wire": "1a2683e20bab5485",
+          "port": "13812a0bde914846"
+        },
+        {
+          "ref": "L1",
+          "pin": "1",
+          "net": "RF_SOC",
+          "wire": "f1c9247043d1ad50",
+          "port": "9daa249565224129"
+        },
+        {
+          "ref": "R2",
+          "pin": "2",
+          "net": "3V3",
+          "wire": "97f7ee741f7da3ec",
+          "port": "5a6c2bb61370277e"
+        },
+        {
+          "ref": "R2",
+          "pin": "1",
+          "net": "nRESET",
+          "wire": "d9698781782a5a7c",
+          "port": "e7c909da8853d795"
+        }
+      ],
+      "nc": [
+        "U1.47",
+        "U1.44",
+        "U1.43",
+        "U1.42",
+        "U1.41",
+        "U1.40",
+        "U1.39",
+        "U1.38",
+        "U1.37",
+        "U1.29",
+        "U1.28",
+        "U1.27",
+        "U1.12",
+        "U1.11",
+        "U1.10",
+        "U1.9",
+        "U1.8",
+        "U1.7",
+        "U1.3",
+        "U1.2"
+      ]
+    },
+    {
+      "uuid": "76744b91f20856d7",
+      "name": "02_POWER_SERVO",
+      "wired": [
+        {
+          "ref": "U3",
+          "pin": "1",
+          "net": "BAT_RAW",
+          "wire": "de68b1efe2789dc6",
+          "port": "47c3d64a6fcb5e50"
+        },
+        {
+          "ref": "U3",
+          "pin": "2",
+          "net": "GND",
+          "wire": "902f6c6154da4d52",
+          "port": "98c32ab76343973f"
+        },
+        {
+          "ref": "U3",
+          "pin": "5",
+          "net": "3V3",
+          "wire": "134a80845ceb8b12",
+          "port": "fe5c32e04ba98493"
+        },
+        {
+          "ref": "C11",
+          "pin": "1",
+          "net": "BAT_RAW",
+          "wire": "ef5446bcd0acfcc5",
+          "port": "16895a059f658c8b"
+        },
+        {
+          "ref": "C11",
+          "pin": "2",
+          "net": "GND",
+          "wire": "b624eee900ca6b35",
+          "port": "20541640cc03e06d"
+        },
+        {
+          "ref": "C12",
+          "pin": "1",
+          "net": "3V3",
+          "wire": "a22d1ce7afbbed65",
+          "port": "ae2592bda7177d8e"
+        },
+        {
+          "ref": "C12",
+          "pin": "2",
+          "net": "GND",
+          "wire": "07f2bc84f9149e07",
+          "port": "96e7766884ca2cc6"
+        },
+        {
+          "ref": "JP1",
+          "pin": "2",
+          "net": "SERVO_IN",
+          "wire": "41e3eff9e6411b0a",
+          "port": "82a29dec3b7a9fc4"
+        },
+        {
+          "ref": "JP1",
+          "pin": "1",
+          "net": "BAT_RAW",
+          "wire": "3227e16b19933a7f",
+          "port": "4436454135196470"
+        },
+        {
+          "ref": "JP2",
+          "pin": "2",
+          "net": "SERVO_IN",
+          "wire": "37bba3ca770cbece",
+          "port": "c0e742c3263f7968"
+        },
+        {
+          "ref": "JP2",
+          "pin": "1",
+          "net": "SERVO_EXT",
+          "wire": "9d9c17ab9eb2210c",
+          "port": "1edd3a7016ea5ae9"
+        },
+        {
+          "ref": "U4",
+          "pin": "1",
+          "net": "SERVO_SW",
+          "wire": "7f0ca2ef78430eaf",
+          "port": "4db46f1110d30eb6"
+        },
+        {
+          "ref": "U4",
+          "pin": "2",
+          "net": "QOD",
+          "wire": "a1d1042110ad0e9c",
+          "port": "f4ef09b8598c59ae"
+        },
+        {
+          "ref": "U4",
+          "pin": "3",
+          "net": "SW_CT",
+          "wire": "50d4fbf03247fabe",
+          "port": "645b64a5435267f9"
+        },
+        {
+          "ref": "U4",
+          "pin": "4",
+          "net": "GND",
+          "wire": "7e6a545e157ee8ea",
+          "port": "c2c8d9b1658b6772"
+        },
+        {
+          "ref": "U4",
+          "pin": "5",
+          "net": "SERVO_EN",
+          "wire": "a507a9e4f9a27dcf",
+          "port": "94668b61a5e59afe"
+        },
+        {
+          "ref": "U4",
+          "pin": "6",
+          "net": "SERVO_IN",
+          "wire": "4caf63a410ec650a",
+          "port": "d87c2fb34bc14b11"
+        },
+        {
+          "ref": "U4",
+          "pin": "7",
+          "net": "GND",
+          "wire": "7b5e680821a9610b",
+          "port": "5541a2634a2af6ab"
+        },
+        {
+          "ref": "C16",
+          "pin": "2",
+          "net": "GND",
+          "wire": "b31a23fd4eafb1d3",
+          "port": "a47162e9fed7d30f"
+        },
+        {
+          "ref": "C16",
+          "pin": "1",
+          "net": "SERVO_IN",
+          "wire": "c7aaded46e64919d",
+          "port": "eed2065f1b0d5013"
+        },
+        {
+          "ref": "C15",
+          "pin": "1",
+          "net": "SW_CT",
+          "wire": "799df51bd666db37",
+          "port": "687f4d7fb79aebb6"
+        },
+        {
+          "ref": "C15",
+          "pin": "2",
+          "net": "GND",
+          "wire": "cc5da93c2884a8c6",
+          "port": "5522540b7c2b4fc5"
+        },
+        {
+          "ref": "C17",
+          "pin": "1",
+          "net": "SERVO_V",
+          "wire": "e4cb4954915168bd",
+          "port": "618ff6053d527b31"
+        },
+        {
+          "ref": "C17",
+          "pin": "2",
+          "net": "GND",
+          "wire": "13c1a336f4f511d0",
+          "port": "d6a6ea8bb84526e0"
+        },
+        {
+          "ref": "R3",
+          "pin": "2",
+          "net": "SERVO_EN",
+          "wire": "4f087dc9d49466f2",
+          "port": "2733ce3af2caf564"
+        },
+        {
+          "ref": "R3",
+          "pin": "1",
+          "net": "SERVO_EN_MCU",
+          "wire": "27bba02a2ec35dbc",
+          "port": "54fe197e34166c46"
+        },
+        {
+          "ref": "R4",
+          "pin": "2",
+          "net": "GND",
+          "wire": "a902bf7f5ae7eb03",
+          "port": "4776f0530ed8efd6"
+        },
+        {
+          "ref": "R4",
+          "pin": "1",
+          "net": "SERVO_EN",
+          "wire": "4d6f489bc10ebcde",
+          "port": "0ffd0ea37fb9d420"
+        },
+        {
+          "ref": "R5",
+          "pin": "2",
+          "net": "QOD",
+          "wire": "7542599dbb2fbdb7",
+          "port": "4fb04680cc202fe1"
+        },
+        {
+          "ref": "R5",
+          "pin": "1",
+          "net": "SERVO_SW",
+          "wire": "7eff82ddc835c8ce",
+          "port": "299fe84543e5b85a"
+        },
+        {
+          "ref": "R6",
+          "pin": "2",
+          "net": "SERVO_V",
+          "wire": "ed55789f9b51ef35",
+          "port": "c0175d5df249127a"
+        },
+        {
+          "ref": "R6",
+          "pin": "1",
+          "net": "SERVO_SW",
+          "wire": "3f22f5fc54541a60",
+          "port": "b4bd7073204ffaa5"
+        },
+        {
+          "ref": "U5",
+          "pin": "1",
+          "net": "CURRENT_OUT",
+          "wire": "ce16876e9cad9b8d",
+          "port": "faeefca6a1be12a8"
+        },
+        {
+          "ref": "U5",
+          "pin": "2",
+          "net": "GND",
+          "wire": "a5ea7ee8bc04baa5",
+          "port": "ab1304ce700c1d4d"
+        },
+        {
+          "ref": "U5",
+          "pin": "3",
+          "net": "SERVO_SW",
+          "wire": "622c75916c5a0a04",
+          "port": "4ecab4d601b492b1"
+        },
+        {
+          "ref": "U5",
+          "pin": "4",
+          "net": "SERVO_V",
+          "wire": "379cb19ffbab4dd1",
+          "port": "5421349d7ca554c4"
+        },
+        {
+          "ref": "U5",
+          "pin": "5",
+          "net": "3V3",
+          "wire": "37b75d0e71136208",
+          "port": "afa8caae130dd925"
+        },
+        {
+          "ref": "C18",
+          "pin": "2",
+          "net": "GND",
+          "wire": "fb3fb623504bfc73",
+          "port": "0d60b0ca51fa59e3"
+        },
+        {
+          "ref": "C18",
+          "pin": "1",
+          "net": "3V3",
+          "wire": "a85e4788d3bad155",
+          "port": "a5bd74a9a3940be4"
+        },
+        {
+          "ref": "R7",
+          "pin": "2",
+          "net": "ISERVO_SENSE",
+          "wire": "537dad950937a2b6",
+          "port": "263716cfacca7cbd"
+        },
+        {
+          "ref": "R7",
+          "pin": "1",
+          "net": "CURRENT_OUT",
+          "wire": "b7565be790a9a702",
+          "port": "79d8e21b19618bad"
+        },
+        {
+          "ref": "C19",
+          "pin": "1",
+          "net": "ISERVO_SENSE",
+          "wire": "8702c914733dccc8",
+          "port": "e3cf221e85c5e210"
+        },
+        {
+          "ref": "C19",
+          "pin": "2",
+          "net": "GND",
+          "wire": "30334289e54acbe4",
+          "port": "efabfde06bcf09a4"
+        }
+      ],
+      "nc": [
+        "U3.3",
+        "U3.4"
+      ]
+    },
+    {
+      "uuid": "442d13ae1600dedd",
+      "name": "03_IMU_IO_SENSE",
+      "wired": [
+        {
+          "ref": "U2",
+          "pin": "1",
+          "net": "SPI_MISO",
+          "wire": "4fd6377fddb0ac16",
+          "port": "d3832fb0c7619913"
+        },
+        {
+          "ref": "U2",
+          "pin": "2",
+          "net": "GND",
+          "wire": "730498c48fa863e8",
+          "port": "62024259075753eb"
+        },
+        {
+          "ref": "U2",
+          "pin": "3",
+          "net": "GND",
+          "wire": "f161f13e8ee0dabb",
+          "port": "873dffddf9ca74f8"
+        },
+        {
+          "ref": "U2",
+          "pin": "4",
+          "net": "IMU_INT",
+          "wire": "c1575b735ddcaf1d",
+          "port": "ea09a2811616f209"
+        },
+        {
+          "ref": "U2",
+          "pin": "5",
+          "net": "3V3",
+          "wire": "c4f026b3099ca472",
+          "port": "a5d0a5394d3e3639"
+        },
+        {
+          "ref": "U2",
+          "pin": "6",
+          "net": "GND",
+          "wire": "0a9762c166f42da4",
+          "port": "81f028154bc38b40"
+        },
+        {
+          "ref": "U2",
+          "pin": "7",
+          "net": "GND",
+          "wire": "015672c61a271cff",
+          "port": "91b6060bd27f8893"
+        },
+        {
+          "ref": "U2",
+          "pin": "8",
+          "net": "3V3",
+          "wire": "2e3c5c617460a5df",
+          "port": "61318046f149be15"
+        },
+        {
+          "ref": "U2",
+          "pin": "12",
+          "net": "IMU_CS",
+          "wire": "24e4c25540fa93b5",
+          "port": "545c8691b57ba7b5"
+        },
+        {
+          "ref": "U2",
+          "pin": "13",
+          "net": "SPI_SCK",
+          "wire": "6b19b17c2d631591",
+          "port": "63afe992e0e80b72"
+        },
+        {
+          "ref": "U2",
+          "pin": "14",
+          "net": "SPI_MOSI",
+          "wire": "bb123865347f4075",
+          "port": "5e6f5bec9dd75045"
+        },
+        {
+          "ref": "C13",
+          "pin": "2",
+          "net": "GND",
+          "wire": "82f8c4ff5c3521ef",
+          "port": "1ff2c3791795b269"
+        },
+        {
+          "ref": "C13",
+          "pin": "1",
+          "net": "3V3",
+          "wire": "a252b3100aa4a229",
+          "port": "bb60fb0cccc9cbc1"
+        },
+        {
+          "ref": "C14",
+          "pin": "2",
+          "net": "GND",
+          "wire": "254ad7ce6941ebf9",
+          "port": "2c37cf477f152dba"
+        },
+        {
+          "ref": "C14",
+          "pin": "1",
+          "net": "3V3",
+          "wire": "727f40d20ccb5557",
+          "port": "cb3b85d80102c1b4"
+        },
+        {
+          "ref": "R1",
+          "pin": "2",
+          "net": "3V3",
+          "wire": "0d00d39544a1ec2b",
+          "port": "d1f5c7c605e0f633"
+        },
+        {
+          "ref": "R1",
+          "pin": "1",
+          "net": "IMU_CS",
+          "wire": "bafcc684e9409914",
+          "port": "fab6409795227882"
+        },
+        {
+          "ref": "R8",
+          "pin": "2",
+          "net": "VBAT_SENSE",
+          "wire": "da271d07d96aaa56",
+          "port": "712bf55796a88f2f"
+        },
+        {
+          "ref": "R8",
+          "pin": "1",
+          "net": "BAT_RAW",
+          "wire": "81d17e6b9da3531b",
+          "port": "27087b45e82f3b98"
+        },
+        {
+          "ref": "R9",
+          "pin": "2",
+          "net": "GND",
+          "wire": "4a502a2639386ea9",
+          "port": "e19ba1eb440e411a"
+        },
+        {
+          "ref": "R9",
+          "pin": "1",
+          "net": "VBAT_SENSE",
+          "wire": "d04a5603e648e61d",
+          "port": "9dbb447b12382800"
+        },
+        {
+          "ref": "C20",
+          "pin": "1",
+          "net": "VBAT_SENSE",
+          "wire": "67d168039f3e6283",
+          "port": "587c86f7f06741d2"
+        },
+        {
+          "ref": "C20",
+          "pin": "2",
+          "net": "GND",
+          "wire": "5ff543bcf98d8b61",
+          "port": "4ecf7c6093ce2df6"
+        },
+        {
+          "ref": "R10",
+          "pin": "2",
+          "net": "VMID_SENSE",
+          "wire": "048561cb29ef5fe2",
+          "port": "04f8e1c98993d40a"
+        },
+        {
+          "ref": "R10",
+          "pin": "1",
+          "net": "BAT_MID",
+          "wire": "98f29ba7e8343ba4",
+          "port": "eca93d0bb3c9c3d9"
+        },
+        {
+          "ref": "R11",
+          "pin": "2",
+          "net": "GND",
+          "wire": "7b0fc3d6105a7537",
+          "port": "86af4e310938f621"
+        },
+        {
+          "ref": "R11",
+          "pin": "1",
+          "net": "VMID_SENSE",
+          "wire": "997c8fe2096ee154",
+          "port": "31d8e47f2a895061"
+        },
+        {
+          "ref": "C21",
+          "pin": "1",
+          "net": "VMID_SENSE",
+          "wire": "4b5288607bbf3b84",
+          "port": "e515f7fcc174255a"
+        },
+        {
+          "ref": "C21",
+          "pin": "2",
+          "net": "GND",
+          "wire": "678746227662d4bc",
+          "port": "635e2ee8425c921a"
+        },
+        {
+          "ref": "R12",
+          "pin": "2",
+          "net": "PWM_L",
+          "wire": "1fa50a27bc723424",
+          "port": "e634f98551e57920"
+        },
+        {
+          "ref": "R12",
+          "pin": "1",
+          "net": "PWM_L_MCU",
+          "wire": "b897fab0663a9b40",
+          "port": "f0cdad66dffe4997"
+        },
+        {
+          "ref": "R14",
+          "pin": "2",
+          "net": "GND",
+          "wire": "db44c9b6b243c152",
+          "port": "95e7c1db5e469ee2"
+        },
+        {
+          "ref": "R14",
+          "pin": "1",
+          "net": "PWM_L",
+          "wire": "e45ce7656c7989b7",
+          "port": "5dc4a1d4a2bb9e9b"
+        },
+        {
+          "ref": "R13",
+          "pin": "2",
+          "net": "PWM_R",
+          "wire": "8529af02a83af7db",
+          "port": "827fce691b6ad697"
+        },
+        {
+          "ref": "R13",
+          "pin": "1",
+          "net": "PWM_R_MCU",
+          "wire": "39768d8d5f470274",
+          "port": "fb52ad7d36ddeda7"
+        },
+        {
+          "ref": "R15",
+          "pin": "2",
+          "net": "GND",
+          "wire": "eb3999d387d92531",
+          "port": "b972a1f3bc5753c6"
+        },
+        {
+          "ref": "R15",
+          "pin": "1",
+          "net": "PWM_R",
+          "wire": "cfbb27066212bfb5",
+          "port": "7773df721dcba439"
+        }
+      ],
+      "nc": [
+        "U2.9",
+        "U2.10",
+        "U2.11"
+      ]
+    }
+  ],
+  "errors": [
+    "undefined"
+  ],
+  "drc": [
+    {
+      "type": "warn",
+      "count": 7
+    }
+  ]
+}

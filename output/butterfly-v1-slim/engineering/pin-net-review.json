@@ -1,0 +1,1029 @@
+{
+  "schema": "butterfly.v1.pin-review/1",
+  "date": "2026-09-08",
+  "status": "Reviewed schematic input, not ERC/DRC or flight approval",
+  "sources": {
+    "nrf_pins": "https://docs.nordicsemi.com/r/bundle/ps_nrf52832/page/pin.html",
+    "nrf_ref": "https://docs.nordicsemi.com/r/bundle/ps_nrf52832/page/ref_circuitry.html",
+    "nrf_layout": "https://www.nordicsemi.com/products/nrf52832/download",
+    "nrf_layout_zip": "https://nsscprodmedia.blob.core.windows.net/prod/software-and-other-downloads/reference-layouts/nrf52832qfaxreflayoutv11.zip",
+    "imu": "https://www.st.com/resource/en/datasheet/lsm6dso.pdf",
+    "ldo": "https://www.ti.com/lit/ds/symlink/tps709.pdf",
+    "switch": "https://www.ti.com/lit/ds/symlink/tps22810.pdf",
+    "sense": "https://www.ti.com/lit/ds/symlink/ina180.pdf"
+  },
+  "ics": [
+    {
+      "ref": "U1",
+      "mpn": "nRF52832-QFAA-R7",
+      "package": "QFN48 6x6mm exposed GND pad",
+      "pins": [
+        {
+          "number": "1",
+          "name": "DEC1",
+          "net": "DEC1"
+        },
+        {
+          "number": "2",
+          "name": "P0.00/XL1",
+          "net": null
+        },
+        {
+          "number": "3",
+          "name": "P0.01/XL2",
+          "net": null
+        },
+        {
+          "number": "4",
+          "name": "P0.02/AIN0",
+          "net": "VBAT_SENSE"
+        },
+        {
+          "number": "5",
+          "name": "P0.03/AIN1",
+          "net": "VMID_SENSE"
+        },
+        {
+          "number": "6",
+          "name": "P0.04/AIN2",
+          "net": "ISERVO_SENSE"
+        },
+        {
+          "number": "7",
+          "name": "P0.05/AIN3",
+          "net": null
+        },
+        {
+          "number": "8",
+          "name": "P0.06",
+          "net": null
+        },
+        {
+          "number": "9",
+          "name": "P0.07",
+          "net": null
+        },
+        {
+          "number": "10",
+          "name": "P0.08",
+          "net": null
+        },
+        {
+          "number": "11",
+          "name": "P0.09/NFC1",
+          "net": null
+        },
+        {
+          "number": "12",
+          "name": "P0.10/NFC2",
+          "net": null
+        },
+        {
+          "number": "13",
+          "name": "VDD",
+          "net": "3V3"
+        },
+        {
+          "number": "14",
+          "name": "P0.11",
+          "net": "PWM_L_MCU"
+        },
+        {
+          "number": "15",
+          "name": "P0.12",
+          "net": "PWM_R_MCU"
+        },
+        {
+          "number": "16",
+          "name": "P0.13",
+          "net": "SERVO_EN_MCU"
+        },
+        {
+          "number": "17",
+          "name": "P0.14",
+          "net": "IMU_INT"
+        },
+        {
+          "number": "18",
+          "name": "P0.15",
+          "net": "IMU_CS"
+        },
+        {
+          "number": "19",
+          "name": "P0.16",
+          "net": "SPI_SCK"
+        },
+        {
+          "number": "20",
+          "name": "P0.17",
+          "net": "SPI_MOSI"
+        },
+        {
+          "number": "21",
+          "name": "P0.18",
+          "net": "SPI_MISO"
+        },
+        {
+          "number": "22",
+          "name": "P0.19",
+          "net": "UART_TX"
+        },
+        {
+          "number": "23",
+          "name": "P0.20",
+          "net": "UART_RX"
+        },
+        {
+          "number": "24",
+          "name": "P0.21/nRESET",
+          "net": "nRESET"
+        },
+        {
+          "number": "25",
+          "name": "SWDCLK",
+          "net": "SWDCLK"
+        },
+        {
+          "number": "26",
+          "name": "SWDIO",
+          "net": "SWDIO"
+        },
+        {
+          "number": "27",
+          "name": "P0.22",
+          "net": null
+        },
+        {
+          "number": "28",
+          "name": "P0.23",
+          "net": null
+        },
+        {
+          "number": "29",
+          "name": "P0.24",
+          "net": null
+        },
+        {
+          "number": "30",
+          "name": "ANT",
+          "net": "RF_SOC"
+        },
+        {
+          "number": "31",
+          "name": "VSS",
+          "net": "GND"
+        },
+        {
+          "number": "32",
+          "name": "DEC2",
+          "net": "DEC2_DNP"
+        },
+        {
+          "number": "33",
+          "name": "DEC3",
+          "net": "DEC3"
+        },
+        {
+          "number": "34",
+          "name": "XC1",
+          "net": "HFXO_1"
+        },
+        {
+          "number": "35",
+          "name": "XC2",
+          "net": "HFXO_2"
+        },
+        {
+          "number": "36",
+          "name": "VDD",
+          "net": "3V3"
+        },
+        {
+          "number": "37",
+          "name": "P0.25",
+          "net": null
+        },
+        {
+          "number": "38",
+          "name": "P0.26",
+          "net": null
+        },
+        {
+          "number": "39",
+          "name": "P0.27",
+          "net": null
+        },
+        {
+          "number": "40",
+          "name": "P0.28/AIN4",
+          "net": null
+        },
+        {
+          "number": "41",
+          "name": "P0.29/AIN5",
+          "net": null
+        },
+        {
+          "number": "42",
+          "name": "P0.30/AIN6",
+          "net": null
+        },
+        {
+          "number": "43",
+          "name": "P0.31/AIN7",
+          "net": null
+        },
+        {
+          "number": "44",
+          "name": "NC",
+          "net": null
+        },
+        {
+          "number": "45",
+          "name": "VSS",
+          "net": "GND"
+        },
+        {
+          "number": "46",
+          "name": "DEC4",
+          "net": "DEC4"
+        },
+        {
+          "number": "47",
+          "name": "DCC",
+          "net": null
+        },
+        {
+          "number": "48",
+          "name": "VDD",
+          "net": "3V3"
+        },
+        {
+          "number": "EP",
+          "name": "VSS",
+          "net": "GND"
+        }
+      ],
+      "source": "https://docs.nordicsemi.com/r/bundle/ps_nrf52832/page/pin.html",
+      "notes": "Internal LDO mode only; DCDCEN=0. EP may be numbered 49 by chosen EDA footprint; map explicitly. Null nets are intentional no-connect, except P0.00/P0.01 can become optional LFXO on a later variant."
+    },
+    {
+      "ref": "U2",
+      "mpn": "LSM6DSOTR",
+      "package": "LGA14 2.5x3.0mm",
+      "pins": [
+        {
+          "number": "1",
+          "name": "SDO/SA0",
+          "net": "SPI_MISO"
+        },
+        {
+          "number": "2",
+          "name": "SDx",
+          "net": "GND"
+        },
+        {
+          "number": "3",
+          "name": "SCx",
+          "net": "GND"
+        },
+        {
+          "number": "4",
+          "name": "INT1",
+          "net": "IMU_INT"
+        },
+        {
+          "number": "5",
+          "name": "VDDIO",
+          "net": "3V3"
+        },
+        {
+          "number": "6",
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "number": "8",
+          "name": "VDD",
+          "net": "3V3"
+        },
+        {
+          "number": "9",
+          "name": "INT2",
+          "net": null
+        },
+        {
+          "number": "10",
+          "name": "OCS_Aux",
+          "net": null
+        },
+        {
+          "number": "11",
+          "name": "SDO_Aux",
+          "net": null
+        },
+        {
+          "number": "12",
+          "name": "CS",
+          "net": "IMU_CS"
+        },
+        {
+          "number": "13",
+          "name": "SCL/SPC",
+          "net": "SPI_SCK"
+        },
+        {
+          "number": "14",
+          "name": "SDA/SDI",
+          "net": "SPI_MOSI"
+        }
+      ],
+      "source": "https://www.st.com/resource/en/datasheet/lsm6dso.pdf",
+      "notes": "Mode 1, 4-wire SPI. Unconnected pins remain physically soldered to their pads."
+    },
+    {
+      "ref": "U3",
+      "mpn": "TPS70933DBVR",
+      "package": "SOT23-5 DBV",
+      "pins": [
+        {
+          "number": "1",
+          "name": "IN",
+          "net": "BAT_RAW"
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "number": "3",
+          "name": "EN",
+          "net": null
+        },
+        {
+          "number": "4",
+          "name": "NC",
+          "net": null
+        },
+        {
+          "number": "5",
+          "name": "OUT",
+          "net": "3V3"
+        }
+      ],
+      "source": "https://www.ti.com/lit/ds/symlink/tps709.pdf",
+      "notes": "EN floating is manufacturer-supported always-on configuration. EN must never connect to 8.4V BAT_RAW; its maximum is 6.5V. Do not substitute TPS709A or TPS709B pinouts."
+    },
+    {
+      "ref": "U4",
+      "mpn": "TPS22810DRVR",
+      "package": "WSON6 DRV 2x2mm + thermal pad",
+      "pins": [
+        {
+          "number": "1",
+          "name": "VOUT",
+          "net": "SERVO_SW"
+        },
+        {
+          "number": "2",
+          "name": "QOD",
+          "net": "QOD"
+        },
+        {
+          "number": "3",
+          "name": "CT",
+          "net": "SW_CT"
+        },
+        {
+          "number": "4",
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "number": "5",
+          "name": "EN/UVLO",
+          "net": "SERVO_EN"
+        },
+        {
+          "number": "6",
+          "name": "VIN",
+          "net": "SERVO_IN"
+        },
+        {
+          "number": "EP",
+          "name": "THERMAL",
+          "net": "GND"
+        }
+      ],
+      "source": "https://www.ti.com/lit/ds/symlink/tps22810.pdf",
+      "notes": "DRV has 3A device rating. DBV SOT23 has 2A rating and different pin numbering. EP may be pad 7 in EDA. Not a current limiter or complete battery protector."
+    },
+    {
+      "ref": "U5",
+      "mpn": "INA180A2IDBVR",
+      "package": "SOT23-5 DBV pinout A",
+      "pins": [
+        {
+          "number": "1",
+          "name": "OUT",
+          "net": "CURRENT_OUT"
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "net": "GND"
+        },
+        {
+          "number": "3",
+          "name": "IN+",
+          "net": "SERVO_SW"
+        },
+        {
+          "number": "4",
+          "name": "IN-",
+          "net": "SERVO_V"
+        },
+        {
+          "number": "5",
+          "name": "VS",
+          "net": "3V3"
+        }
+      ],
+      "source": "https://www.ti.com/lit/ds/symlink/ina180.pdf",
+      "notes": "Gain=50, Rshunt=10mΩ => 0.5V/A nominal. This is INA180A2, not INA180B2 (different pinout)."
+    }
+  ],
+  "passives": [
+    {
+      "ref": "C1",
+      "kind": "capacitor",
+      "value": "100nF X7R 10V",
+      "nets": [
+        "DEC1",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "C2",
+      "kind": "capacitor",
+      "value": "DNP",
+      "nets": [
+        "DEC2_DNP",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": false,
+      "notes": "Optional footprint only; official QFAA internal-LDO reference leaves this capacitor unmounted."
+    },
+    {
+      "ref": "C3",
+      "kind": "capacitor",
+      "value": "100pF C0G 50V",
+      "nets": [
+        "DEC3",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "C4",
+      "kind": "capacitor",
+      "value": "1uF X7R 10V",
+      "nets": [
+        "DEC4",
+        "GND"
+      ],
+      "package": "0603",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "C5",
+      "kind": "capacitor",
+      "value": "100nF X7R 10V",
+      "nets": [
+        "3V3",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "Place at U1 pin13."
+    },
+    {
+      "ref": "C6",
+      "kind": "capacitor",
+      "value": "100nF X7R 10V",
+      "nets": [
+        "3V3",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "Place at U1 pin36."
+    },
+    {
+      "ref": "C7",
+      "kind": "capacitor",
+      "value": "4.7uF X5R 10V",
+      "nets": [
+        "3V3",
+        "GND"
+      ],
+      "package": "0603",
+      "populate": true,
+      "notes": "Place at U1 pin48."
+    },
+    {
+      "ref": "C8",
+      "kind": "capacitor",
+      "value": "12pF C0G 50V",
+      "nets": [
+        "HFXO_1",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "Initial value for crystal CL8pF; verify stray capacitance and crystal selected."
+    },
+    {
+      "ref": "C9",
+      "kind": "capacitor",
+      "value": "12pF C0G 50V",
+      "nets": [
+        "HFXO_2",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "C10",
+      "kind": "capacitor",
+      "value": "0.8pF C0G 50V",
+      "nets": [
+        "RF_SOC",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "Ground directly via U1 VSS31 path per Nordic RF layout, not an arbitrary distant ground via."
+    },
+    {
+      "ref": "L1",
+      "kind": "inductor",
+      "value": "3.9nH RF ±5%",
+      "nets": [
+        "RF_SOC",
+        "RF_50OHM"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "Use high-Q RF inductor, Nordic reference placement and tuned final PCB stackup."
+    },
+    {
+      "ref": "C11",
+      "kind": "capacitor",
+      "value": "1uF X7R 25V",
+      "nets": [
+        "BAT_RAW",
+        "GND"
+      ],
+      "package": "0603",
+      "populate": true,
+      "notes": "At U3 IN; verify effective capacitance and BAT transients."
+    },
+    {
+      "ref": "C12",
+      "kind": "capacitor",
+      "value": "4.7uF X7R 10V",
+      "nets": [
+        "3V3",
+        "GND"
+      ],
+      "package": "0805",
+      "populate": true,
+      "notes": "At U3 OUT; selected part must retain >=2.2uF at 3.3V DC bias including tolerance; size can shrink only after capacitor characterization."
+    },
+    {
+      "ref": "C13",
+      "kind": "capacitor",
+      "value": "100nF X7R 10V",
+      "nets": [
+        "3V3",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "At U2 pin5."
+    },
+    {
+      "ref": "C14",
+      "kind": "capacitor",
+      "value": "100nF X7R 10V",
+      "nets": [
+        "3V3",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "At U2 pin8."
+    },
+    {
+      "ref": "R1",
+      "kind": "resistor",
+      "value": "47k 1%",
+      "nets": [
+        "IMU_CS",
+        "3V3"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R2",
+      "kind": "resistor",
+      "value": "10k 1%",
+      "nets": [
+        "nRESET",
+        "3V3"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R3",
+      "kind": "resistor",
+      "value": "1k 1%",
+      "nets": [
+        "SERVO_EN_MCU",
+        "SERVO_EN"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R4",
+      "kind": "resistor",
+      "value": "100k 1%",
+      "nets": [
+        "SERVO_EN",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "C15",
+      "kind": "capacitor",
+      "value": "10nF X7R 25V",
+      "nets": [
+        "SW_CT",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "Initial slew capacitor, bench-tune for chosen actuator; not validated inrush design."
+    },
+    {
+      "ref": "C16",
+      "kind": "capacitor",
+      "value": "10uF X7R 16V",
+      "nets": [
+        "SERVO_IN",
+        "GND"
+      ],
+      "package": "0805",
+      "populate": true,
+      "notes": "Input bypass at U4; account for DC bias."
+    },
+    {
+      "ref": "C17",
+      "kind": "capacitor",
+      "value": "22uF X5R 16V",
+      "nets": [
+        "SERVO_V",
+        "GND"
+      ],
+      "package": "0805",
+      "populate": true,
+      "notes": "Initial actuator bulk capacitance; measured peak currents determine final value."
+    },
+    {
+      "ref": "R5",
+      "kind": "resistor",
+      "value": "100R 1%",
+      "nets": [
+        "SERVO_SW",
+        "QOD"
+      ],
+      "package": "0603",
+      "populate": true,
+      "notes": "Connect external QOD resistor; quantify output discharge and pulse energy."
+    },
+    {
+      "ref": "R6",
+      "kind": "shunt",
+      "value": "10mΩ 1% >=0.25W",
+      "nets": [
+        "SERVO_SW",
+        "SERVO_V"
+      ],
+      "package": "0805",
+      "populate": true,
+      "notes": "Kelvin route INA180 input from pad interiors. 3A gives90mW, actual pulse/thermal rating must be verified."
+    },
+    {
+      "ref": "C18",
+      "kind": "capacitor",
+      "value": "100nF X7R 10V",
+      "nets": [
+        "3V3",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": "At U5 pin5."
+    },
+    {
+      "ref": "R7",
+      "kind": "resistor",
+      "value": "1k 1%",
+      "nets": [
+        "CURRENT_OUT",
+        "ISERVO_SENSE"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "C19",
+      "kind": "capacitor",
+      "value": "10nF X7R 10V",
+      "nets": [
+        "ISERVO_SENSE",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R8",
+      "kind": "resistor",
+      "value": "1M 0.1%",
+      "nets": [
+        "BAT_RAW",
+        "VBAT_SENSE"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R9",
+      "kind": "resistor",
+      "value": "330k 0.1%",
+      "nets": [
+        "VBAT_SENSE",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "C20",
+      "kind": "capacitor",
+      "value": "10nF X7R 10V",
+      "nets": [
+        "VBAT_SENSE",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R10",
+      "kind": "resistor",
+      "value": "680k 0.1%",
+      "nets": [
+        "BAT_MID",
+        "VMID_SENSE"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R11",
+      "kind": "resistor",
+      "value": "330k 0.1%",
+      "nets": [
+        "VMID_SENSE",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "C21",
+      "kind": "capacitor",
+      "value": "10nF X7R 10V",
+      "nets": [
+        "VMID_SENSE",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R12",
+      "kind": "resistor",
+      "value": "1k 1%",
+      "nets": [
+        "PWM_L_MCU",
+        "PWM_L"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R13",
+      "kind": "resistor",
+      "value": "1k 1%",
+      "nets": [
+        "PWM_R_MCU",
+        "PWM_R"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R14",
+      "kind": "resistor",
+      "value": "100k 1%",
+      "nets": [
+        "PWM_L",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "R15",
+      "kind": "resistor",
+      "value": "100k 1%",
+      "nets": [
+        "PWM_R",
+        "GND"
+      ],
+      "package": "0402",
+      "populate": true,
+      "notes": ""
+    },
+    {
+      "ref": "JP1",
+      "kind": "solder_jumper",
+      "value": "OPEN",
+      "nets": [
+        "BAT_RAW",
+        "SERVO_IN"
+      ],
+      "package": "solder bridge 2 pads",
+      "populate": false,
+      "notes": "Close only if both chosen actuators are explicitly 2S/8.4V compatible. Mutually exclusive with JP2."
+    },
+    {
+      "ref": "JP2",
+      "kind": "solder_jumper",
+      "value": "OPEN",
+      "nets": [
+        "SERVO_EXT",
+        "SERVO_IN"
+      ],
+      "package": "solder bridge 2 pads",
+      "populate": false,
+      "notes": "Close only for matched external regulated actuator rail; JP1 must remain open. Ground is common. Never bridge both."
+    }
+  ],
+  "crystal": {
+    "ref": "Y1",
+    "kind": "crystal",
+    "value": "32MHz CL8pF total tolerance<=40ppm",
+    "package": "2016 4-pad candidate",
+    "pins": {
+      "1": "HFXO_1",
+      "3": "HFXO_2",
+      "2": "GND",
+      "4": "GND"
+    },
+    "mpn": null,
+    "status": "Footprint pin assignment applies only after selecting a crystal whose manufacturer drawing confirms 1/3 resonator and 2/4 case ground. No production MPN is claimed."
+  },
+  "interfaces": [
+    {
+      "ref": "J1",
+      "purpose": "battery pads",
+      "pins": {
+        "1": "BAT_RAW",
+        "2": "BAT_MID",
+        "3": "GND"
+      }
+    },
+    {
+      "ref": "J2",
+      "purpose": "left servo pads",
+      "pins": {
+        "1": "GND",
+        "2": "SERVO_V",
+        "3": "PWM_L"
+      }
+    },
+    {
+      "ref": "J3",
+      "purpose": "right servo pads",
+      "pins": {
+        "1": "GND",
+        "2": "SERVO_V",
+        "3": "PWM_R"
+      }
+    },
+    {
+      "ref": "J4",
+      "purpose": "external matched servo supply pads",
+      "pins": {
+        "1": "SERVO_EXT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J5",
+      "purpose": "SWD pads",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SWDIO",
+        "4": "SWDCLK",
+        "5": "nRESET"
+      }
+    },
+    {
+      "ref": "J6",
+      "purpose": "UART pads",
+      "pins": {
+        "1": "UART_TX",
+        "2": "UART_RX",
+        "3": "GND"
+      }
+    },
+    {
+      "ref": "ANT1",
+      "purpose": "50ohm antenna feed design port, not a finished antenna",
+      "pins": {
+        "1": "RF_50OHM",
+        "2": "GND"
+      }
+    }
+  ],
+  "constraints": {
+    "logic_rail_V": 3.3,
+    "battery_max_V": 8.4,
+    "actuator_supply_default": "DISCONNECTED; both JP1 and JP2 open",
+    "actuator_voltage": "Unselected; do not infer from battery voltage",
+    "nrf_dcdcen": 0,
+    "nrf_lfclk": "Internal RC, calibrated; external low-frequency crystal unpopulated",
+    "saadc_acquisition_us": 40,
+    "sense_settle_after_power_ms": 25,
+    "pcb_target_mm": [
+      22,
+      14,
+      0.4
+    ],
+    "pcb_dimensions_validated": false,
+    "antenna_realized": false,
+    "firmware_implemented": false
+  }
+}

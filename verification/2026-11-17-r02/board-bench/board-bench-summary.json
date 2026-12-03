@@ -1,0 +1,252 @@
+{
+  "report_time": "2026-11-17T16:49:55+08:00",
+  "stage": "OFFLINE_REPRODUCED_ONLY",
+  "execution_baseline": "84537ca70769b1fdc7578d4a79a56a055ffcbb3a",
+  "workspace_commit_at_report": "84537ca70769b1fdc7578d4a79a56a055ffcbb3a",
+  "host_cpython": "3.9.6",
+  "board": {
+    "connectivity_fields_equal_original": [
+      "documentCounts",
+      "records",
+      "components",
+      "pins",
+      "connectedPins",
+      "explicitNC",
+      "namedNets",
+      "networkMembers",
+      "componentPinReview",
+      "checks",
+      "inputSha256"
+    ],
+    "design_json_and_electrical_checks_byte_identical_to_original": true,
+    "archive_bytes_expected_to_vary_with_serialization_timestamp": true,
+    "components": 117,
+    "pins": 379,
+    "nets": 69,
+    "boolean_combinations": 64,
+    "timing_checkpoints": 15,
+    "supplemental_boolean_scenarios": 4,
+    "TPS25200_project_270kohm_estimate_min_nom_max_mA": [
+      298.34777898282664,
+      358.0905405175705,
+      423.6180035698004
+    ],
+    "TPS25200_EN_divider_nominal_corner_v": [
+      1.4640410958904109,
+      6.336260978670013
+    ],
+    "TPS25200_source": "https://www.ti.com/lit/ds/symlink/tps25200.pdf, SLVSCJ0F, July 2025, p. 16 Eq. 1, p. 17 example; p. 4 recommended conditions.",
+    "baseline_footprint_candidate_metadata_missing": [
+      {
+        "ref": "J11",
+        "candidate_in_input": "GCT 16-contact top mount. Verify actual shell pads, mechanical support and ESD layout."
+      },
+      {
+        "ref": "R41",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R42",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "C41",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "U11",
+        "candidate_in_input": "WSON-6 DRV + EP"
+      },
+      {
+        "ref": "R43",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R44",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R45",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "C42",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R46",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "TP41",
+        "candidate_in_input": "Probe pad"
+      },
+      {
+        "ref": "TP42",
+        "candidate_in_input": "Probe pad"
+      },
+      {
+        "ref": "U12",
+        "candidate_in_input": "SOT-23-6 DDC, use DDC numbering"
+      },
+      {
+        "ref": "R47",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R48",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R49",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R50",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R51",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R52",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "U13",
+        "candidate_in_input": "SOT-23-6 DBV"
+      },
+      {
+        "ref": "R53",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "U14",
+        "candidate_in_input": "SOT-23-6 DBV"
+      },
+      {
+        "ref": "U15",
+        "candidate_in_input": "VSSOP-8 DCU"
+      },
+      {
+        "ref": "U16",
+        "candidate_in_input": "VSSOP-8 DCU"
+      },
+      {
+        "ref": "U17",
+        "candidate_in_input": "SOT-23-5 DBV"
+      },
+      {
+        "ref": "U18",
+        "candidate_in_input": "SOT-23-5 DBV"
+      },
+      {
+        "ref": "R54",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R55",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R56",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "R57",
+        "candidate_in_input": "0603"
+      },
+      {
+        "ref": "C43",
+        "candidate_in_input": "0402"
+      },
+      {
+        "ref": "C44",
+        "candidate_in_input": "0402"
+      },
+      {
+        "ref": "C45",
+        "candidate_in_input": "0402"
+      },
+      {
+        "ref": "C46",
+        "candidate_in_input": "0402"
+      },
+      {
+        "ref": "C47",
+        "candidate_in_input": "0402"
+      },
+      {
+        "ref": "C48",
+        "candidate_in_input": "0402"
+      },
+      {
+        "ref": "C49",
+        "candidate_in_input": "0402"
+      }
+    ],
+    "native_eda_import_erc_drc_actual_board": "NOT_RUN"
+  },
+  "bench": {
+    "unittests_passed": 33,
+    "unittest_runtime_s": 0.01,
+    "replay_records": 321,
+    "trace_byte_matches_archive": true,
+    "servo_profile_confirmed": false,
+    "no_actual_measurements": true,
+    "compiler": "MicroPython v1.29.0 on 2026-08-29; mpy-cross emitting mpy v6.3",
+    "compiled_device_sources": 2
+  },
+  "scope_only": {
+    "unittests_passed": 38,
+    "unittest_runtime_s": 0.045,
+    "replay_records": 321,
+    "trace_byte_matches_archive": true,
+    "modeled_active_records": 300,
+    "modeled_first_off_ms": 3000,
+    "all_measured_fields_null": true,
+    "compiled_device_sources": 2,
+    "compiler": "MicroPython v1.29.0 on 2026-08-29; mpy-cross emitting mpy v6.3",
+    "compiled_source_files": {
+      "firmware/main.py": "7e4123ccc10dfc32d9346a38a547b09417642a1ac52dcf7129a96e7717cfacdd",
+      "firmware/scope_core.py": "cc63ea3364bc90e78f25c190d5992ef7ed584bc764af0783525115794650d894",
+      "host/scope_cli.py": "75c08b6098ac27f7b468061f0e5a5ef0bc4d5502db0117f858a0f43aac184a3b"
+    },
+    "mpy_byte_counts": {
+      "scope_main.mpy": 2432,
+      "scope_core.mpy": 4254
+    }
+  },
+  "hardware": {
+    "physical_serial_opened": false,
+    "flashed": false,
+    "gpios_measured": false,
+    "board_powered": false,
+    "aircraft_flight": "NOT_RUN",
+    "physical_checkpoints_in_existing_template_unmeasured": 7,
+    "existing_mainboard_flight_record_keys": [
+      "status",
+      "description",
+      "proposed_acceptance",
+      "configuration",
+      "geometry_mass",
+      "bench",
+      "free_flights",
+      "flight_acceptance_passed"
+    ]
+  },
+  "fresh_artifact_sha256": {
+    "board-build.txt": "a1dfd6bbd375084280326306586303908cde548c8574c8915aa57c79f48e155c",
+    "board-electrical-checks.json": "d44e63bfcc124b3b10f0ccea709ed6a7b89ff3ecf30ec4f23144f56f89fc593a",
+    "board-netlist-readback.json": "bc39a0aca3c91b6489ad8d56a30f8426d67565335078ad61e08087e1a9f0f2e8",
+    "board-interlock-edge-cases.json": "a9cfb049c1aa19c63d647b3a4bd061badebafef00162a909c8915916479172e7",
+    "bench-run.txt": "42e409d4386f116a43c704296718d09bcb063da128b08e225b3058f1fd7a17f2",
+    "bench-unittest.txt": "30972ed7288288e68f41fc79f43be7f2c81b207ea137534662716ae4b34b1ff0",
+    "bench-software-validation.json": "42e409d4386f116a43c704296718d09bcb063da128b08e225b3058f1fd7a17f2",
+    "bench-simulation.jsonl": "90b66f0d2a196f0a6e42676c7f5541e4f8aa6c26ac21bf79b01411e99ce7815f",
+    "scope-run.txt": "c0b98b7f8d1775ea49f5f550135569bc4b5ef5044a1da57e808e8925405cb6d5",
+    "scope-unittest.txt": "4417e6764719194bd812b0f0e483b72cfc0fca764cc945791c82e4c8fdcb7358",
+    "scope-simulation.jsonl": "16d5ad2d2d23329219a381195adda94925f2de8eed137d1b6a08fdae5198c190"
+  }
+}

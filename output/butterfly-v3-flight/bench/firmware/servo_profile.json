@@ -1,0 +1,15 @@
+{
+  "confirmed": false,
+  "servo_model": "",
+  "evidence": "",
+  "supply_v": null,
+  "logic_high_v": null,
+  "pulse_min_us": null,
+  "pulse_center_us": null,
+  "pulse_max_us": null,
+  "frame_hz": null,
+  "max_amplitude_us": null,
+  "max_flap_hz": null,
+  "max_pulse_slew_us_s": null,
+  "max_pulse_accel_us_s2": null
+}

@@ -1,0 +1,444 @@
+{
+  "scope": "Additional replay against the untouched baseline Boolean model, no hardware data.",
+  "key_open_item": "Actuator-rail-only recovery can restore PWM unless firmware clears ARM_HOLD_REQ. This firmware response and physical timing remain unverified.",
+  "cases": [
+    {
+      "case": "USB insertion and removal with stale-high arm",
+      "output_observed_in_boolean_model": [
+        {
+          "phase": "ready with clock low",
+          "elapsed_model_ms": 28,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": false,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 28
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "fresh rising edge",
+          "elapsed_model_ms": 29,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": true
+          },
+          "arm_latch_retained": true
+        },
+        {
+          "phase": "USB present",
+          "elapsed_model_ms": 30,
+          "inputs": {
+            "usb": true,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "release period elapsed, clock unchanged",
+          "elapsed_model_ms": 60,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 30
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "drop clock",
+          "elapsed_model_ms": 61,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": false,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "fresh rising edge after release",
+          "elapsed_model_ms": 62,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": true
+          },
+          "arm_latch_retained": true
+        }
+      ]
+    },
+    {
+      "case": "3V3 logic rail drop and recovery",
+      "output_observed_in_boolean_model": [
+        {
+          "phase": "ready with clock low",
+          "elapsed_model_ms": 28,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": false,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 28
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "fresh rising edge",
+          "elapsed_model_ms": 29,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": true
+          },
+          "arm_latch_retained": true
+        },
+        {
+          "phase": "logic rail down",
+          "elapsed_model_ms": 30,
+          "inputs": {
+            "usb": false,
+            "rail_ok": false,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "logic rail returns with stale-high clock",
+          "elapsed_model_ms": 60,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 30
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        }
+      ]
+    },
+    {
+      "case": "Actuator rail dropout while logic stays up and requests remain stale",
+      "output_observed_in_boolean_model": [
+        {
+          "phase": "ready with clock low",
+          "elapsed_model_ms": 28,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": false,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 28
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "fresh rising edge",
+          "elapsed_model_ms": 29,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": true
+          },
+          "arm_latch_retained": true
+        },
+        {
+          "phase": "actuator power-good goes false",
+          "elapsed_model_ms": 30,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": false,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": false
+          },
+          "arm_latch_retained": true
+        },
+        {
+          "phase": "power-good restores without firmware clearing arm hold",
+          "elapsed_model_ms": 31,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": true
+          },
+          "arm_latch_retained": true
+        }
+      ]
+    },
+    {
+      "case": "Actuator rail dropout with model of firmware clearing arm hold",
+      "output_observed_in_boolean_model": [
+        {
+          "phase": "ready with clock low",
+          "elapsed_model_ms": 28,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": false,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 28
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "fresh rising edge",
+          "elapsed_model_ms": 29,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": true
+          },
+          "arm_latch_retained": true
+        },
+        {
+          "phase": "power-good goes false",
+          "elapsed_model_ms": 30,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": false,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": false
+          },
+          "arm_latch_retained": true
+        },
+        {
+          "phase": "firmware withdraws hold",
+          "elapsed_model_ms": 31,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": false,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": false,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "power-good returns",
+          "elapsed_model_ms": 32,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": false,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "hold restored with stale clock",
+          "elapsed_model_ms": 33,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "drop clock",
+          "elapsed_model_ms": 34,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": false,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": false,
+            "pwm": false
+          },
+          "arm_latch_retained": false
+        },
+        {
+          "phase": "fresh rising edge",
+          "elapsed_model_ms": 35,
+          "inputs": {
+            "usb": false,
+            "rail_ok": true,
+            "arm_hold": true,
+            "clock": true,
+            "power": true,
+            "signal": true,
+            "act_ok": true,
+            "dt_ms": 1
+          },
+          "enables": {
+            "power": true,
+            "pwm": true
+          },
+          "arm_latch_retained": true
+        }
+      ]
+    }
+  ]
+}

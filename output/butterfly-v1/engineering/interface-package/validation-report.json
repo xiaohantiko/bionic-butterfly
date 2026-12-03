@@ -1,0 +1,26 @@
+{
+  "status": "STRUCTURAL_CHECKS_PASS",
+  "archive": "output/butterfly-v1/engineering/interface-package/Butterfly-Copper-Interfaces-V1.epro2",
+  "documentCounts": {
+    "SYMBOL": 4,
+    "FOOTPRINT": 4,
+    "DEVICE": 4,
+    "BOARD": 1,
+    "SCH": 1,
+    "SCH_PAGE": 1
+  },
+  "checksPassed": 738,
+  "pinCounts": {
+    "BF_SOLDER3_2P2": 3,
+    "BF_SOLDER2_2P2": 2,
+    "BF_SWD5_POGO_1P27": 5,
+    "BF_TP1_0P9": 1
+  },
+  "appImportVerified": false,
+  "gerberPasteVerified": false,
+  "notes": [
+    "No LCEDA GUI was operated by this generation task.",
+    "Native import/render, copy into target schematic, and PCB import remain to be checked.",
+    "No fabricated PCB or routed design is claimed."
+  ]
+}

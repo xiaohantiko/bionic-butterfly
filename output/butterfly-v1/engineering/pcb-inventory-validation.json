@@ -1,0 +1,140 @@
+{
+  "source": "output/butterfly-v1/engineering/actual-pcb-inventory.json",
+  "evidence": "Actual GUI-exported PCB inventory",
+  "components": 52,
+  "pads": 183,
+  "duplicateRefs": [],
+  "connectivity": {
+    "passed": true,
+    "scope": "Named pin-net equality only; no ERC/DRC/flight approval",
+    "expected_components": 52,
+    "actual_components": 52,
+    "compared_pins": 183,
+    "expected_pins": 183,
+    "expected_named_nets": 38,
+    "actual_named_nets": 38,
+    "errors": [],
+    "warnings": [],
+    "actual_singleton_nets": {}
+  },
+  "bottomMirrorFit": {
+    "X": {
+      "maxErrorMm": 3.2214233288658276,
+      "meanErrorMm": 1.3489945495582645,
+      "padCount": 50
+    },
+    "Y": {
+      "maxErrorMm": 0.001636317817540717,
+      "meanErrorMm": 0.0009862596421802896,
+      "padCount": 50
+    }
+  },
+  "padClearanceThresholdMm": 0.15,
+  "crossComponentPadClearanceIssues": [
+    {
+      "a": "C11.1",
+      "b": "J6.3",
+      "layer": 2,
+      "gapMm": 0.0,
+      "sameNet": false,
+      "aNet": "BAT_RAW",
+      "bNet": "GND"
+    },
+    {
+      "a": "J1.3",
+      "b": "J2.2",
+      "layer": 1,
+      "gapMm": 0.0,
+      "sameNet": false,
+      "aNet": "GND",
+      "bNet": "SERVO_V"
+    }
+  ],
+  "padEdgeIssues": [
+    {
+      "ref": "J1",
+      "pin": "3",
+      "clearanceMm": 0.09985,
+      "bboxMm": [
+        19.89963,
+        12.500610000000002,
+        21.70049,
+        13.90015
+      ]
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "clearanceMm": -1.99919,
+      "bboxMm": [
+        22.599649999999997,
+        11.898629999999999,
+        23.99919,
+        13.699489999999999
+      ]
+    },
+    {
+      "ref": "J3",
+      "pin": "3",
+      "clearanceMm": -1.99919,
+      "bboxMm": [
+        22.599649999999997,
+        0.2984499999999999,
+        23.99919,
+        2.09931
+      ]
+    }
+  ],
+  "primitiveBoundingBoxOutsideBoard": [
+    {
+      "ref": "C13",
+      "bboxMm": [
+        10.3499892,
+        12.924156599999998,
+        12.250010800000002,
+        14.075843399999998
+      ],
+      "note": "Primitive bbox may include labels/silkscreen; not proof physical body exceeds outline."
+    },
+    {
+      "ref": "J2",
+      "bboxMm": [
+        17.74746000003001,
+        11.900000000029003,
+        24.000000000132008,
+        13.699999999971006
+      ],
+      "note": "Primitive bbox may include labels/silkscreen; not proof physical body exceeds outline."
+    },
+    {
+      "ref": "J3",
+      "bboxMm": [
+        17.74746000003001,
+        0.3000000000289995,
+        24.000000000131994,
+        2.0999999999709997
+      ],
+      "note": "Primitive bbox may include labels/silkscreen; not proof physical body exceeds outline."
+    }
+  ],
+  "nominalBodyCheck": {
+    "checkedComponents": 45,
+    "overlaps": [
+      {
+        "a": "C6",
+        "b": "U1",
+        "overlapXmm": 0.3999999999999986,
+        "overlapYmm": 0.20000000000000018
+      },
+      {
+        "a": "C13",
+        "b": "U2",
+        "overlapXmm": 0.1999999999999993,
+        "overlapYmm": 0.05000000000000071
+      }
+    ],
+    "outsideBoard": [],
+    "limitation": "Nominal package dimensions only; maximum mechanical tolerances, courtyards, connector wires, height and shell still require separate review."
+  },
+  "scope": "Actual pad-net and copper-pad envelope plus nominal-body checks only. No tracks/pours, maximum-tolerance courtyard, soldermask/paste, drill or full DRC validation."
+}

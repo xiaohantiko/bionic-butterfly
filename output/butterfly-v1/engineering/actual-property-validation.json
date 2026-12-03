@@ -1,0 +1,70 @@
+{
+  "source": "Butterfly-V1-actual.enet",
+  "checked_components": 45,
+  "instance_property_differences": [
+    {
+      "ref": "C2",
+      "status": "generic_dnp_footprint_only",
+      "differences": {
+        "Value": {
+          "expected": "DNP",
+          "actual": ""
+        },
+        "Qualification": {
+          "expected": "UNQUALIFIED",
+          "actual": ""
+        }
+      }
+    },
+    {
+      "ref": "L1",
+      "status": "rf_value_match_tuning_required",
+      "differences": {
+        "Value": {
+          "expected": "3.9nH",
+          "actual": ""
+        }
+      }
+    },
+    {
+      "ref": "Y1",
+      "status": "generic_crystal_template",
+      "differences": {
+        "Value": {
+          "expected": "32MHz CL8pF UNQUALIFIED",
+          "actual": ""
+        },
+        "Load Capacitance": {
+          "expected": "8pF",
+          "actual": ""
+        },
+        "Frequency": {
+          "expected": "32MHz",
+          "actual": ""
+        },
+        "Qualification": {
+          "expected": "UNQUALIFIED",
+          "actual": ""
+        }
+      }
+    }
+  ],
+  "dnp_to_pcb": {
+    "C2": {
+      "Add into BOM": "no",
+      "Convert to PCB": "yes"
+    },
+    "JP1": {
+      "Add into BOM": "no",
+      "Convert to PCB": "yes"
+    },
+    "JP2": {
+      "Add into BOM": "no",
+      "Convert to PCB": "yes"
+    }
+  },
+  "ep_pins": {
+    "U1.49": "GND",
+    "U4.7": "GND"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": "output/butterfly-v1-slim/engineering/predicted-slim-inventory.json",
+  "evidence": "PREDICTED10x28mm geometry from actual v1 pads; require actual Slim PCB GUI readback after import",
+  "components": 52,
+  "pads": 183,
+  "duplicateRefs": [],
+  "connectivity": {
+    "passed": true,
+    "scope": "Named pin-net equality only; no ERC/DRC/flight approval",
+    "expected_components": 52,
+    "actual_components": 52,
+    "compared_pins": 183,
+    "expected_pins": 183,
+    "expected_named_nets": 38,
+    "actual_named_nets": 38,
+    "errors": [],
+    "warnings": [],
+    "actual_singleton_nets": {}
+  },
+  "bottomMirrorFit": {
+    "X": {
+      "maxErrorMm": 3.2214233288658285,
+      "meanErrorMm": 1.3680940758135762,
+      "padCount": 48
+    },
+    "Y": {
+      "maxErrorMm": 0.0016363178175381082,
+      "meanErrorMm": 0.0010086104616574628,
+      "padCount": 48
+    }
+  },
+  "padClearanceThresholdMm": 0.15,
+  "crossComponentPadClearanceIssues": [],
+  "padEdgeIssues": [],
+  "primitiveBoundingBoxOutsideBoard": [],
+  "nominalBodyCheck": {
+    "checkedComponents": 45,
+    "overlaps": [],
+    "outsideBoard": [],
+    "limitation": "Nominal package dimensions only; maximum mechanical tolerances, courtyards, connector wires, height and shell still require separate review."
+  },
+  "scope": "Actual pad-net and copper-pad envelope plus nominal-body checks only. No tracks/pours, maximum-tolerance courtyard, soldermask/paste, drill or full DRC validation.",
+  "boardTargetMm": [
+    10,
+    28
+  ],
+  "passed": true
+}

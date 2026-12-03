@@ -1,0 +1,27 @@
+{
+  "docx": "output/docx/butterfly-beginner-two-week-guide-v1-0.docx",
+  "pdf": "output/pdf/butterfly-beginner-two-week-guide-v1-0.pdf",
+  "pages": 8,
+  "author": "赵栩晗",
+  "tables": 8,
+  "unique_clickable_sources": 12,
+  "embedded_fonts": [
+    "/BAAAAA+ArialUnicodeMS",
+    "/CAAAAA+ArialUnicodeMS",
+    "/DAAAAA+ArialUnicodeMS",
+    "/EAAAAA+ArialUnicodeMS"
+  ],
+  "all_body_paragraphs_and_table_cells_present": true,
+  "daily_rows": 14,
+  "visual_review": "Every final page PNG inspected; no clipping, missing glyphs, overlap or split table rows.",
+  "sha256": {
+    "butterfly-beginner-two-week-guide-v1-0.docx": "e42044f2133dca7f510b35d60ce46f4ede18580b7b915955511d7db03829b926",
+    "butterfly-beginner-two-week-guide-v1-0.pdf": "801a06394f0a8df3dc41b8a35da43f7061b7454b1712eac35992df3c678e7fb9"
+  },
+  "bytes": {
+    "butterfly-beginner-two-week-guide-v1-0.docx": 52790,
+    "butterfly-beginner-two-week-guide-v1-0.pdf": 499334
+  },
+  "publication_scope": "文件哈希与字节数按 2026-12-03 公开副本核对。原版与公开版差异见 publication-artifacts.json。设计、试验及首版文档检查保留历史记录。",
+  "public_pdf_review": "8 页已重新渲染复查，逐页文字与原本对照，仅第 3 页的示例路径有改动；12 个不同的网址可从 PDF 中读取。"
+}

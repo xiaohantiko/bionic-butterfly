@@ -1,0 +1,49 @@
+{
+  "author": "赵栩晗",
+  "date": "2026-11-17",
+  "status": "HOST_SIMULATION_TESTS_PASS",
+  "python_version": "3.9.6",
+  "unit_tests": {
+    "run": 22,
+    "passed": 22,
+    "failures": 0,
+    "errors": 0,
+    "command": "python3 -B -m unittest discover -s \"output/butterfly-v3-flight/first-prototype-r01/control\" -p \"test_*.py\" -v"
+  },
+  "continuous_default_envelope_samples": 900,
+  "independent_right_envelope_samples": 99,
+  "demo_samples": 90,
+  "demo_final_state": "NEEDS_ARM_LOW",
+  "demo_final_reason": "COMMAND_TIMEOUT",
+  "startup_requires_valid_arm_low": true,
+  "arming_requires_new_edge_at_low_throttle": true,
+  "link_usb_timeout_or_invalid_input_clears_arming": true,
+  "malformed_schema_stops_before_raising": true,
+  "malformed_cli_stream_emits_final_null_targets_and_exit_2": true,
+  "oversized_integer_invalid_input_tested": true,
+  "hardware_communication_performed": false,
+  "pulse_width_output_implemented": false,
+  "firmware_flashing_performed": false,
+  "crsf_byte_parser_implemented": false,
+  "radio_channel_mapping_validated": false,
+  "hardware_interlock_implemented": false,
+  "hardware_angle_calibration_validated": false,
+  "hardware_tested": false,
+  "flight_gains_validated": false,
+  "flight_tested": false,
+  "limitations": [
+    "Only explicit step/tick calls advance the simulation; no background or hardware watchdog.",
+    "Null targets do not imply physical power removal, braking, or a neutral position.",
+    "Every rearm assumes a virtual initial angle of zero; no measured hardware position is available.",
+    "Default envelopes are simulation assumptions, not validated actuator limits or flight gains.",
+    "USB presence and link status are injected booleans, not physical measurements."
+  ],
+  "sha256": {
+    "mixer_sim.py": "706f0ed013bc717c9350ba2c969d60cf2cdc14e3e006ec9e8cf785b61f395df6",
+    "run_sim.py": "e4bab9040b677eb198012783deafc570bccb37c6be2ff93541fd63d8a31f02a8",
+    "test_mixer_sim.py": "32f15c0eeaf92b33a16182423a6f0f4309953e00007c3eecf22123e6531367c8",
+    "README.md": "6aeb8c31d55789d35ec9b9d01e544f6a39e44bfcc31667f840d7f47d8eea4e48",
+    "example-commands.jsonl": "45acc302b78b2fdbc06b9039f1d203c90d6acdcc6f50067a2b1ab6a4141918c8",
+    "demo-trace.jsonl": "695636079b8b77b7ee15cc6e5e78cf274584cef9e36f5aa435997c048124903d"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "scope": "Named pin-net equality only; no ERC/DRC/flight approval",
+  "expected_components": 45,
+  "actual_components": 45,
+  "compared_pins": 162,
+  "expected_pins": 162,
+  "expected_named_nets": 38,
+  "actual_named_nets": 38,
+  "errors": [],
+  "warnings": [],
+  "actual_singleton_nets": {
+    "UART_TX": [
+      "U1.22"
+    ],
+    "UART_RX": [
+      "U1.23"
+    ],
+    "SWDCLK": [
+      "U1.25"
+    ],
+    "SWDIO": [
+      "U1.26"
+    ],
+    "RF_50OHM": [
+      "L1.2"
+    ],
+    "SERVO_EXT": [
+      "JP2.1"
+    ],
+    "BAT_MID": [
+      "R10.1"
+    ]
+  },
+  "netlist_file": "output/butterfly-v1/engineering/Butterfly-V1-actual.enet",
+  "design_file": "output/butterfly-v1/engineering/schematic-design.json",
+  "format": "EasyEDA Pro components/pinInfoMap",
+  "aliases": {
+    "NRESET": "nRESET"
+  }
+}

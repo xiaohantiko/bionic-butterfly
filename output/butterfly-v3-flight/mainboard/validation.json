@@ -1,0 +1,32 @@
+{
+  "component_count": 76,
+  "pin_count": 246,
+  "net_count": 47,
+  "orphan_nets": {},
+  "total_battery_adc_at_8v4": 2.0842105263157893,
+  "midpoint_adc_at_4v2": 1.3722772277227722,
+  "adc_input_under_3v3": true,
+  "current_sense_volts_per_amp": 0.5,
+  "shunt_watts_at_3a": 0.09,
+  "uart_pclk_hz": 84000000,
+  "uart_brr": 200,
+  "uart_actual_baud": 420000.0,
+  "uart_error_percent": 0,
+  "ldo_heat_at_100ma_w": 0.17000000000000004,
+  "nominal_5v_budget_ma": 500,
+  "hardware_tested": false,
+  "native_erc_run": false,
+  "pcb_drc_run": false,
+  "flight_tested": false,
+  "limits": [
+    "Arithmetic and pin/net consistency only. Not an electrical simulation or physical measurement.",
+    "Actual ADC acquisition settling, VREF accuracy and unpowered injection remain unverified.",
+    "No BOM procurement/footprint/PCB/manufacturing qualification."
+  ],
+  "adc_pclk2_hz": 84000000,
+  "adc_required_prescaler": 4,
+  "adc_planned_clock_hz": 21000000,
+  "adc_datasheet_max_hz": 36000000,
+  "adc_planned_clock_within_limit": true,
+  "adc_clock_configuration_implemented": false
+}

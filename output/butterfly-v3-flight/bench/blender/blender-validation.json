@@ -1,0 +1,1829 @@
+{
+  "status": "PASS_BLENDER_FILE_ONLY",
+  "file": "output/butterfly-v3-flight/bench/blender/Butterfly-V3-Bench.blend",
+  "blend_sha256": "6cfaf2a6b000e779a1a5f4126827640c0148b349aca523e0c71139defa1701f8",
+  "blender_version": "5.1.2",
+  "check_count": 155,
+  "checks": [
+    {
+      "check": "saved blend exists",
+      "passed": true,
+      "details": "output/butterfly-v3-flight/bench/blender/Butterfly-V3-Bench.blend"
+    },
+    {
+      "check": "expected scene names",
+      "passed": true,
+      "details": [
+        "01_Assembly",
+        "02_Parts"
+      ]
+    },
+    {
+      "check": "01_Assembly: metric millimetre display in metre coordinates",
+      "passed": true,
+      "details": {
+        "system": "METRIC",
+        "scale_length": 1.0,
+        "length_unit": "MILLIMETERS"
+      }
+    },
+    {
+      "check": "01_Assembly: exactly four printable objects",
+      "passed": true,
+      "details": [
+        "01_Base | 底座 120×100×8 mm",
+        "02_Riser | 立架 76×36×110 mm",
+        "03_Plate | 安装板 68×80×6 mm",
+        "04_Clamp | 压条 42×8×4 mm"
+      ]
+    },
+    {
+      "check": "01_Assembly: distinct expected part IDs",
+      "passed": true,
+      "details": [
+        "base",
+        "riser",
+        "plate",
+        "clamp_bar"
+      ]
+    },
+    {
+      "check": "01_Assembly/base: editable local mesh",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/base: finite nonempty mesh",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/base: local dimensions match source millimetres",
+      "passed": true,
+      "details": {
+        "actual_size_mm": [
+          119.999997,
+          100.000001,
+          8.0
+        ],
+        "expected_size_mm": [
+          120,
+          100,
+          8
+        ]
+      }
+    },
+    {
+      "check": "01_Assembly/base: original local origin retained",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -59.999999,
+            0.0,
+            0.0
+          ],
+          [
+            59.999999,
+            100.000001,
+            8.0
+          ]
+        ],
+        "source_bounds_mm": [
+          [
+            -60.0,
+            0.0,
+            0.0
+          ],
+          [
+            60.0,
+            100.0,
+            8.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "01_Assembly/base: original vertex count",
+      "passed": true,
+      "details": {
+        "blend": 648,
+        "stl_unique": 648
+      }
+    },
+    {
+      "check": "01_Assembly/base: all original vertices preserved",
+      "passed": true,
+      "details": {
+        "maximum_error_mm": 0.0,
+        "tolerance_mm": 0.00019999999999999998
+      }
+    },
+    {
+      "check": "01_Assembly/base: original triangles preserved",
+      "passed": true,
+      "details": {
+        "blend_triangles": 1308,
+        "stl_triangles": 1308
+      }
+    },
+    {
+      "check": "01_Assembly/base: nondegenerate triangles",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/base: closed two-face edges",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/base: consistently oriented faces",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/base: one connected shell",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/base: positive finite signed volume",
+      "passed": true,
+      "details": {
+        "volume_mm3": 95393.03997021141
+      }
+    },
+    {
+      "check": "01_Assembly/base: object scale is identity",
+      "passed": true,
+      "details": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "01_Assembly/riser: editable local mesh",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/riser: finite nonempty mesh",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/riser: local dimensions match source millimetres",
+      "passed": true,
+      "details": {
+        "actual_size_mm": [
+          75.999998,
+          35.999998,
+          109.999999
+        ],
+        "expected_size_mm": [
+          76,
+          36,
+          110
+        ]
+      }
+    },
+    {
+      "check": "01_Assembly/riser: original local origin retained",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -37.999999,
+            0.0,
+            0.0
+          ],
+          [
+            37.999999,
+            35.999998,
+            109.999999
+          ]
+        ],
+        "source_bounds_mm": [
+          [
+            -38.0,
+            0.0,
+            0.0
+          ],
+          [
+            38.0,
+            36.0,
+            110.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "01_Assembly/riser: original vertex count",
+      "passed": true,
+      "details": {
+        "blend": 682,
+        "stl_unique": 682
+      }
+    },
+    {
+      "check": "01_Assembly/riser: all original vertices preserved",
+      "passed": true,
+      "details": {
+        "maximum_error_mm": 0.0,
+        "tolerance_mm": 0.00019999999999999998
+      }
+    },
+    {
+      "check": "01_Assembly/riser: original triangles preserved",
+      "passed": true,
+      "details": {
+        "blend_triangles": 1400,
+        "stl_triangles": 1400
+      }
+    },
+    {
+      "check": "01_Assembly/riser: nondegenerate triangles",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/riser: closed two-face edges",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/riser: consistently oriented faces",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/riser: one connected shell",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/riser: positive finite signed volume",
+      "passed": true,
+      "details": {
+        "volume_mm3": 72596.06699980282
+      }
+    },
+    {
+      "check": "01_Assembly/riser: object scale is identity",
+      "passed": true,
+      "details": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "01_Assembly/plate: editable local mesh",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/plate: finite nonempty mesh",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/plate: local dimensions match source millimetres",
+      "passed": true,
+      "details": {
+        "actual_size_mm": [
+          68.000004,
+          79.999998,
+          6.0
+        ],
+        "expected_size_mm": [
+          68,
+          80,
+          6
+        ]
+      }
+    },
+    {
+      "check": "01_Assembly/plate: original local origin retained",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            68.000004,
+            79.999998,
+            6.0
+          ]
+        ],
+        "source_bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            68.0,
+            80.0,
+            6.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "01_Assembly/plate: original vertex count",
+      "passed": true,
+      "details": {
+        "blend": 376,
+        "stl_unique": 376
+      }
+    },
+    {
+      "check": "01_Assembly/plate: all original vertices preserved",
+      "passed": true,
+      "details": {
+        "maximum_error_mm": 0.0,
+        "tolerance_mm": 0.00019999999999999998
+      }
+    },
+    {
+      "check": "01_Assembly/plate: original triangles preserved",
+      "passed": true,
+      "details": {
+        "blend_triangles": 780,
+        "stl_triangles": 780
+      }
+    },
+    {
+      "check": "01_Assembly/plate: nondegenerate triangles",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/plate: closed two-face edges",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/plate: consistently oriented faces",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/plate: one connected shell",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/plate: positive finite signed volume",
+      "passed": true,
+      "details": {
+        "volume_mm3": 27946.044577074448
+      }
+    },
+    {
+      "check": "01_Assembly/plate: object scale is identity",
+      "passed": true,
+      "details": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "01_Assembly/clamp_bar: editable local mesh",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/clamp_bar: finite nonempty mesh",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/clamp_bar: local dimensions match source millimetres",
+      "passed": true,
+      "details": {
+        "actual_size_mm": [
+          41.999999,
+          8.0,
+          4.0
+        ],
+        "expected_size_mm": [
+          42,
+          8,
+          4
+        ]
+      }
+    },
+    {
+      "check": "01_Assembly/clamp_bar: original local origin retained",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            41.999999,
+            8.0,
+            4.0
+          ]
+        ],
+        "source_bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            42.0,
+            8.0,
+            4.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "01_Assembly/clamp_bar: original vertex count",
+      "passed": true,
+      "details": {
+        "blend": 176,
+        "stl_unique": 176
+      }
+    },
+    {
+      "check": "01_Assembly/clamp_bar: all original vertices preserved",
+      "passed": true,
+      "details": {
+        "maximum_error_mm": 0.0,
+        "tolerance_mm": 0.00019999999999999998
+      }
+    },
+    {
+      "check": "01_Assembly/clamp_bar: original triangles preserved",
+      "passed": true,
+      "details": {
+        "blend_triangles": 356,
+        "stl_triangles": 356
+      }
+    },
+    {
+      "check": "01_Assembly/clamp_bar: nondegenerate triangles",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/clamp_bar: closed two-face edges",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/clamp_bar: consistently oriented faces",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/clamp_bar: one connected shell",
+      "passed": true
+    },
+    {
+      "check": "01_Assembly/clamp_bar: positive finite signed volume",
+      "passed": true,
+      "details": {
+        "volume_mm3": 1211.347185431395
+      }
+    },
+    {
+      "check": "01_Assembly/clamp_bar: object scale is identity",
+      "passed": true,
+      "details": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "02_Parts: metric millimetre display in metre coordinates",
+      "passed": true,
+      "details": {
+        "system": "METRIC",
+        "scale_length": 1.0,
+        "length_unit": "MILLIMETERS"
+      }
+    },
+    {
+      "check": "02_Parts: exactly four printable objects",
+      "passed": true,
+      "details": [
+        "01_Base | 底座 120×100×8 mm | flat",
+        "02_Riser | 立架 76×36×110 mm | flat",
+        "03_Plate | 安装板 68×80×6 mm | flat",
+        "04_Clamp | 压条 42×8×4 mm | flat"
+      ]
+    },
+    {
+      "check": "02_Parts: distinct expected part IDs",
+      "passed": true,
+      "details": [
+        "base",
+        "riser",
+        "plate",
+        "clamp_bar"
+      ]
+    },
+    {
+      "check": "02_Parts/base: editable local mesh",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/base: finite nonempty mesh",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/base: local dimensions match source millimetres",
+      "passed": true,
+      "details": {
+        "actual_size_mm": [
+          119.999997,
+          100.000001,
+          8.0
+        ],
+        "expected_size_mm": [
+          120,
+          100,
+          8
+        ]
+      }
+    },
+    {
+      "check": "02_Parts/base: original local origin retained",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -59.999999,
+            0.0,
+            0.0
+          ],
+          [
+            59.999999,
+            100.000001,
+            8.0
+          ]
+        ],
+        "source_bounds_mm": [
+          [
+            -60.0,
+            0.0,
+            0.0
+          ],
+          [
+            60.0,
+            100.0,
+            8.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "02_Parts/base: original vertex count",
+      "passed": true,
+      "details": {
+        "blend": 648,
+        "stl_unique": 648
+      }
+    },
+    {
+      "check": "02_Parts/base: all original vertices preserved",
+      "passed": true,
+      "details": {
+        "maximum_error_mm": 0.0,
+        "tolerance_mm": 0.00019999999999999998
+      }
+    },
+    {
+      "check": "02_Parts/base: original triangles preserved",
+      "passed": true,
+      "details": {
+        "blend_triangles": 1308,
+        "stl_triangles": 1308
+      }
+    },
+    {
+      "check": "02_Parts/base: nondegenerate triangles",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/base: closed two-face edges",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/base: consistently oriented faces",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/base: one connected shell",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/base: positive finite signed volume",
+      "passed": true,
+      "details": {
+        "volume_mm3": 95393.03997021141
+      }
+    },
+    {
+      "check": "02_Parts/base: object scale is identity",
+      "passed": true,
+      "details": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "02_Parts/riser: editable local mesh",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/riser: finite nonempty mesh",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/riser: local dimensions match source millimetres",
+      "passed": true,
+      "details": {
+        "actual_size_mm": [
+          75.999998,
+          35.999998,
+          109.999999
+        ],
+        "expected_size_mm": [
+          76,
+          36,
+          110
+        ]
+      }
+    },
+    {
+      "check": "02_Parts/riser: original local origin retained",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -37.999999,
+            0.0,
+            0.0
+          ],
+          [
+            37.999999,
+            35.999998,
+            109.999999
+          ]
+        ],
+        "source_bounds_mm": [
+          [
+            -38.0,
+            0.0,
+            0.0
+          ],
+          [
+            38.0,
+            36.0,
+            110.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "02_Parts/riser: original vertex count",
+      "passed": true,
+      "details": {
+        "blend": 682,
+        "stl_unique": 682
+      }
+    },
+    {
+      "check": "02_Parts/riser: all original vertices preserved",
+      "passed": true,
+      "details": {
+        "maximum_error_mm": 0.0,
+        "tolerance_mm": 0.00019999999999999998
+      }
+    },
+    {
+      "check": "02_Parts/riser: original triangles preserved",
+      "passed": true,
+      "details": {
+        "blend_triangles": 1400,
+        "stl_triangles": 1400
+      }
+    },
+    {
+      "check": "02_Parts/riser: nondegenerate triangles",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/riser: closed two-face edges",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/riser: consistently oriented faces",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/riser: one connected shell",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/riser: positive finite signed volume",
+      "passed": true,
+      "details": {
+        "volume_mm3": 72596.06699980282
+      }
+    },
+    {
+      "check": "02_Parts/riser: object scale is identity",
+      "passed": true,
+      "details": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "02_Parts/plate: editable local mesh",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/plate: finite nonempty mesh",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/plate: local dimensions match source millimetres",
+      "passed": true,
+      "details": {
+        "actual_size_mm": [
+          68.000004,
+          79.999998,
+          6.0
+        ],
+        "expected_size_mm": [
+          68,
+          80,
+          6
+        ]
+      }
+    },
+    {
+      "check": "02_Parts/plate: original local origin retained",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            68.000004,
+            79.999998,
+            6.0
+          ]
+        ],
+        "source_bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            68.0,
+            80.0,
+            6.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "02_Parts/plate: original vertex count",
+      "passed": true,
+      "details": {
+        "blend": 376,
+        "stl_unique": 376
+      }
+    },
+    {
+      "check": "02_Parts/plate: all original vertices preserved",
+      "passed": true,
+      "details": {
+        "maximum_error_mm": 0.0,
+        "tolerance_mm": 0.00019999999999999998
+      }
+    },
+    {
+      "check": "02_Parts/plate: original triangles preserved",
+      "passed": true,
+      "details": {
+        "blend_triangles": 780,
+        "stl_triangles": 780
+      }
+    },
+    {
+      "check": "02_Parts/plate: nondegenerate triangles",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/plate: closed two-face edges",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/plate: consistently oriented faces",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/plate: one connected shell",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/plate: positive finite signed volume",
+      "passed": true,
+      "details": {
+        "volume_mm3": 27946.044577074448
+      }
+    },
+    {
+      "check": "02_Parts/plate: object scale is identity",
+      "passed": true,
+      "details": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "02_Parts/clamp_bar: editable local mesh",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/clamp_bar: finite nonempty mesh",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/clamp_bar: local dimensions match source millimetres",
+      "passed": true,
+      "details": {
+        "actual_size_mm": [
+          41.999999,
+          8.0,
+          4.0
+        ],
+        "expected_size_mm": [
+          42,
+          8,
+          4
+        ]
+      }
+    },
+    {
+      "check": "02_Parts/clamp_bar: original local origin retained",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            41.999999,
+            8.0,
+            4.0
+          ]
+        ],
+        "source_bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            42.0,
+            8.0,
+            4.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "02_Parts/clamp_bar: original vertex count",
+      "passed": true,
+      "details": {
+        "blend": 176,
+        "stl_unique": 176
+      }
+    },
+    {
+      "check": "02_Parts/clamp_bar: all original vertices preserved",
+      "passed": true,
+      "details": {
+        "maximum_error_mm": 0.0,
+        "tolerance_mm": 0.00019999999999999998
+      }
+    },
+    {
+      "check": "02_Parts/clamp_bar: original triangles preserved",
+      "passed": true,
+      "details": {
+        "blend_triangles": 356,
+        "stl_triangles": 356
+      }
+    },
+    {
+      "check": "02_Parts/clamp_bar: nondegenerate triangles",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/clamp_bar: closed two-face edges",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/clamp_bar: consistently oriented faces",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/clamp_bar: one connected shell",
+      "passed": true
+    },
+    {
+      "check": "02_Parts/clamp_bar: positive finite signed volume",
+      "passed": true,
+      "details": {
+        "volume_mm3": 1211.347185431395
+      }
+    },
+    {
+      "check": "02_Parts/clamp_bar: object scale is identity",
+      "passed": true,
+      "details": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "01_Assembly: exactly four printable objects",
+      "passed": true,
+      "details": [
+        "01_Base | 底座 120×100×8 mm",
+        "02_Riser | 立架 76×36×110 mm",
+        "03_Plate | 安装板 68×80×6 mm",
+        "04_Clamp | 压条 42×8×4 mm"
+      ]
+    },
+    {
+      "check": "01_Assembly: distinct expected part IDs",
+      "passed": true,
+      "details": [
+        "base",
+        "riser",
+        "plate",
+        "clamp_bar"
+      ]
+    },
+    {
+      "check": "assembly controller exists",
+      "passed": true
+    },
+    {
+      "check": "controller is an Empty",
+      "passed": true
+    },
+    {
+      "check": "default plate height is 40 mm",
+      "passed": true
+    },
+    {
+      "check": "frame 1: explode property",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "check": "frame 1/base: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -59.999999,
+            0.0,
+            0.0
+          ],
+          [
+            59.999999,
+            100.000001,
+            8.0
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -60,
+            0,
+            0
+          ],
+          [
+            60,
+            100,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 1/riser: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -37.999999,
+            59.999999,
+            8.0
+          ],
+          [
+            37.999999,
+            96.000001,
+            118.000001
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -38,
+            60,
+            8
+          ],
+          [
+            38,
+            96,
+            118
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 1/plate: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -34.000002,
+            53.999994,
+            39.999999
+          ],
+          [
+            34.000002,
+            59.999999,
+            119.999997
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -34,
+            54,
+            40
+          ],
+          [
+            34,
+            60,
+            120
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 1/clamp_bar: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -21.0,
+            41.999999,
+            75.999998
+          ],
+          [
+            21.0,
+            46.0,
+            83.999999
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -21,
+            42,
+            76
+          ],
+          [
+            21,
+            46,
+            84
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 60: explode property",
+      "passed": true,
+      "details": 1
+    },
+    {
+      "check": "frame 60/base: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -59.999999,
+            0.0,
+            0.0
+          ],
+          [
+            59.999999,
+            100.000001,
+            8.0
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -60,
+            0,
+            0
+          ],
+          [
+            60,
+            100,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 60/riser: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -37.999999,
+            59.999999,
+            8.0
+          ],
+          [
+            37.999999,
+            96.000001,
+            118.000001
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -38,
+            60,
+            8
+          ],
+          [
+            38,
+            96,
+            118
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 60/plate: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -34.000002,
+            35.999995,
+            39.999999
+          ],
+          [
+            34.000002,
+            41.999999,
+            119.999997
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -34,
+            36,
+            40
+          ],
+          [
+            34,
+            42,
+            120
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 60/clamp_bar: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -21.0,
+            5.999999,
+            75.999998
+          ],
+          [
+            21.0,
+            10.0,
+            83.999999
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -21,
+            6,
+            76
+          ],
+          [
+            21,
+            10,
+            84
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 120: explode property",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "check": "frame 120/base: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -59.999999,
+            0.0,
+            0.0
+          ],
+          [
+            59.999999,
+            100.000001,
+            8.0
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -60,
+            0,
+            0
+          ],
+          [
+            60,
+            100,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 120/riser: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -37.999999,
+            59.999999,
+            8.0
+          ],
+          [
+            37.999999,
+            96.000001,
+            118.000001
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -38,
+            60,
+            8
+          ],
+          [
+            38,
+            96,
+            118
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 120/plate: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -34.000002,
+            53.999994,
+            39.999999
+          ],
+          [
+            34.000002,
+            59.999999,
+            119.999997
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -34,
+            54,
+            40
+          ],
+          [
+            34,
+            60,
+            120
+          ]
+        ]
+      }
+    },
+    {
+      "check": "frame 120/clamp_bar: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -21.0,
+            41.999999,
+            75.999998
+          ],
+          [
+            21.0,
+            46.0,
+            83.999999
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -21,
+            42,
+            76
+          ],
+          [
+            21,
+            46,
+            84
+          ]
+        ]
+      }
+    },
+    {
+      "check": "plate height 26 mm/base: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -59.999999,
+            0.0,
+            0.0
+          ],
+          [
+            59.999999,
+            100.000001,
+            8.0
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -60,
+            0,
+            0
+          ],
+          [
+            60,
+            100,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "check": "plate height 26 mm/riser: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -37.999999,
+            59.999999,
+            8.0
+          ],
+          [
+            37.999999,
+            96.000001,
+            118.000001
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -38,
+            60,
+            8
+          ],
+          [
+            38,
+            96,
+            118
+          ]
+        ]
+      }
+    },
+    {
+      "check": "plate height 26 mm/plate: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -34.000002,
+            53.999994,
+            26.000001
+          ],
+          [
+            34.000002,
+            59.999999,
+            105.999999
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -34,
+            54,
+            26
+          ],
+          [
+            34,
+            60,
+            106
+          ]
+        ]
+      }
+    },
+    {
+      "check": "plate height 26 mm/clamp_bar: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -21.0,
+            41.999999,
+            61.999999
+          ],
+          [
+            21.0,
+            46.0,
+            70.0
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -21,
+            42,
+            62
+          ],
+          [
+            21,
+            46,
+            70
+          ]
+        ]
+      }
+    },
+    {
+      "check": "plate height 54 mm/base: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -59.999999,
+            0.0,
+            0.0
+          ],
+          [
+            59.999999,
+            100.000001,
+            8.0
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -60,
+            0,
+            0
+          ],
+          [
+            60,
+            100,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "check": "plate height 54 mm/riser: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -37.999999,
+            59.999999,
+            8.0
+          ],
+          [
+            37.999999,
+            96.000001,
+            118.000001
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -38,
+            60,
+            8
+          ],
+          [
+            38,
+            96,
+            118
+          ]
+        ]
+      }
+    },
+    {
+      "check": "plate height 54 mm/plate: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -34.000002,
+            53.999994,
+            54.000001
+          ],
+          [
+            34.000002,
+            59.999999,
+            134.000003
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -34,
+            54,
+            54
+          ],
+          [
+            34,
+            60,
+            134
+          ]
+        ]
+      }
+    },
+    {
+      "check": "plate height 54 mm/clamp_bar: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -21.0,
+            41.999999,
+            90.000004
+          ],
+          [
+            21.0,
+            46.0,
+            98.000005
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -21,
+            42,
+            90
+          ],
+          [
+            21,
+            46,
+            98
+          ]
+        ]
+      }
+    },
+    {
+      "check": "reset to default/base: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -59.999999,
+            0.0,
+            0.0
+          ],
+          [
+            59.999999,
+            100.000001,
+            8.0
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -60,
+            0,
+            0
+          ],
+          [
+            60,
+            100,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "check": "reset to default/riser: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -37.999999,
+            59.999999,
+            8.0
+          ],
+          [
+            37.999999,
+            96.000001,
+            118.000001
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -38,
+            60,
+            8
+          ],
+          [
+            38,
+            96,
+            118
+          ]
+        ]
+      }
+    },
+    {
+      "check": "reset to default/plate: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -34.000002,
+            53.999994,
+            39.999999
+          ],
+          [
+            34.000002,
+            59.999999,
+            119.999997
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -34,
+            54,
+            40
+          ],
+          [
+            34,
+            60,
+            120
+          ]
+        ]
+      }
+    },
+    {
+      "check": "reset to default/clamp_bar: world bounds",
+      "passed": true,
+      "details": {
+        "actual_bounds_mm": [
+          [
+            -21.0,
+            41.999999,
+            75.999998
+          ],
+          [
+            21.0,
+            46.0,
+            83.999999
+          ]
+        ],
+        "expected_bounds_mm": [
+          [
+            -21,
+            42,
+            76
+          ],
+          [
+            21,
+            46,
+            84
+          ]
+        ]
+      }
+    },
+    {
+      "check": "02_Parts: exactly four printable objects",
+      "passed": true,
+      "details": [
+        "01_Base | 底座 120×100×8 mm | flat",
+        "02_Riser | 立架 76×36×110 mm | flat",
+        "03_Plate | 安装板 68×80×6 mm | flat",
+        "04_Clamp | 压条 42×8×4 mm | flat"
+      ]
+    },
+    {
+      "check": "02_Parts: distinct expected part IDs",
+      "passed": true,
+      "details": [
+        "base",
+        "riser",
+        "plate",
+        "clamp_bar"
+      ]
+    },
+    {
+      "check": "flat/base: rests on Z=0",
+      "passed": true,
+      "details": {
+        "minimum_z_mm": 0.0
+      }
+    },
+    {
+      "check": "flat/base: printing orientation dimensions",
+      "passed": true,
+      "details": {
+        "world_size_mm": [
+          119.999994,
+          100.000001,
+          8.0
+        ]
+      }
+    },
+    {
+      "check": "flat/riser: rests on Z=0",
+      "passed": true,
+      "details": {
+        "minimum_z_mm": 0.0
+      }
+    },
+    {
+      "check": "flat/riser: printing orientation dimensions",
+      "passed": true,
+      "details": {
+        "world_size_mm": [
+          75.999998,
+          35.999998,
+          109.999999
+        ]
+      }
+    },
+    {
+      "check": "flat/plate: rests on Z=0",
+      "passed": true,
+      "details": {
+        "minimum_z_mm": 0.0
+      }
+    },
+    {
+      "check": "flat/plate: printing orientation dimensions",
+      "passed": true,
+      "details": {
+        "world_size_mm": [
+          68.000004,
+          79.999998,
+          6.0
+        ]
+      }
+    },
+    {
+      "check": "flat/clamp_bar: rests on Z=0",
+      "passed": true,
+      "details": {
+        "minimum_z_mm": 0.0
+      }
+    },
+    {
+      "check": "flat/clamp_bar: printing orientation dimensions",
+      "passed": true,
+      "details": {
+        "world_size_mm": [
+          42.000003,
+          8.000001,
+          4.0
+        ]
+      }
+    },
+    {
+      "check": "blend file was not saved or changed",
+      "passed": true
+    }
+  ],
+  "failure": null,
+  "scope": "Saved native Blender meshes, units, transforms, animation and adjustable height only",
+  "render_visual_inspection": "Reported separately by the model author; not assessed by this script",
+  "actual_printing_verified": false,
+  "hardware_fit_verified": false,
+  "load_or_flight_verified": false
+}

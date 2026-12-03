@@ -1,0 +1,54 @@
+{
+  "output": "output/butterfly-v1/engineering/Butterfly-V1-with-interfaces-reviewed.epro2",
+  "sha256": "482913bd99c3979acb1c436f15a56728d164b022c1bd8578e4c9f4b613a29e4d",
+  "attributeFixes": [
+    {
+      "reference": "C2",
+      "key": "Value",
+      "before": "",
+      "after": "DNP"
+    },
+    {
+      "reference": "C2",
+      "key": "Qualification",
+      "before": "",
+      "after": "UNQUALIFIED"
+    },
+    {
+      "reference": "Y1",
+      "key": "Value",
+      "before": "",
+      "after": "32MHz CL8pF UNQUALIFIED"
+    },
+    {
+      "reference": "Y1",
+      "key": "Load Capacitance",
+      "before": "",
+      "after": "8pF"
+    },
+    {
+      "reference": "Y1",
+      "key": "Frequency",
+      "before": "",
+      "after": "32MHz"
+    },
+    {
+      "reference": "Y1",
+      "key": "Qualification",
+      "before": "",
+      "after": "UNQUALIFIED"
+    },
+    {
+      "reference": "L1",
+      "key": "Value",
+      "before": "",
+      "after": "3.9nH"
+    }
+  ],
+  "removedDrawingFrames": 2,
+  "removedFrameRecords": 66,
+  "interfacesPreserved": 7,
+  "interfaceWiresPreserved": 21,
+  "appImportVerified": false,
+  "note": "Contains complete exported project plus interfaces. Import as a new local project. Original export and previous merged copy remain unchanged."
+}

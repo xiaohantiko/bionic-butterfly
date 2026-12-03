@@ -1,0 +1,443 @@
+{
+  "schema": "butterfly.slim-layout-plan/1",
+  "status": "PREDICTED_UNROUTED_LAYOUT_DRAFT",
+  "widthMm": 10,
+  "heightMm": 28,
+  "copperLayers": 4,
+  "source": "source-v1-final-inventory.json",
+  "coordinates": "mm, component origin, y positive up, angle CCW; bottom localYmirror; interface origin pin1",
+  "placements": {
+    "U1": {
+      "ref": "U1",
+      "id": "7a5329eda6524cb4",
+      "xMm": 5,
+      "yMm": 19,
+      "rotation": 0,
+      "layer": 1
+    },
+    "U2": {
+      "ref": "U2",
+      "id": "2afbd3ed5cccbb86",
+      "xMm": 7.5,
+      "yMm": 12.5,
+      "rotation": 0,
+      "layer": 1
+    },
+    "U3": {
+      "ref": "U3",
+      "id": "2fec56571137677b",
+      "xMm": 3,
+      "yMm": 7.1,
+      "rotation": 0,
+      "layer": 2
+    },
+    "U4": {
+      "ref": "U4",
+      "id": "99bdd03466d95dcb",
+      "xMm": 5,
+      "yMm": 6,
+      "rotation": 270,
+      "layer": 1
+    },
+    "U5": {
+      "ref": "U5",
+      "id": "763b7a0fcd3e9db6",
+      "xMm": 7,
+      "yMm": 6.3,
+      "rotation": 0,
+      "layer": 2
+    },
+    "C1": {
+      "ref": "C1",
+      "id": "116d55139edbc602",
+      "xMm": 2.2,
+      "yMm": 14.7,
+      "rotation": 270,
+      "layer": 1
+    },
+    "C2": {
+      "ref": "C2",
+      "id": "20bddbe88ac3f92a",
+      "xMm": 4.4,
+      "yMm": 21.8,
+      "rotation": 90,
+      "layer": 2
+    },
+    "C3": {
+      "ref": "C3",
+      "id": "492e1d8a6eebcaa2",
+      "xMm": 3.68,
+      "yMm": 23.35,
+      "rotation": 90,
+      "layer": 1
+    },
+    "C4": {
+      "ref": "C4",
+      "id": "750b93f72659be09",
+      "xMm": 0.95,
+      "yMm": 18.4,
+      "rotation": 90,
+      "layer": 1
+    },
+    "C5": {
+      "ref": "C5",
+      "id": "937516144b730fd7",
+      "xMm": 8.85,
+      "yMm": 16,
+      "rotation": 0,
+      "layer": 1
+    },
+    "C6": {
+      "ref": "C6",
+      "id": "844f2dbf02e08918",
+      "xMm": 1.7,
+      "yMm": 22.6,
+      "rotation": 180,
+      "layer": 1
+    },
+    "C7": {
+      "ref": "C7",
+      "id": "c52b421bb6093358",
+      "xMm": 0.95,
+      "yMm": 16,
+      "rotation": 270,
+      "layer": 1
+    },
+    "Y1": {
+      "ref": "Y1",
+      "id": "755449381cc315fe",
+      "xMm": 2.08,
+      "yMm": 24,
+      "rotation": 180,
+      "layer": 1
+    },
+    "C8": {
+      "ref": "C8",
+      "id": "8e215da55cee8df0",
+      "xMm": 2.2,
+      "yMm": 25.8,
+      "rotation": 90,
+      "layer": 1
+    },
+    "C9": {
+      "ref": "C9",
+      "id": "ed30b72fc174f60b",
+      "xMm": 0.48,
+      "yMm": 23.45,
+      "rotation": 90,
+      "layer": 1
+    },
+    "C10": {
+      "ref": "C10",
+      "id": "b231548631fdfcb6",
+      "xMm": 4.8,
+      "yMm": 23,
+      "rotation": 180,
+      "layer": 1
+    },
+    "L1": {
+      "ref": "L1",
+      "id": "8fdf1ef6742cb027",
+      "xMm": 5.2,
+      "yMm": 24.3,
+      "rotation": 90,
+      "layer": 1
+    },
+    "C11": {
+      "ref": "C11",
+      "id": "901a5949dd8278ce",
+      "xMm": 6.3,
+      "yMm": 8.7,
+      "rotation": 0,
+      "layer": 2
+    },
+    "C12": {
+      "ref": "C12",
+      "id": "f535b0fd05047b43",
+      "xMm": 1.8,
+      "yMm": 10.5,
+      "rotation": 90,
+      "layer": 2
+    },
+    "C13": {
+      "ref": "C13",
+      "id": "983b22124701275c",
+      "xMm": 7,
+      "yMm": 11,
+      "rotation": 270,
+      "layer": 2
+    },
+    "C14": {
+      "ref": "C14",
+      "id": "0d959227d1bc6a4b",
+      "xMm": 9.15,
+      "yMm": 10.6,
+      "rotation": 270,
+      "layer": 1
+    },
+    "R1": {
+      "ref": "R1",
+      "id": "d2140402658d1e5b",
+      "xMm": 8.8,
+      "yMm": 19.5,
+      "rotation": 90,
+      "layer": 2
+    },
+    "R2": {
+      "ref": "R2",
+      "id": "07d4eeb2f6347b8e",
+      "xMm": 8,
+      "yMm": 21,
+      "rotation": 90,
+      "layer": 2
+    },
+    "JP1": {
+      "ref": "JP1",
+      "id": "e86982108633b47e",
+      "xMm": 3.3,
+      "yMm": 13.05,
+      "rotation": 90,
+      "layer": 1
+    },
+    "JP2": {
+      "ref": "JP2",
+      "id": "1610e04c0fcb4dcd",
+      "xMm": 5,
+      "yMm": 13.05,
+      "rotation": 90,
+      "layer": 1
+    },
+    "R3": {
+      "ref": "R3",
+      "id": "2269b6a133e2ff3a",
+      "xMm": 3.5,
+      "yMm": 5.7,
+      "rotation": 90,
+      "layer": 1
+    },
+    "R4": {
+      "ref": "R4",
+      "id": "93f81a8e7786aa03",
+      "xMm": 2.8,
+      "yMm": 4.5,
+      "rotation": 90,
+      "layer": 1
+    },
+    "C15": {
+      "ref": "C15",
+      "id": "cd1e390626ec42ee",
+      "xMm": 3,
+      "yMm": 7,
+      "rotation": 180,
+      "layer": 1
+    },
+    "C16": {
+      "ref": "C16",
+      "id": "f1b381a5b3b8b98e",
+      "xMm": 5,
+      "yMm": 3.3,
+      "rotation": 180,
+      "layer": 1
+    },
+    "C17": {
+      "ref": "C17",
+      "id": "3e5ce828ec73e5b9",
+      "xMm": 4,
+      "yMm": 11,
+      "rotation": 180,
+      "layer": 1
+    },
+    "R5": {
+      "ref": "R5",
+      "id": "68424ef9b80abe63",
+      "xMm": 3.2,
+      "yMm": 8.6,
+      "rotation": 90,
+      "layer": 1
+    },
+    "R6": {
+      "ref": "R6",
+      "id": "d67b803a50030381",
+      "xMm": 6.8,
+      "yMm": 8.6,
+      "rotation": 90,
+      "layer": 1
+    },
+    "C18": {
+      "ref": "C18",
+      "id": "6a28321fbb7d192f",
+      "xMm": 4.6,
+      "yMm": 5,
+      "rotation": 180,
+      "layer": 2
+    },
+    "R7": {
+      "ref": "R7",
+      "id": "48dc6e5b92059ce5",
+      "xMm": 5,
+      "yMm": 9.7,
+      "rotation": 0,
+      "layer": 2
+    },
+    "C19": {
+      "ref": "C19",
+      "id": "189530035d66b55e",
+      "xMm": 5,
+      "yMm": 11.2,
+      "rotation": 0,
+      "layer": 2
+    },
+    "R8": {
+      "ref": "R8",
+      "id": "831eaf0068def1a3",
+      "xMm": 2.8,
+      "yMm": 15.7,
+      "rotation": 90,
+      "layer": 2
+    },
+    "R9": {
+      "ref": "R9",
+      "id": "ba9a9d72215af753",
+      "xMm": 4.1,
+      "yMm": 15.7,
+      "rotation": 90,
+      "layer": 2
+    },
+    "C20": {
+      "ref": "C20",
+      "id": "09ae2a5a2e1dc6fb",
+      "xMm": 5.4,
+      "yMm": 15.7,
+      "rotation": 90,
+      "layer": 2
+    },
+    "R10": {
+      "ref": "R10",
+      "id": "f5493be2b50fc3d4",
+      "xMm": 3,
+      "yMm": 14,
+      "rotation": 90,
+      "layer": 2
+    },
+    "R11": {
+      "ref": "R11",
+      "id": "dae9fd6afc0f4b27",
+      "xMm": 4.2,
+      "yMm": 14,
+      "rotation": 90,
+      "layer": 2
+    },
+    "C21": {
+      "ref": "C21",
+      "id": "ec836b5df3a2001b",
+      "xMm": 5.4,
+      "yMm": 14,
+      "rotation": 90,
+      "layer": 2
+    },
+    "R12": {
+      "ref": "R12",
+      "id": "300c1ea084f0f535",
+      "xMm": 8,
+      "yMm": 15.8,
+      "rotation": 90,
+      "layer": 2
+    },
+    "R13": {
+      "ref": "R13",
+      "id": "96b02033486204cd",
+      "xMm": 8,
+      "yMm": 14.2,
+      "rotation": 90,
+      "layer": 2
+    },
+    "R14": {
+      "ref": "R14",
+      "id": "038e48a56c18ae03",
+      "xMm": 9.3,
+      "yMm": 15.8,
+      "rotation": 90,
+      "layer": 2
+    },
+    "R15": {
+      "ref": "R15",
+      "id": "7b096c123397f0d2",
+      "xMm": 9.3,
+      "yMm": 14.2,
+      "rotation": 90,
+      "layer": 2
+    },
+    "J1": {
+      "ref": "J1",
+      "id": "7b4e96a0057f76a3",
+      "xMm": 2.8,
+      "yMm": 1.2,
+      "rotation": 0,
+      "layer": 1
+    },
+    "J2": {
+      "ref": "J2",
+      "id": "6a01f073b0a16fd4",
+      "xMm": 1.2,
+      "yMm": 3.4,
+      "rotation": 90,
+      "layer": 1
+    },
+    "J3": {
+      "ref": "J3",
+      "id": "e6f641d18fd9c1bb",
+      "xMm": 8.8,
+      "yMm": 3.4,
+      "rotation": 90,
+      "layer": 1
+    },
+    "J4": {
+      "ref": "J4",
+      "id": "d6c1aa8d287e9aba",
+      "xMm": 6.1,
+      "yMm": 1.2,
+      "rotation": 180,
+      "layer": 2
+    },
+    "J5": {
+      "ref": "J5",
+      "id": "a67e537d17d41e2d",
+      "xMm": 2.46,
+      "yMm": 27,
+      "rotation": 0,
+      "layer": 2
+    },
+    "J6": {
+      "ref": "J6",
+      "id": "fb44a1f0f1f3527e",
+      "xMm": 2.8,
+      "yMm": 3.5,
+      "rotation": 0,
+      "layer": 2
+    },
+    "ANT1": {
+      "ref": "ANT1",
+      "id": "89d1634869851ad8",
+      "xMm": 4.9,
+      "yMm": 26.8,
+      "rotation": 0,
+      "layer": 1
+    }
+  },
+  "constraints": {
+    "componentsPreserved": 52,
+    "padsPreserved": 183,
+    "padClearanceMm": 0.15,
+    "padToEdgeMm": 0.15,
+    "routingCompleted": false,
+    "copperPourCompleted": false,
+    "footprintsChanged": false,
+    "padSizesChanged": false
+  },
+  "notes": [
+    "MCU at(5,19)rotation0; RF and crystal face the y28tip, power and actuator wires occupy y0..10end.",
+    "C4/C7left-side capacitors rotated vertically for narrow width; all MCU main decoupling retained top.",
+    "C13 IMU supply bypass moves bottom with a short paired-via route required.",
+    "No manufactured stackup/RF antenna/current-carrying traces/flight success validated."
+  ]
+}

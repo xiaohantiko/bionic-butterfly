@@ -1,0 +1,4727 @@
+{
+  "status": "NATIVE_RECORD_PIN_NET_CHECKS_PASS",
+  "project": "Butterfly-V3-MB0.3-usb-interlock-review",
+  "nativeAppImportVerified": false,
+  "exportedNetlistVerified": false,
+  "ercRun": false,
+  "pcbGenerated": false,
+  "footprintsGenerated": false,
+  "manufacturingRelease": false,
+  "outputSha256": "72e1f478fc1b56d270f8f5da739558c5b0de54e9f0d125809eb47546e041b835",
+  "documentCounts": {
+    "SYMBOL": 117,
+    "DEVICE": 117,
+    "BOARD": 1,
+    "SCH": 1,
+    "SCH_PAGE": 6
+  },
+  "records": 6407,
+  "components": 117,
+  "pins": 379,
+  "connectedPins": 356,
+  "explicitNC": 23,
+  "namedNets": 69,
+  "networkMembers": {
+    "3V3": [
+      "U4.1",
+      "U4.2",
+      "R1.1",
+      "C4.1",
+      "R25.1",
+      "TP3.1",
+      "U1.1",
+      "U1.24",
+      "U1.36",
+      "U1.48",
+      "C5.1",
+      "C6.1",
+      "C7.1",
+      "C8.1",
+      "R2.1",
+      "C12.1",
+      "R3.1",
+      "JP1.2",
+      "J2.1",
+      "U2.5",
+      "U2.8",
+      "C16.1",
+      "C17.1",
+      "R5.2",
+      "U6.5",
+      "U7.3",
+      "C24.1",
+      "C26.1",
+      "U12.5",
+      "R51.1",
+      "R52.1",
+      "U13.5",
+      "U13.6",
+      "R53.1",
+      "U14.3",
+      "U14.5",
+      "U15.2",
+      "U15.7",
+      "U15.8",
+      "U16.8",
+      "U17.5",
+      "U18.5",
+      "C43.1",
+      "C44.1",
+      "C45.1",
+      "C46.1",
+      "C47.1",
+      "C48.1",
+      "C49.1"
+    ],
+    "5V": [
+      "U3.6",
+      "U4.5",
+      "U4.8",
+      "C2.1",
+      "L1.2",
+      "C3.1",
+      "TP2.1",
+      "J4.1",
+      "C18.1"
+    ],
+    "5V_PG": [
+      "U3.8",
+      "R1.2",
+      "U1.27"
+    ],
+    "ACT_CT": [
+      "U5.3",
+      "C21.1"
+    ],
+    "ACT_IN": [
+      "U5.6",
+      "J6.1",
+      "C22.1"
+    ],
+    "ACT_MON": [
+      "U12.3",
+      "R49.2",
+      "R50.1"
+    ],
+    "ACT_PWR_EN": [
+      "U5.5",
+      "R12.1",
+      "U16.7",
+      "U17.2"
+    ],
+    "ACT_PWR_REQ": [
+      "U1.25",
+      "U16.2",
+      "R56.1"
+    ],
+    "ACT_QOD": [
+      "U5.2",
+      "R13.2"
+    ],
+    "ACT_RAIL_OK": [
+      "U1.2",
+      "U12.1",
+      "R51.2",
+      "U18.2"
+    ],
+    "ACT_SIG_EN": [
+      "U7.6",
+      "R17.1",
+      "U18.4"
+    ],
+    "ACT_SIG_POWERED": [
+      "U17.4",
+      "U18.1"
+    ],
+    "ACT_SIG_PRE": [
+      "U16.3",
+      "U17.1"
+    ],
+    "ACT_SIG_REQ": [
+      "U1.26",
+      "U16.6",
+      "R57.1"
+    ],
+    "ACT_SW": [
+      "U5.1",
+      "U6.3",
+      "R13.1",
+      "R14.1"
+    ],
+    "ACT_V": [
+      "U6.4",
+      "J7.2",
+      "J8.2",
+      "C23.1",
+      "R14.2",
+      "R49.1"
+    ],
+    "ARM_CLK": [
+      "U1.28",
+      "U15.1",
+      "R55.1"
+    ],
+    "ARM_HOLD_REQ": [
+      "U1.21",
+      "U14.6",
+      "R54.1"
+    ],
+    "ARM_LATCHED": [
+      "U15.5",
+      "U16.1",
+      "U16.5"
+    ],
+    "BAT_MID": [
+      "J1.2",
+      "R10.1"
+    ],
+    "BAT_RAW": [
+      "U3.2",
+      "U3.3",
+      "J1.1",
+      "C1.1",
+      "TP1.1",
+      "R8.1",
+      "U10.1",
+      "U10.5",
+      "C29.1"
+    ],
+    "BOOT0": [
+      "U1.44",
+      "R4.1",
+      "JP1.1"
+    ],
+    "BOOT1": [
+      "U1.20",
+      "R24.1"
+    ],
+    "BUCK_SW": [
+      "U3.7",
+      "L1.1"
+    ],
+    "CC1": [
+      "J11.A5",
+      "R41.1"
+    ],
+    "CC2": [
+      "J11.B5",
+      "R42.1"
+    ],
+    "CRSF_RX": [
+      "J4.3",
+      "R7.1"
+    ],
+    "CRSF_RX_MCU": [
+      "U1.31",
+      "R7.2"
+    ],
+    "CRSF_TX": [
+      "J4.4",
+      "R6.2"
+    ],
+    "CRSF_TX_MCU": [
+      "U1.30",
+      "R6.1"
+    ],
+    "CURRENT_ADC": [
+      "U1.18",
+      "R15.2",
+      "C25.1"
+    ],
+    "CURRENT_OUT": [
+      "U6.1",
+      "R15.1"
+    ],
+    "FB_SCL": [
+      "U1.45",
+      "J5.1"
+    ],
+    "FB_SDA": [
+      "U1.46",
+      "J5.2"
+    ],
+    "FLIGHT_READY_N": [
+      "U1.19",
+      "U13.1",
+      "R53.2",
+      "U14.1"
+    ],
+    "GND": [
+      "U3.1",
+      "U3.4",
+      "U3.5",
+      "U3.EP",
+      "U4.4",
+      "J1.3",
+      "C1.2",
+      "C2.2",
+      "C3.2",
+      "C4.2",
+      "R25.2",
+      "TP4.1",
+      "U1.8",
+      "U1.23",
+      "U1.35",
+      "U1.47",
+      "U1.EP",
+      "C5.2",
+      "C6.2",
+      "C7.2",
+      "C8.2",
+      "C9.2",
+      "C10.2",
+      "C11.2",
+      "C12.2",
+      "C13.2",
+      "R4.2",
+      "R24.2",
+      "C14.2",
+      "C15.2",
+      "J2.2",
+      "J3.3",
+      "U2.2",
+      "U2.3",
+      "U2.6",
+      "U2.7",
+      "C16.2",
+      "C17.2",
+      "J4.2",
+      "C18.2",
+      "R9.2",
+      "C19.2",
+      "R11.2",
+      "C20.2",
+      "J5.3",
+      "U5.4",
+      "U5.7",
+      "U6.2",
+      "U7.2",
+      "U10.2",
+      "U10.3",
+      "U10.4",
+      "R27.2",
+      "C29.2",
+      "C30.2",
+      "J6.2",
+      "J7.1",
+      "J8.1",
+      "R12.2",
+      "C21.2",
+      "C22.2",
+      "C23.2",
+      "C24.2",
+      "C25.2",
+      "R17.2",
+      "R20.2",
+      "R21.2",
+      "C26.2",
+      "C27.2",
+      "R22.2",
+      "R23.2",
+      "J11.A1",
+      "J11.A12",
+      "J11.B1",
+      "J11.B12",
+      "J11.SH",
+      "R41.2",
+      "R42.2",
+      "C41.2",
+      "U11.5",
+      "U11.EP",
+      "R43.2",
+      "R45.2",
+      "C42.2",
+      "U12.2",
+      "R48.2",
+      "R50.2",
+      "U13.2",
+      "U14.2",
+      "U15.4",
+      "U16.4",
+      "U17.3",
+      "U18.3",
+      "R54.2",
+      "R55.2",
+      "R56.2",
+      "R57.2",
+      "C43.2",
+      "C44.2",
+      "C45.2",
+      "C46.2",
+      "C47.2",
+      "C48.2",
+      "C49.2"
+    ],
+    "HSE_IN": [
+      "U1.5",
+      "Y1.1",
+      "C14.1"
+    ],
+    "HSE_OUT": [
+      "U1.6",
+      "R28.1"
+    ],
+    "HSE_XTAL_OUT": [
+      "Y1.2",
+      "R28.2",
+      "C15.1"
+    ],
+    "IMU_CS": [
+      "U1.14",
+      "U2.12",
+      "R5.1"
+    ],
+    "IMU_INT": [
+      "U1.29",
+      "U2.4"
+    ],
+    "LATCH_CLR_N": [
+      "U14.4",
+      "U15.6"
+    ],
+    "LOG_RX": [
+      "U1.13",
+      "J3.2"
+    ],
+    "LOG_TX": [
+      "U1.12",
+      "J3.1"
+    ],
+    "NRST": [
+      "U1.7",
+      "R3.2",
+      "C13.1",
+      "J2.5"
+    ],
+    "PWM_L": [
+      "J7.3",
+      "R18.2",
+      "R20.1"
+    ],
+    "PWM_L_BUF": [
+      "U7.8",
+      "R18.1"
+    ],
+    "PWM_L_MCU": [
+      "U1.42",
+      "U7.5",
+      "R22.1"
+    ],
+    "PWM_R": [
+      "J8.3",
+      "R19.2",
+      "R21.1"
+    ],
+    "PWM_R_BUF": [
+      "U7.1",
+      "R19.1"
+    ],
+    "PWM_R_MCU": [
+      "U1.43",
+      "U7.4",
+      "R23.1"
+    ],
+    "SPI_MISO": [
+      "U1.16",
+      "U2.1"
+    ],
+    "SPI_MOSI": [
+      "U1.17",
+      "U2.14"
+    ],
+    "SPI_SCK": [
+      "U1.15",
+      "U2.13"
+    ],
+    "SWCLK": [
+      "U1.37",
+      "J2.4"
+    ],
+    "SWDIO": [
+      "U1.34",
+      "J2.3"
+    ],
+    "USB_ABSENT": [
+      "U12.6",
+      "R52.2",
+      "U13.3"
+    ],
+    "USB_FAULT_N": [
+      "U11.3",
+      "R46.2",
+      "TP42.1"
+    ],
+    "USB_ILIM": [
+      "U11.2",
+      "R43.1"
+    ],
+    "USB_LIMIT_EN": [
+      "U11.4",
+      "R44.2",
+      "R45.1"
+    ],
+    "USB_MON": [
+      "U12.4",
+      "R47.2",
+      "R48.1"
+    ],
+    "USB_PROTECTED": [
+      "U11.1",
+      "C42.1",
+      "R46.1",
+      "TP41.1"
+    ],
+    "VBAT_ADC": [
+      "U1.10",
+      "R8.2",
+      "R9.1",
+      "C19.1"
+    ],
+    "VBUS_PORT": [
+      "J11.A4",
+      "J11.A9",
+      "J11.B4",
+      "J11.B9",
+      "C41.1",
+      "U11.6",
+      "R44.1",
+      "R47.1"
+    ],
+    "VCAP1": [
+      "U1.22",
+      "C9.1"
+    ],
+    "VDDA": [
+      "U1.9",
+      "R2.2",
+      "C10.1",
+      "C11.1"
+    ],
+    "VIO_ADJ": [
+      "U10.7",
+      "R26.2",
+      "R27.1"
+    ],
+    "VIO_PWM": [
+      "U7.7",
+      "U10.6",
+      "R26.1",
+      "C30.1",
+      "TP5.1",
+      "C27.1"
+    ],
+    "VMID_ADC": [
+      "U1.11",
+      "R10.2",
+      "R11.1",
+      "C20.1"
+    ]
+  },
+  "componentPinReview": {
+    "U3": {
+      "sheet": "power",
+      "value": "TPS62163DSGR",
+      "pins": {
+        "1": {
+          "name": "PGND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "VIN",
+          "net": "BAT_RAW",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -144
+          ]
+        },
+        "3": {
+          "name": "EN",
+          "net": "BAT_RAW",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -168
+          ]
+        },
+        "4": {
+          "name": "AGND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -192
+          ]
+        },
+        "5": {
+          "name": "FB",
+          "net": "GND",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -216
+          ]
+        },
+        "6": {
+          "name": "VOS",
+          "net": "5V",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -120
+          ]
+        },
+        "7": {
+          "name": "SW",
+          "net": "BUCK_SW",
+          "pinType": "OUT",
+          "endpoint": [
+            420.0,
+            -144
+          ]
+        },
+        "8": {
+          "name": "PG",
+          "net": "5V_PG",
+          "pinType": "OUT",
+          "endpoint": [
+            420.0,
+            -168
+          ]
+        },
+        "EP": {
+          "name": "PAD",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            420.0,
+            -192
+          ]
+        }
+      }
+    },
+    "U4": {
+      "sheet": "power",
+      "value": "LT1962EMS8-3.3#PBF",
+      "pins": {
+        "1": {
+          "name": "OUT",
+          "net": "3V3",
+          "pinType": "OUT",
+          "endpoint": [
+            820.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "SENSE",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -144
+          ]
+        },
+        "3": {
+          "name": "BYP",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -168
+          ]
+        },
+        "4": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -192
+          ]
+        },
+        "5": {
+          "name": "/SHDN",
+          "net": "5V",
+          "pinType": "IN",
+          "endpoint": [
+            1040.0,
+            -120
+          ]
+        },
+        "6": {
+          "name": "NC",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            1040.0,
+            -144
+          ]
+        },
+        "7": {
+          "name": "NC",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            1040.0,
+            -168
+          ]
+        },
+        "8": {
+          "name": "IN",
+          "net": "5V",
+          "pinType": "Passive",
+          "endpoint": [
+            1040.0,
+            -192
+          ]
+        }
+      }
+    },
+    "J1": {
+      "sheet": "power",
+      "value": "2S battery + mid sense",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BAT_RAW",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -459
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "BAT_MID",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -483
+          ]
+        },
+        "3": {
+          "name": "3",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -507
+          ]
+        }
+      }
+    },
+    "C1": {
+      "sheet": "power",
+      "value": "10uF 25V X7R TDK C3216X7R1E106K160AB",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BAT_RAW",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -459
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -483
+          ]
+        }
+      }
+    },
+    "C2": {
+      "sheet": "power",
+      "value": "22uF 25V X5R TDK C3216X5R1E226M160AB",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "5V",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -746
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -770
+          ]
+        }
+      }
+    },
+    "L1": {
+      "sheet": "power",
+      "value": "2.2uH Coilcraft XGL4020-222MEC",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BUCK_SW",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -746
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "5V",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -770
+          ]
+        }
+      }
+    },
+    "R1": {
+      "sheet": "power",
+      "value": "10k 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1023
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "5V_PG",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1047
+          ]
+        }
+      }
+    },
+    "C3": {
+      "sheet": "power",
+      "value": "10uF 25V X7R TDK C3216X7R1E106K160AB",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "5V",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1023
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1047
+          ]
+        }
+      }
+    },
+    "C4": {
+      "sheet": "power",
+      "value": "10uF 25V X7R TDK C3216X7R1E106K160AB",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1300
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1324
+          ]
+        }
+      }
+    },
+    "R25": {
+      "sheet": "power",
+      "value": "3.0k 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1300
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1324
+          ]
+        }
+      }
+    },
+    "TP1": {
+      "sheet": "power",
+      "value": "BAT_RAW test",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BAT_RAW",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1587
+          ]
+        }
+      }
+    },
+    "TP2": {
+      "sheet": "power",
+      "value": "5V test",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "5V",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1587
+          ]
+        }
+      }
+    },
+    "TP3": {
+      "sheet": "power",
+      "value": "3V3 test",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1832
+          ]
+        }
+      }
+    },
+    "TP4": {
+      "sheet": "power",
+      "value": "GND test",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1832
+          ]
+        }
+      }
+    },
+    "U1": {
+      "sheet": "core",
+      "value": "STM32F411CEU6",
+      "pins": {
+        "1": {
+          "name": "VBAT",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "PC13",
+          "net": "ACT_RAIL_OK",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -144
+          ]
+        },
+        "3": {
+          "name": "PC14-OSC32_IN",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -168
+          ]
+        },
+        "4": {
+          "name": "PC15-OSC32_OUT",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -192
+          ]
+        },
+        "5": {
+          "name": "PH0-OSC_IN",
+          "net": "HSE_IN",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -216
+          ]
+        },
+        "6": {
+          "name": "PH1-OSC_OUT",
+          "net": "HSE_OUT",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -240
+          ]
+        },
+        "7": {
+          "name": "NRST",
+          "net": "NRST",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -264
+          ]
+        },
+        "8": {
+          "name": "VSSA/VREF−",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -288
+          ]
+        },
+        "9": {
+          "name": "VDDA/VREF+",
+          "net": "VDDA",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -312
+          ]
+        },
+        "10": {
+          "name": "PA0",
+          "net": "VBAT_ADC",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -336
+          ]
+        },
+        "11": {
+          "name": "PA1",
+          "net": "VMID_ADC",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -360
+          ]
+        },
+        "12": {
+          "name": "PA2",
+          "net": "LOG_TX",
+          "pinType": "OUT",
+          "endpoint": [
+            195.0,
+            -384
+          ]
+        },
+        "13": {
+          "name": "PA3",
+          "net": "LOG_RX",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -408
+          ]
+        },
+        "14": {
+          "name": "PA4",
+          "net": "IMU_CS",
+          "pinType": "OUT",
+          "endpoint": [
+            195.0,
+            -432
+          ]
+        },
+        "15": {
+          "name": "PA5",
+          "net": "SPI_SCK",
+          "pinType": "OUT",
+          "endpoint": [
+            195.0,
+            -456
+          ]
+        },
+        "16": {
+          "name": "PA6",
+          "net": "SPI_MISO",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -480
+          ]
+        },
+        "17": {
+          "name": "PA7",
+          "net": "SPI_MOSI",
+          "pinType": "OUT",
+          "endpoint": [
+            195.0,
+            -504
+          ]
+        },
+        "18": {
+          "name": "PB0",
+          "net": "CURRENT_ADC",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -528
+          ]
+        },
+        "19": {
+          "name": "PB1",
+          "net": "FLIGHT_READY_N",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -552
+          ]
+        },
+        "20": {
+          "name": "PB2",
+          "net": "BOOT1",
+          "pinType": "IN",
+          "endpoint": [
+            195.0,
+            -576
+          ]
+        },
+        "21": {
+          "name": "PB10",
+          "net": "ARM_HOLD_REQ",
+          "pinType": "OUT",
+          "endpoint": [
+            195.0,
+            -600
+          ]
+        },
+        "22": {
+          "name": "VCAP_1",
+          "net": "VCAP1",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -624
+          ]
+        },
+        "23": {
+          "name": "VSS",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -648
+          ]
+        },
+        "24": {
+          "name": "VDD",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -672
+          ]
+        },
+        "25": {
+          "name": "PB12",
+          "net": "ACT_PWR_REQ",
+          "pinType": "OUT",
+          "endpoint": [
+            195.0,
+            -696
+          ]
+        },
+        "26": {
+          "name": "PB13",
+          "net": "ACT_SIG_REQ",
+          "pinType": "OUT",
+          "endpoint": [
+            491.0,
+            -120
+          ]
+        },
+        "27": {
+          "name": "PB14",
+          "net": "5V_PG",
+          "pinType": "IN",
+          "endpoint": [
+            491.0,
+            -144
+          ]
+        },
+        "28": {
+          "name": "PB15",
+          "net": "ARM_CLK",
+          "pinType": "OUT",
+          "endpoint": [
+            491.0,
+            -168
+          ]
+        },
+        "29": {
+          "name": "PA8",
+          "net": "IMU_INT",
+          "pinType": "IN",
+          "endpoint": [
+            491.0,
+            -192
+          ]
+        },
+        "30": {
+          "name": "PA9",
+          "net": "CRSF_TX_MCU",
+          "pinType": "OUT",
+          "endpoint": [
+            491.0,
+            -216
+          ]
+        },
+        "31": {
+          "name": "PA10",
+          "net": "CRSF_RX_MCU",
+          "pinType": "IN",
+          "endpoint": [
+            491.0,
+            -240
+          ]
+        },
+        "32": {
+          "name": "PA11",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -264
+          ]
+        },
+        "33": {
+          "name": "PA12",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -288
+          ]
+        },
+        "34": {
+          "name": "PA13",
+          "net": "SWDIO",
+          "pinType": "BI",
+          "endpoint": [
+            491.0,
+            -312
+          ]
+        },
+        "35": {
+          "name": "VSS",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -336
+          ]
+        },
+        "36": {
+          "name": "VDD",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -360
+          ]
+        },
+        "37": {
+          "name": "PA14",
+          "net": "SWCLK",
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -384
+          ]
+        },
+        "38": {
+          "name": "PA15",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -408
+          ]
+        },
+        "39": {
+          "name": "PB3",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -432
+          ]
+        },
+        "40": {
+          "name": "PB4",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -456
+          ]
+        },
+        "41": {
+          "name": "PB5",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -480
+          ]
+        },
+        "42": {
+          "name": "PB6",
+          "net": "PWM_L_MCU",
+          "pinType": "OUT",
+          "endpoint": [
+            491.0,
+            -504
+          ]
+        },
+        "43": {
+          "name": "PB7",
+          "net": "PWM_R_MCU",
+          "pinType": "OUT",
+          "endpoint": [
+            491.0,
+            -528
+          ]
+        },
+        "44": {
+          "name": "BOOT0",
+          "net": "BOOT0",
+          "pinType": "IN",
+          "endpoint": [
+            491.0,
+            -552
+          ]
+        },
+        "45": {
+          "name": "PB8",
+          "net": "FB_SCL",
+          "pinType": "BI",
+          "endpoint": [
+            491.0,
+            -576
+          ]
+        },
+        "46": {
+          "name": "PB9",
+          "net": "FB_SDA",
+          "pinType": "BI",
+          "endpoint": [
+            491.0,
+            -600
+          ]
+        },
+        "47": {
+          "name": "VSS",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -624
+          ]
+        },
+        "48": {
+          "name": "VDD",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -648
+          ]
+        },
+        "EP": {
+          "name": "exposed pad",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            491.0,
+            -672
+          ]
+        }
+      }
+    },
+    "C5": {
+      "sheet": "core",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -144
+          ]
+        }
+      }
+    },
+    "C6": {
+      "sheet": "core",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -949
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -973
+          ]
+        }
+      }
+    },
+    "C7": {
+      "sheet": "core",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -949
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -973
+          ]
+        }
+      }
+    },
+    "C8": {
+      "sheet": "core",
+      "value": "4.7uF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -1198
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -1222
+          ]
+        }
+      }
+    },
+    "C9": {
+      "sheet": "core",
+      "value": "4.7uF low ESR",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VCAP1",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -1198
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -1222
+          ]
+        }
+      }
+    },
+    "R2": {
+      "sheet": "core",
+      "value": "0R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -1461
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "VDDA",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -1485
+          ]
+        }
+      }
+    },
+    "C10": {
+      "sheet": "core",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VDDA",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -1461
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -1485
+          ]
+        }
+      }
+    },
+    "C11": {
+      "sheet": "core",
+      "value": "1uF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VDDA",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -1724
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -1748
+          ]
+        }
+      }
+    },
+    "C12": {
+      "sheet": "core",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -1724
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -1748
+          ]
+        }
+      }
+    },
+    "R3": {
+      "sheet": "core",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -1987
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "NRST",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -2011
+          ]
+        }
+      }
+    },
+    "C13": {
+      "sheet": "core",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "NRST",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -1987
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -2011
+          ]
+        }
+      }
+    },
+    "R4": {
+      "sheet": "core",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BOOT0",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -2236
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -2260
+          ]
+        }
+      }
+    },
+    "R24": {
+      "sheet": "core",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BOOT1",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -2236
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -2260
+          ]
+        }
+      }
+    },
+    "JP1": {
+      "sheet": "core",
+      "value": "BOOT0 service pads",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BOOT0",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -2485
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -2509
+          ]
+        }
+      }
+    },
+    "Y1": {
+      "sheet": "core",
+      "value": "ECS-80-12-30-JGN-TR 8MHz CL12pF",
+      "pins": {
+        "1": {
+          "name": "XTAL",
+          "net": "HSE_IN",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -2485
+          ]
+        },
+        "2": {
+          "name": "XTAL",
+          "net": "HSE_XTAL_OUT",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -2509
+          ]
+        }
+      }
+    },
+    "R28": {
+      "sheet": "core",
+      "value": "0R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "HSE_OUT",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -2762
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "HSE_XTAL_OUT",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -2786
+          ]
+        }
+      }
+    },
+    "C14": {
+      "sheet": "core",
+      "value": "18pF C0G Murata GRM1885C1H180JA01D",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "HSE_IN",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -2762
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -2786
+          ]
+        }
+      }
+    },
+    "C15": {
+      "sheet": "core",
+      "value": "18pF C0G Murata GRM1885C1H180JA01D",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "HSE_XTAL_OUT",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -3039
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -3063
+          ]
+        }
+      }
+    },
+    "J2": {
+      "sheet": "core",
+      "value": "SWD + reset",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -3039
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -3063
+          ]
+        },
+        "3": {
+          "name": "3",
+          "net": "SWDIO",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -3087
+          ]
+        },
+        "4": {
+          "name": "4",
+          "net": "SWCLK",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -3111
+          ]
+        },
+        "5": {
+          "name": "5",
+          "net": "NRST",
+          "pinType": "Passive",
+          "endpoint": [
+            919.0,
+            -3135
+          ]
+        }
+      }
+    },
+    "J3": {
+      "sheet": "core",
+      "value": "Independent log UART",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "LOG_TX",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -3374
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "LOG_RX",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -3398
+          ]
+        },
+        "3": {
+          "name": "3",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            233.0,
+            -3422
+          ]
+        }
+      }
+    },
+    "U2": {
+      "sheet": "sense",
+      "value": "LSM6DSOTR",
+      "pins": {
+        "1": {
+          "name": "SDO/SA0",
+          "net": "SPI_MISO",
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "SDx",
+          "net": "GND",
+          "pinType": "BI",
+          "endpoint": [
+            200.0,
+            -144
+          ]
+        },
+        "3": {
+          "name": "SCx",
+          "net": "GND",
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -168
+          ]
+        },
+        "4": {
+          "name": "INT1",
+          "net": "IMU_INT",
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -192
+          ]
+        },
+        "5": {
+          "name": "VDDIO",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -216
+          ]
+        },
+        "6": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -240
+          ]
+        },
+        "7": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -264
+          ]
+        },
+        "8": {
+          "name": "VDD",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            420.0,
+            -120
+          ]
+        },
+        "9": {
+          "name": "INT2",
+          "net": null,
+          "pinType": "OUT",
+          "endpoint": [
+            420.0,
+            -144
+          ]
+        },
+        "10": {
+          "name": "OCS_Aux",
+          "net": null,
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -168
+          ]
+        },
+        "11": {
+          "name": "SDO_Aux",
+          "net": null,
+          "pinType": "OUT",
+          "endpoint": [
+            420.0,
+            -192
+          ]
+        },
+        "12": {
+          "name": "CS",
+          "net": "IMU_CS",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -216
+          ]
+        },
+        "13": {
+          "name": "SCL/SPC",
+          "net": "SPI_SCK",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -240
+          ]
+        },
+        "14": {
+          "name": "SDA/SDI",
+          "net": "SPI_MOSI",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -264
+          ]
+        }
+      }
+    },
+    "C16": {
+      "sheet": "sense",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -144
+          ]
+        }
+      }
+    },
+    "C17": {
+      "sheet": "sense",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -517
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -541
+          ]
+        }
+      }
+    },
+    "R5": {
+      "sheet": "sense",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "IMU_CS",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -517
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -541
+          ]
+        }
+      }
+    },
+    "J4": {
+      "sheet": "sense",
+      "value": "ELRS receiver - board view",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "5V",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -780
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -804
+          ]
+        },
+        "3": {
+          "name": "3",
+          "net": "CRSF_RX",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -828
+          ]
+        },
+        "4": {
+          "name": "4",
+          "net": "CRSF_TX",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -852
+          ]
+        }
+      }
+    },
+    "R6": {
+      "sheet": "sense",
+      "value": "100R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "CRSF_TX_MCU",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -780
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "CRSF_TX",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -804
+          ]
+        }
+      }
+    },
+    "R7": {
+      "sheet": "sense",
+      "value": "100R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "CRSF_RX",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1105
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "CRSF_RX_MCU",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1129
+          ]
+        }
+      }
+    },
+    "C18": {
+      "sheet": "sense",
+      "value": "4.7uF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "5V",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1105
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1129
+          ]
+        }
+      }
+    },
+    "R8": {
+      "sheet": "sense",
+      "value": "100k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BAT_RAW",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1368
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "VBAT_ADC",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1392
+          ]
+        }
+      }
+    },
+    "R9": {
+      "sheet": "sense",
+      "value": "33k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VBAT_ADC",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1368
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1392
+          ]
+        }
+      }
+    },
+    "C19": {
+      "sheet": "sense",
+      "value": "10nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VBAT_ADC",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1617
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1641
+          ]
+        }
+      }
+    },
+    "R10": {
+      "sheet": "sense",
+      "value": "68k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BAT_MID",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1617
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "VMID_ADC",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1641
+          ]
+        }
+      }
+    },
+    "R11": {
+      "sheet": "sense",
+      "value": "33k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VMID_ADC",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1866
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1890
+          ]
+        }
+      }
+    },
+    "C20": {
+      "sheet": "sense",
+      "value": "10nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VMID_ADC",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1866
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1890
+          ]
+        }
+      }
+    },
+    "J5": {
+      "sheet": "sense",
+      "value": "Future feedback test pads",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "FB_SCL",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2115
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "FB_SDA",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2139
+          ]
+        },
+        "3": {
+          "name": "3",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2163
+          ]
+        }
+      }
+    },
+    "U5": {
+      "sheet": "actuator",
+      "value": "TPS22810DRVR",
+      "pins": {
+        "1": {
+          "name": "VOUT",
+          "net": "ACT_SW",
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "QOD",
+          "net": "ACT_QOD",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -144
+          ]
+        },
+        "3": {
+          "name": "CT",
+          "net": "ACT_CT",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -168
+          ]
+        },
+        "4": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -192
+          ]
+        },
+        "5": {
+          "name": "EN/UVLO",
+          "net": "ACT_PWR_EN",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -120
+          ]
+        },
+        "6": {
+          "name": "VIN",
+          "net": "ACT_IN",
+          "pinType": "Passive",
+          "endpoint": [
+            420.0,
+            -144
+          ]
+        },
+        "7": {
+          "name": "EP",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            420.0,
+            -168
+          ]
+        }
+      }
+    },
+    "U6": {
+      "sheet": "actuator",
+      "value": "INA180A2IDBVR",
+      "pins": {
+        "1": {
+          "name": "OUT",
+          "net": "CURRENT_OUT",
+          "pinType": "OUT",
+          "endpoint": [
+            820.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -144
+          ]
+        },
+        "3": {
+          "name": "IN+",
+          "net": "ACT_SW",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -168
+          ]
+        },
+        "4": {
+          "name": "IN-",
+          "net": "ACT_V",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -192
+          ]
+        },
+        "5": {
+          "name": "VS",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -216
+          ]
+        }
+      }
+    },
+    "U7": {
+      "sheet": "actuator",
+      "value": "TXU0102DCUR",
+      "pins": {
+        "1": {
+          "name": "B2Y",
+          "net": "PWM_R_BUF",
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -469
+          ]
+        },
+        "2": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -493
+          ]
+        },
+        "3": {
+          "name": "VCCA",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -517
+          ]
+        },
+        "4": {
+          "name": "A2",
+          "net": "PWM_R_MCU",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -541
+          ]
+        },
+        "5": {
+          "name": "A1",
+          "net": "PWM_L_MCU",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -469
+          ]
+        },
+        "6": {
+          "name": "OE",
+          "net": "ACT_SIG_EN",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -493
+          ]
+        },
+        "7": {
+          "name": "VCCB",
+          "net": "VIO_PWM",
+          "pinType": "Passive",
+          "endpoint": [
+            420.0,
+            -517
+          ]
+        },
+        "8": {
+          "name": "B1Y",
+          "net": "PWM_L_BUF",
+          "pinType": "OUT",
+          "endpoint": [
+            420.0,
+            -541
+          ]
+        }
+      }
+    },
+    "U10": {
+      "sheet": "actuator",
+      "value": "LT3008ITS8#TRMPBF",
+      "pins": {
+        "1": {
+          "name": "/SHDN",
+          "net": "BAT_RAW",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -469
+          ]
+        },
+        "2": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -493
+          ]
+        },
+        "3": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -517
+          ]
+        },
+        "4": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -541
+          ]
+        },
+        "5": {
+          "name": "IN",
+          "net": "BAT_RAW",
+          "pinType": "Passive",
+          "endpoint": [
+            1040.0,
+            -469
+          ]
+        },
+        "6": {
+          "name": "OUT",
+          "net": "VIO_PWM",
+          "pinType": "OUT",
+          "endpoint": [
+            1040.0,
+            -493
+          ]
+        },
+        "7": {
+          "name": "ADJ",
+          "net": "VIO_ADJ",
+          "pinType": "IN",
+          "endpoint": [
+            1040.0,
+            -517
+          ]
+        },
+        "8": {
+          "name": "NC",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            1040.0,
+            -541
+          ]
+        }
+      }
+    },
+    "R26": {
+      "sheet": "actuator",
+      "value": "130k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VIO_PWM",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -808
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "VIO_ADJ",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -832
+          ]
+        }
+      }
+    },
+    "R27": {
+      "sheet": "actuator",
+      "value": "20k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VIO_ADJ",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -808
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -832
+          ]
+        }
+      }
+    },
+    "C29": {
+      "sheet": "actuator",
+      "value": "10uF 25V X7R TDK C3216X7R1E106K160AB",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "BAT_RAW",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1085
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1109
+          ]
+        }
+      }
+    },
+    "C30": {
+      "sheet": "actuator",
+      "value": "10uF 25V X7R TDK C3216X7R1E106K160AB",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VIO_PWM",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1085
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1109
+          ]
+        }
+      }
+    },
+    "TP5": {
+      "sheet": "actuator",
+      "value": "PWM signal rail test",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VIO_PWM",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1372
+          ]
+        }
+      }
+    },
+    "J6": {
+      "sheet": "actuator",
+      "value": "Matched actuator power input",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_IN",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1362
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1386
+          ]
+        }
+      }
+    },
+    "J7": {
+      "sheet": "actuator",
+      "value": "Left position servo",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1639
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "ACT_V",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1663
+          ]
+        },
+        "3": {
+          "name": "3",
+          "net": "PWM_L",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1687
+          ]
+        }
+      }
+    },
+    "J8": {
+      "sheet": "actuator",
+      "value": "Right position servo",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1639
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "ACT_V",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1663
+          ]
+        },
+        "3": {
+          "name": "3",
+          "net": "PWM_R",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1687
+          ]
+        }
+      }
+    },
+    "R12": {
+      "sheet": "actuator",
+      "value": "47k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_PWR_EN",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1940
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1964
+          ]
+        }
+      }
+    },
+    "C21": {
+      "sheet": "actuator",
+      "value": "10nF 25V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_CT",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1940
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1964
+          ]
+        }
+      }
+    },
+    "C22": {
+      "sheet": "actuator",
+      "value": "10uF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_IN",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2203
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2227
+          ]
+        }
+      }
+    },
+    "C23": {
+      "sheet": "actuator",
+      "value": "22uF 16V X5R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_V",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2203
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2227
+          ]
+        }
+      }
+    },
+    "R13": {
+      "sheet": "actuator",
+      "value": "100R pulse-rated TBD",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_SW",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2466
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "ACT_QOD",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2490
+          ]
+        }
+      }
+    },
+    "R14": {
+      "sheet": "actuator",
+      "value": "10mOhm 1% >=0.25W",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_SW",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2466
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "ACT_V",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2490
+          ]
+        }
+      }
+    },
+    "C24": {
+      "sheet": "actuator",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2743
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2767
+          ]
+        }
+      }
+    },
+    "R15": {
+      "sheet": "actuator",
+      "value": "1k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "CURRENT_OUT",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2743
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "CURRENT_ADC",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2767
+          ]
+        }
+      }
+    },
+    "C25": {
+      "sheet": "actuator",
+      "value": "10nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "CURRENT_ADC",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3006
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3030
+          ]
+        }
+      }
+    },
+    "R17": {
+      "sheet": "actuator",
+      "value": "47k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_SIG_EN",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3006
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3030
+          ]
+        }
+      }
+    },
+    "R18": {
+      "sheet": "actuator",
+      "value": "470R 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "PWM_L_BUF",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3255
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "PWM_L",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3279
+          ]
+        }
+      }
+    },
+    "R19": {
+      "sheet": "actuator",
+      "value": "470R 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "PWM_R_BUF",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3255
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "PWM_R",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3279
+          ]
+        }
+      }
+    },
+    "R20": {
+      "sheet": "actuator",
+      "value": "100k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "PWM_L",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3532
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3556
+          ]
+        }
+      }
+    },
+    "R21": {
+      "sheet": "actuator",
+      "value": "100k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "PWM_R",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3532
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3556
+          ]
+        }
+      }
+    },
+    "C26": {
+      "sheet": "actuator",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3781
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3805
+          ]
+        }
+      }
+    },
+    "C27": {
+      "sheet": "actuator",
+      "value": "100nF 10V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VIO_PWM",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3781
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3805
+          ]
+        }
+      }
+    },
+    "R22": {
+      "sheet": "actuator",
+      "value": "100k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "PWM_L_MCU",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -4044
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -4068
+          ]
+        }
+      }
+    },
+    "R23": {
+      "sheet": "actuator",
+      "value": "100k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "PWM_R_MCU",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -4044
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -4068
+          ]
+        }
+      }
+    },
+    "J11": {
+      "sheet": "usb",
+      "value": "GCT USB4105-GF-A",
+      "pins": {
+        "A1": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -120
+          ]
+        },
+        "A4": {
+          "name": "VBUS",
+          "net": "VBUS_PORT",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -144
+          ]
+        },
+        "A5": {
+          "name": "CC1",
+          "net": "CC1",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -168
+          ]
+        },
+        "A6": {
+          "name": "DP1",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -192
+          ]
+        },
+        "A7": {
+          "name": "DM1",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -216
+          ]
+        },
+        "A8": {
+          "name": "SBU1",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -240
+          ]
+        },
+        "A9": {
+          "name": "VBUS",
+          "net": "VBUS_PORT",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -264
+          ]
+        },
+        "A12": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -288
+          ]
+        },
+        "B1": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            195.0,
+            -312
+          ]
+        },
+        "B4": {
+          "name": "VBUS",
+          "net": "VBUS_PORT",
+          "pinType": "Passive",
+          "endpoint": [
+            561.0,
+            -120
+          ]
+        },
+        "B5": {
+          "name": "CC2",
+          "net": "CC2",
+          "pinType": "Passive",
+          "endpoint": [
+            561.0,
+            -144
+          ]
+        },
+        "B6": {
+          "name": "DP2",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            561.0,
+            -168
+          ]
+        },
+        "B7": {
+          "name": "DM2",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            561.0,
+            -192
+          ]
+        },
+        "B8": {
+          "name": "SBU2",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            561.0,
+            -216
+          ]
+        },
+        "B9": {
+          "name": "VBUS",
+          "net": "VBUS_PORT",
+          "pinType": "Passive",
+          "endpoint": [
+            561.0,
+            -240
+          ]
+        },
+        "B12": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            561.0,
+            -264
+          ]
+        },
+        "SH": {
+          "name": "Shell mounting tabs",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            561.0,
+            -288
+          ]
+        }
+      }
+    },
+    "R41": {
+      "sheet": "usb",
+      "value": "5.1k 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "CC1",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -144
+          ]
+        }
+      }
+    },
+    "R42": {
+      "sheet": "usb",
+      "value": "5.1k 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "CC2",
+          "pinType": "Passive",
+          "endpoint": [
+            268.0,
+            -551
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            268.0,
+            -575
+          ]
+        }
+      }
+    },
+    "C41": {
+      "sheet": "usb",
+      "value": "1uF 25V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VBUS_PORT",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -551
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -575
+          ]
+        }
+      }
+    },
+    "U11": {
+      "sheet": "usb",
+      "value": "TPS25200DRVR",
+      "pins": {
+        "1": {
+          "name": "OUT",
+          "net": "USB_PROTECTED",
+          "pinType": "OUT",
+          "endpoint": [
+            268.0,
+            -800
+          ]
+        },
+        "2": {
+          "name": "ILIM",
+          "net": "USB_ILIM",
+          "pinType": "OUT",
+          "endpoint": [
+            268.0,
+            -824
+          ]
+        },
+        "3": {
+          "name": "FAULT_N",
+          "net": "USB_FAULT_N",
+          "pinType": "OUT",
+          "endpoint": [
+            268.0,
+            -848
+          ]
+        },
+        "4": {
+          "name": "EN",
+          "net": "USB_LIMIT_EN",
+          "pinType": "IN",
+          "endpoint": [
+            268.0,
+            -872
+          ]
+        },
+        "5": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            488.0,
+            -800
+          ]
+        },
+        "6": {
+          "name": "IN",
+          "net": "VBUS_PORT",
+          "pinType": "IN",
+          "endpoint": [
+            488.0,
+            -824
+          ]
+        },
+        "EP": {
+          "name": "PowerPAD",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            488.0,
+            -848
+          ]
+        }
+      }
+    },
+    "R43": {
+      "sheet": "usb",
+      "value": "270k 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "USB_ILIM",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -800
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -824
+          ]
+        }
+      }
+    },
+    "R44": {
+      "sheet": "usb",
+      "value": "22k 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VBUS_PORT",
+          "pinType": "Passive",
+          "endpoint": [
+            268.0,
+            -1125
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "USB_LIMIT_EN",
+          "pinType": "Passive",
+          "endpoint": [
+            268.0,
+            -1149
+          ]
+        }
+      }
+    },
+    "R45": {
+      "sheet": "usb",
+      "value": "10k 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "USB_LIMIT_EN",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -1125
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -1149
+          ]
+        }
+      }
+    },
+    "C42": {
+      "sheet": "usb",
+      "value": "1uF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "USB_PROTECTED",
+          "pinType": "Passive",
+          "endpoint": [
+            268.0,
+            -1374
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            268.0,
+            -1398
+          ]
+        }
+      }
+    },
+    "R46": {
+      "sheet": "usb",
+      "value": "47k 1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "USB_PROTECTED",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -1374
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "USB_FAULT_N",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -1398
+          ]
+        }
+      }
+    },
+    "TP41": {
+      "sheet": "usb",
+      "value": "USB protected input probe",
+      "pins": {
+        "1": {
+          "name": "V",
+          "net": "USB_PROTECTED",
+          "pinType": "Passive",
+          "endpoint": [
+            268.0,
+            -1633
+          ]
+        }
+      }
+    },
+    "TP42": {
+      "sheet": "usb",
+      "value": "USB eFuse fault probe",
+      "pins": {
+        "1": {
+          "name": "FAULT_N",
+          "net": "USB_FAULT_N",
+          "pinType": "Passive",
+          "endpoint": [
+            1024.0,
+            -1633
+          ]
+        }
+      }
+    },
+    "U12": {
+      "sheet": "inhibit",
+      "value": "TPS3700DDCR",
+      "pins": {
+        "1": {
+          "name": "OUTA",
+          "net": "ACT_RAIL_OK",
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -144
+          ]
+        },
+        "3": {
+          "name": "INA+",
+          "net": "ACT_MON",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -168
+          ]
+        },
+        "4": {
+          "name": "INB-",
+          "net": "USB_MON",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -192
+          ]
+        },
+        "5": {
+          "name": "VDD",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -216
+          ]
+        },
+        "6": {
+          "name": "OUTB",
+          "net": "USB_ABSENT",
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -240
+          ]
+        }
+      }
+    },
+    "R47": {
+      "sheet": "inhibit",
+      "value": "68.1k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "VBUS_PORT",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -120
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "USB_MON",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -144
+          ]
+        }
+      }
+    },
+    "R48": {
+      "sheet": "inhibit",
+      "value": "10k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "USB_MON",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -493
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -517
+          ]
+        }
+      }
+    },
+    "R49": {
+      "sheet": "inhibit",
+      "value": "127k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_V",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -493
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "ACT_MON",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -517
+          ]
+        }
+      }
+    },
+    "R50": {
+      "sheet": "inhibit",
+      "value": "10k 0.1%",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_MON",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -742
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -766
+          ]
+        }
+      }
+    },
+    "R51": {
+      "sheet": "inhibit",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -742
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "ACT_RAIL_OK",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -766
+          ]
+        }
+      }
+    },
+    "R52": {
+      "sheet": "inhibit",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -991
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "USB_ABSENT",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1015
+          ]
+        }
+      }
+    },
+    "U13": {
+      "sheet": "inhibit",
+      "value": "TPS3808G33DBVR",
+      "pins": {
+        "1": {
+          "name": "RESET_N",
+          "net": "FLIGHT_READY_N",
+          "pinType": "OUT",
+          "endpoint": [
+            820.0,
+            -991
+          ]
+        },
+        "2": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1015
+          ]
+        },
+        "3": {
+          "name": "MR_N",
+          "net": "USB_ABSENT",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1039
+          ]
+        },
+        "4": {
+          "name": "CT",
+          "net": null,
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1063
+          ]
+        },
+        "5": {
+          "name": "SENSE",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1087
+          ]
+        },
+        "6": {
+          "name": "VDD",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1111
+          ]
+        }
+      }
+    },
+    "R53": {
+      "sheet": "inhibit",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1350
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "FLIGHT_READY_N",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1374
+          ]
+        }
+      }
+    },
+    "U14": {
+      "sheet": "inhibit",
+      "value": "SN74LVC1G57DBVR",
+      "pins": {
+        "1": {
+          "name": "IN1",
+          "net": "FLIGHT_READY_N",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1350
+          ]
+        },
+        "2": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1374
+          ]
+        },
+        "3": {
+          "name": "IN0",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1398
+          ]
+        },
+        "4": {
+          "name": "Y",
+          "net": "LATCH_CLR_N",
+          "pinType": "OUT",
+          "endpoint": [
+            820.0,
+            -1422
+          ]
+        },
+        "5": {
+          "name": "VCC",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1446
+          ]
+        },
+        "6": {
+          "name": "IN2",
+          "net": "ARM_HOLD_REQ",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1470
+          ]
+        }
+      }
+    },
+    "U15": {
+      "sheet": "inhibit",
+      "value": "SN74LVC1G74DCUR",
+      "pins": {
+        "1": {
+          "name": "CLK",
+          "net": "ARM_CLK",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -1709
+          ]
+        },
+        "2": {
+          "name": "D",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -1733
+          ]
+        },
+        "3": {
+          "name": "Q_N",
+          "net": null,
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -1757
+          ]
+        },
+        "4": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -1781
+          ]
+        },
+        "5": {
+          "name": "Q",
+          "net": "ARM_LATCHED",
+          "pinType": "OUT",
+          "endpoint": [
+            420.0,
+            -1709
+          ]
+        },
+        "6": {
+          "name": "CLR_N",
+          "net": "LATCH_CLR_N",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -1733
+          ]
+        },
+        "7": {
+          "name": "PRE_N",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -1757
+          ]
+        },
+        "8": {
+          "name": "VCC",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            420.0,
+            -1781
+          ]
+        }
+      }
+    },
+    "U16": {
+      "sheet": "inhibit",
+      "value": "SN74LVC2G08DCUR",
+      "pins": {
+        "1": {
+          "name": "1A",
+          "net": "ARM_LATCHED",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1709
+          ]
+        },
+        "2": {
+          "name": "1B",
+          "net": "ACT_PWR_REQ",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -1733
+          ]
+        },
+        "3": {
+          "name": "2Y",
+          "net": "ACT_SIG_PRE",
+          "pinType": "OUT",
+          "endpoint": [
+            820.0,
+            -1757
+          ]
+        },
+        "4": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -1781
+          ]
+        },
+        "5": {
+          "name": "2A",
+          "net": "ARM_LATCHED",
+          "pinType": "IN",
+          "endpoint": [
+            1040.0,
+            -1709
+          ]
+        },
+        "6": {
+          "name": "2B",
+          "net": "ACT_SIG_REQ",
+          "pinType": "IN",
+          "endpoint": [
+            1040.0,
+            -1733
+          ]
+        },
+        "7": {
+          "name": "1Y",
+          "net": "ACT_PWR_EN",
+          "pinType": "OUT",
+          "endpoint": [
+            1040.0,
+            -1757
+          ]
+        },
+        "8": {
+          "name": "VCC",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            1040.0,
+            -1781
+          ]
+        }
+      }
+    },
+    "U17": {
+      "sheet": "inhibit",
+      "value": "SN74LVC1G08DBVR",
+      "pins": {
+        "1": {
+          "name": "A",
+          "net": "ACT_SIG_PRE",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -2020
+          ]
+        },
+        "2": {
+          "name": "B",
+          "net": "ACT_PWR_EN",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -2044
+          ]
+        },
+        "3": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2068
+          ]
+        },
+        "4": {
+          "name": "Y",
+          "net": "ACT_SIG_POWERED",
+          "pinType": "OUT",
+          "endpoint": [
+            200.0,
+            -2092
+          ]
+        },
+        "5": {
+          "name": "VCC",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            200.0,
+            -2116
+          ]
+        }
+      }
+    },
+    "U18": {
+      "sheet": "inhibit",
+      "value": "SN74LVC1G08DBVR",
+      "pins": {
+        "1": {
+          "name": "A",
+          "net": "ACT_SIG_POWERED",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -2020
+          ]
+        },
+        "2": {
+          "name": "B",
+          "net": "ACT_RAIL_OK",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -2044
+          ]
+        },
+        "3": {
+          "name": "GND",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2068
+          ]
+        },
+        "4": {
+          "name": "Y",
+          "net": "ACT_SIG_EN",
+          "pinType": "OUT",
+          "endpoint": [
+            820.0,
+            -2092
+          ]
+        },
+        "5": {
+          "name": "VCC",
+          "net": "3V3",
+          "pinType": "IN",
+          "endpoint": [
+            820.0,
+            -2116
+          ]
+        }
+      }
+    },
+    "R54": {
+      "sheet": "inhibit",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ARM_HOLD_REQ",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2355
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2379
+          ]
+        }
+      }
+    },
+    "R55": {
+      "sheet": "inhibit",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ARM_CLK",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2355
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2379
+          ]
+        }
+      }
+    },
+    "R56": {
+      "sheet": "inhibit",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_PWR_REQ",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2618
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2642
+          ]
+        }
+      }
+    },
+    "R57": {
+      "sheet": "inhibit",
+      "value": "10k",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "ACT_SIG_REQ",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2618
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2642
+          ]
+        }
+      }
+    },
+    "C43": {
+      "sheet": "inhibit",
+      "value": "100nF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2881
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -2905
+          ]
+        }
+      }
+    },
+    "C44": {
+      "sheet": "inhibit",
+      "value": "100nF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2881
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -2905
+          ]
+        }
+      }
+    },
+    "C45": {
+      "sheet": "inhibit",
+      "value": "100nF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3144
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3168
+          ]
+        }
+      }
+    },
+    "C46": {
+      "sheet": "inhibit",
+      "value": "100nF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3144
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3168
+          ]
+        }
+      }
+    },
+    "C47": {
+      "sheet": "inhibit",
+      "value": "100nF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3407
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3431
+          ]
+        }
+      }
+    },
+    "C48": {
+      "sheet": "inhibit",
+      "value": "100nF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3407
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            820.0,
+            -3431
+          ]
+        }
+      }
+    },
+    "C49": {
+      "sheet": "inhibit",
+      "value": "100nF 16V X7R",
+      "pins": {
+        "1": {
+          "name": "1",
+          "net": "3V3",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3670
+          ]
+        },
+        "2": {
+          "name": "2",
+          "net": "GND",
+          "pinType": "Passive",
+          "endpoint": [
+            200.0,
+            -3694
+          ]
+        }
+      }
+    }
+  },
+  "checks": [
+    "ZIP CRC and root entries",
+    "Every record pipe-terminated",
+    "Unique document IDs and local record IDs",
+    "BOARD/SCH/PAGE links",
+    "Self-contained symbol/device resolution and root Symbol attribute",
+    "Pin numbers/names/types match input",
+    "No fake footprint or PCB document",
+    "Native WIRE/LINE/NET connectivity derived geometrically from pin endpoints",
+    "Native component-pin NO_CONNECT flags; no attached wire on NC pins",
+    "No orphan, intersecting or unintended multi-pin wire stubs"
+  ],
+  "limitation": "Offline format/geometry and pin-net round trip only. Import into LCEDA Pro, export the native netlist and run ERC before relying on client connectivity. No fabrication files.",
+  "inputSha256": "7943d371b402926da3f9bea238a40dfc378dba83846e70451a7aa0d5022ae3b7",
+  "inputSources": [
+    {
+      "title": "Coilcraft XGL4020 datasheet",
+      "url": "https://www.coilcraft.com/getmedia/76c9c081-4945-4c85-9129-9356e1ad6734/xgl4020.pdf"
+    },
+    {
+      "title": "ECS exact 8MHz crystal",
+      "url": "https://ecsxtal.com/products/crystals/surface-mount-crystals/ecs-80-12-30-jgn-tr/"
+    },
+    {
+      "title": "TDK 10uF exact candidate",
+      "url": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R1E106K160AB"
+    },
+    {
+      "title": "TDK 22uF exact candidate",
+      "url": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1E226M160AB"
+    },
+    {
+      "title": "ST STM32F411xC/xE datasheet",
+      "url": "https://www.st.com/resource/en/datasheet/stm32f411ce.pdf"
+    },
+    {
+      "title": "ST STM32F411 reference manual RM0383",
+      "url": "https://www.st.com/resource/en/reference_manual/dm00119316-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf"
+    },
+    {
+      "title": "ST LSM6DSO datasheet",
+      "url": "https://www.st.com/resource/en/datasheet/lsm6dso.pdf"
+    },
+    {
+      "title": "TI TPS6216x datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/tps62160.pdf"
+    },
+    {
+      "title": "ADI LT1962 datasheet",
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/1962fb.pdf"
+    },
+    {
+      "title": "TI TPS22810 datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/tps22810.pdf"
+    },
+    {
+      "title": "TI INA180 datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/ina180.pdf"
+    },
+    {
+      "title": "TI TXU0102 datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/txu0102.pdf"
+    },
+    {
+      "title": "ADI LT3008 datasheet",
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/3008fc.pdf"
+    },
+    {
+      "title": "ExpressLRS receiver wiring",
+      "url": "https://www.expresslrs.org/quick-start/receivers/wiring-up/"
+    },
+    {
+      "title": "ExpressLRS flight controller configuration",
+      "url": "https://www.expresslrs.org/quick-start/receivers/configuring-fc/"
+    },
+    {
+      "title": "Happymodel EP2 TCXO specifications",
+      "url": "https://www.happymodel.cn/index.php/2022/11/07/2-4g-elrs-ep1-ep2-ep1dual-tcxo-receiver/"
+    },
+    "https://gct.co/connector/usb4105",
+    "https://www.ti.com/lit/ds/symlink/tps25200.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps3700.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74lvc1g57.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf",
+    "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4079.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps61040.pdf"
+  ],
+  "input": "output/butterfly-v3-flight/mainboard-v0.3/design.json",
+  "output": "output/butterfly-v3-flight/mainboard-v0.3/eda/Butterfly-V3-MB0.3-usb-interlock-review.epro2"
+}

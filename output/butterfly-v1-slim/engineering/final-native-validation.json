@@ -1,0 +1,250 @@
+{
+  "schema": "butterfly.slim-final-native-validation/1",
+  "verifiedAtUtc": "2026-09-07T18:24:54.781219+00:00",
+  "passed": true,
+  "scope": "Read-only inspection of official GUI native export: independent project IDs, board/stack, schematic values/fonts and preserved V1 pad-net assignments. Actual geometric GUI pad validation is a separate report. No routing, manufacturing or flight approval.",
+  "guiExport": {
+    "path": "exports/Butterfly-V1-Slim-GUI-verified.epro2",
+    "sha256": "7af1721393b3763f224f8bfcca783c4f5c39dbd0a04c914382edeed116e0bc14",
+    "nativeLog": "Butterfly_V1_Slim.epru"
+  },
+  "checks": {
+    "documentCounts": true,
+    "pcb52Components": true,
+    "pcb183PadNetRecords": true,
+    "allPadNetAssignmentsPreservedFromV1": true,
+    "outline10x28mm": true,
+    "fourCopperLayers": true,
+    "physicalStackNominal0p4mm": true,
+    "physicalStackUnchangedFromV1": true,
+    "threeSchematicPagesAnd52Components": true,
+    "correctedSchematicValuesPreserved": true,
+    "noHugeSchematicAttributeFonts": true,
+    "v1SourceFileSha256Unchanged": true,
+    "allLocalDocumentUuidsIndependent": true,
+    "boardAndSchematicAssociationsValid": true,
+    "projectTitleSlim": true,
+    "stillUnrouted": true,
+    "noGerberInPackage": true
+  },
+  "details": {
+    "documentCounts": {
+      "FOOTPRINT": 18,
+      "SYMBOL": 32,
+      "DEVICE": 32,
+      "BOARD": 1,
+      "SCH": 1,
+      "SCH_PAGE": 3,
+      "PCB": 1,
+      "CONFIG": 1,
+      "PANEL": 1,
+      "BLOB": 1
+    },
+    "pcb52Components": 52,
+    "pcb183PadNetRecords": 183,
+    "allPadNetAssignmentsPreservedFromV1": {
+      "records": 183,
+      "signatureSha256": "b521afdb68d1355fa8489ccb1aedec50219ab2096e29375ee5ed1b781ec8e482"
+    },
+    "outline10x28mm": {
+      "measuredMm": [
+        9.99999999996,
+        27.999999999887997
+      ],
+      "path": [
+        0,
+        0,
+        "L",
+        0,
+        1102.36220472,
+        393.7007874,
+        1102.36220472,
+        393.7007874,
+        0,
+        0,
+        0
+      ],
+      "locked": true,
+      "closed": true
+    },
+    "fourCopperLayers": [
+      {
+        "id": 1,
+        "name": "Top Layer",
+        "type": "TOP"
+      },
+      {
+        "id": 2,
+        "name": "Bottom Layer",
+        "type": "BOTTOM"
+      },
+      {
+        "id": 15,
+        "name": "Inner1",
+        "type": "SIGNAL"
+      },
+      {
+        "id": 16,
+        "name": "Inner2",
+        "type": "SIGNAL"
+      }
+    ],
+    "physicalStackNominal0p4mm": {
+      "totalConfiguredMm": 0.40004999999999996,
+      "targetNominalMm": 0.4,
+      "toleranceForNativeRoundingMm": 0.0001,
+      "rows": [
+        {
+          "id": 3,
+          "thicknessMil": 0,
+          "thicknessMm": 0.0,
+          "material": ""
+        },
+        {
+          "id": 7,
+          "thicknessMil": 0,
+          "thicknessMm": 0.0,
+          "material": ""
+        },
+        {
+          "id": 5,
+          "thicknessMil": 0.394,
+          "thicknessMm": 0.0100076,
+          "material": ""
+        },
+        {
+          "id": 1,
+          "thicknessMil": 1.378,
+          "thicknessMm": 0.035001199999999996,
+          "material": "Outer layer thickness 1oz"
+        },
+        {
+          "id": 361,
+          "thicknessMil": 3.15,
+          "thicknessMm": 0.08001,
+          "material": "1080 RC67% 3.3mil"
+        },
+        {
+          "id": 15,
+          "thicknessMil": 1.378,
+          "thicknessMm": 0.035001199999999996,
+          "material": "Inner layer thickness"
+        },
+        {
+          "id": 362,
+          "thicknessMil": 3.15,
+          "thicknessMm": 0.08001,
+          "material": "1.3mm H/HOZ Copper"
+        },
+        {
+          "id": 16,
+          "thicknessMil": 1.378,
+          "thicknessMm": 0.035001199999999996,
+          "material": "Inner layer thickness"
+        },
+        {
+          "id": 363,
+          "thicknessMil": 3.15,
+          "thicknessMm": 0.08001,
+          "material": "1080 RC67% 3.3mil"
+        },
+        {
+          "id": 2,
+          "thicknessMil": 1.378,
+          "thicknessMm": 0.035001199999999996,
+          "material": "Outer layer thickness 1oz"
+        },
+        {
+          "id": 6,
+          "thicknessMil": 0.394,
+          "thicknessMm": 0.0100076,
+          "material": ""
+        },
+        {
+          "id": 8,
+          "thicknessMil": 0,
+          "thicknessMm": 0.0,
+          "material": ""
+        },
+        {
+          "id": 4,
+          "thicknessMil": 0,
+          "thicknessMm": 0.0,
+          "material": ""
+        }
+      ]
+    },
+    "threeSchematicPagesAnd52Components": {
+      "pages": 3,
+      "components": 52
+    },
+    "correctedSchematicValuesPreserved": {
+      "C1": "100nF",
+      "C11": "1uF",
+      "C13": "100nF"
+    },
+    "noHugeSchematicAttributeFonts": [
+      {
+        "uuid": "37cf4b513f93eb04",
+        "title": "01_MCU_RF",
+        "numericFontSizeCount": 88,
+        "maximumNativeFontSize": 10,
+        "hugeAttributes": []
+      },
+      {
+        "uuid": "e48f6fd22725889b",
+        "title": "02_POWER_SERVO",
+        "numericFontSizeCount": 93,
+        "maximumNativeFontSize": 10,
+        "hugeAttributes": []
+      },
+      {
+        "uuid": "c705f776d1e26a16",
+        "title": "03_IMU_IO_SENSE",
+        "numericFontSizeCount": 76,
+        "maximumNativeFontSize": 10,
+        "hugeAttributes": []
+      }
+    ],
+    "v1SourceFileSha256Unchanged": {
+      "path": "output/butterfly-v1/eda/Butterfly-V1-flight-layout-draft.epro2",
+      "expected": "cfa5e1b891923a750f9a0a291a043be1a424bfa83c99b8891ba98625914ccb82",
+      "actual": "cfa5e1b891923a750f9a0a291a043be1a424bfa83c99b8891ba98625914ccb82"
+    },
+    "allLocalDocumentUuidsIndependent": {
+      "originalCount": 89,
+      "slimCount": 89,
+      "sharedNonReserved": []
+    },
+    "boardAndSchematicAssociationsValid": {
+      "pcb": "10d7c094f66013eb",
+      "board": "bdd0e0c5464e280f",
+      "schematic": "08960e2f8c7594ef"
+    },
+    "projectTitleSlim": {
+      "title": "Butterfly_V1_Slim",
+      "cbb_project": 0,
+      "editorVersion": "3.2.186",
+      "introduction": "",
+      "description": "",
+      "tags": "[]"
+    },
+    "stillUnrouted": {
+      "TRACK": 0,
+      "VIA": 0,
+      "FILL": 0,
+      "POUR": 0
+    },
+    "noGerberInPackage": [
+      "IMAGE/",
+      "IMAGE/c705f776d1e26a16.webp",
+      "IMAGE/e48f6fd22725889b.webp",
+      "IMAGE/37cf4b513f93eb04.webp",
+      "IMAGE/10d7c094f66013eb.webp",
+      "project2.json",
+      "Butterfly_V1_Slim.epru"
+    ]
+  },
+  "errors": [],
+  "mutations": "Only this JSON report is written. No project file or GUI state changed."
+}

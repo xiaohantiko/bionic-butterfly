@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1450" viewBox="0 0 1800 1450" role="img">
+<title>电源连接：逻辑与动力使用独立入口</title>
+<desc>2S输入经TPS62163变为5V，供接收机和AHCT缓冲及TLV75533，后者供3.3V器件。ACT_IN独立经过TPS22810及分流器供候选舵机，INA180测总电流。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="60" y="75" font-family="Arial Unicode MS" font-size="48" fill="#172430" text-anchor="start">电源连接：逻辑与动力使用独立入口</text>
+<text x="60" y="137" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">2S 为当前逻辑电源设计假设；5 V 支路不承担舵机动力，ACT_IN 电压必须另行匹配。</text>
+<polyline points="60,165 1740,165" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<text x="60" y="217" font-family="Arial Unicode MS" font-size="38" fill="#173E61" text-anchor="start">逻辑电源</text>
+<rect x="60" y="260" width="310" height="185" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="215" y="307" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">2S 逻辑入口</text>
+<text x="215" y="348" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">BAT_RAW / GND</text>
+<text x="215" y="387" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">设计范围 6.0-8.4 V</text>
+<text x="215" y="426" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">不是电池保护阈值</text>
+<rect x="440" y="260" width="310" height="185" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="595" y="307" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">U3 TPS62163</text>
+<text x="595" y="348" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">固定 5 V 降压</text>
+<text x="595" y="387" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">输入 / LC / 温升</text>
+<text x="595" y="426" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">仍需实板验证</text>
+<rect x="870" y="260" width="370" height="185" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1055" y="307" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">5 V 逻辑电源</text>
+<text x="1055" y="348" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">EP2 接收机</text>
+<text x="1055" y="387" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">U7/U8 AHCT 缓冲</text>
+<text x="1055" y="426" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">并供给 U4</text>
+<polyline points="370,352 440,352" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="440.00,352.00 423.64,359.50 423.64,344.50" fill="#173E61"/>
+<polyline points="750,352 870,352" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="870.00,352.00 853.64,359.50 853.64,344.50" fill="#173E61"/>
+<rect x="1340" y="260" width="400" height="185" rx="7" fill="white" stroke="#173E61" stroke-width="2.6" stroke-dasharray="10 7"/>
+<text x="1540" y="307" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">5 V 不供舵机动力</text>
+<text x="1540" y="348" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">1 A 是 U3 器件级上限</text>
+<text x="1540" y="387" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">500 mA 仅为设计预留</text>
+<text x="1540" y="426" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">板级负载能力待验证</text>
+<rect x="870" y="555" width="370" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1055" y="602" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">U4 TLV75533</text>
+<text x="1055" y="649" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">5 V → 3.3 V</text>
+<text x="1055" y="690" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">逻辑稳压支路</text>
+<rect x="1340" y="555" width="400" height="185" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1540" y="602" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">3.3 V 逻辑器件</text>
+<text x="1540" y="643" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">STM32 主控 / IMU</text>
+<text x="1540" y="682" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">U9 开漏反相器</text>
+<text x="1540" y="721" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">INA180 电流检测</text>
+<polyline points="1055,445 1055,555" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1055.00,555.00 1047.50,538.64 1062.50,538.64" fill="#173E61"/>
+<polyline points="1240,632 1340,632" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1340.00,632.00 1323.64,639.50 1323.64,624.50" fill="#173E61"/>
+<text x="60" y="568" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">电池总压与中点分别分压到 ADC。</text>
+<text x="60" y="619" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">BAT_MID 是采样点，不能当作 MCU 地。</text>
+<text x="60" y="670" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">逻辑电源失电时的回灌仍需验证。</text>
+<polyline points="60,802 1740,802" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<text x="60" y="857" font-family="Arial Unicode MS" font-size="38" fill="#173E61" text-anchor="start">独立匹配的动力输入</text>
+<rect x="60" y="900" width="310" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="215" y="947" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">ACT_IN / GND</text>
+<text x="215" y="994" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">独立外部匹配电源</text>
+<text x="215" y="1035" font-family="Arial Unicode MS" font-size="30" fill="#172430" text-anchor="middle">具体电压、电流未定</text>
+<rect x="440" y="900" width="310" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="595" y="947" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">U5 TPS22810</text>
+<text x="595" y="994" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">动力负载开关</text>
+<text x="595" y="1035" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">上电默认关闭</text>
+<rect x="870" y="900" width="230" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="985" y="947" font-family="Arial Unicode MS" font-size="30" fill="#173E61" text-anchor="middle">10 mΩ 分流器</text>
+<text x="985" y="994" font-family="Arial Unicode MS" font-size="30" fill="#172430" text-anchor="middle">高边测量</text>
+<text x="985" y="1035" font-family="Arial Unicode MS" font-size="30" fill="#172430" text-anchor="middle">Kelvin 取样</text>
+<rect x="1330" y="900" width="410" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1535" y="947" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">左右候选位置舵机</text>
+<text x="1535" y="994" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">ACT_V 供电</text>
+<text x="1535" y="1035" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">执行器与电压未定型</text>
+<polyline points="370,977 440,977" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="440.00,977.00 423.64,984.50 423.64,969.50" fill="#173E61"/>
+<polyline points="750,977 870,977" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="870.00,977.00 853.64,984.50 853.64,969.50" fill="#173E61"/>
+<polyline points="1100,977 1330,977" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1330.00,977.00 1313.64,984.50 1313.64,969.50" fill="#173E61"/>
+<rect x="820" y="1155" width="410" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1025" y="1202" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">U6 INA180A2</text>
+<text x="1025" y="1249" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">增益 50，约 0.5 V/A</text>
+<text x="1025" y="1290" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">测量两路总电流</text>
+<rect x="1330" y="1155" width="410" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1535" y="1202" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">U1 / PB0 / ADC8</text>
+<text x="1535" y="1249" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">读取电流信号</text>
+<text x="1535" y="1290" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">不是硬件限流器</text>
+<polyline points="805,977 805,1100 953,1100 953,1155" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="953.00,1155.00 945.50,1138.64 960.50,1138.64" fill="#173E61"/>
+<polyline points="1160,977 1160,1100 1100,1100 1100,1155" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1100.00,1155.00 1092.50,1138.64 1107.50,1138.64" fill="#173E61"/>
+<polyline points="1230,1232 1330,1232" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1330.00,1232.00 1313.64,1239.50 1313.64,1224.50" fill="#173E61"/>
+<text x="1280" y="1180" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">ADC</text>
+<text x="60" y="1376" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">所有支路共地；ACT_IN 与 BAT_RAW 没有自动连通，不能根据 U5 的额定值给未知舵机供电。</text>
+</svg>

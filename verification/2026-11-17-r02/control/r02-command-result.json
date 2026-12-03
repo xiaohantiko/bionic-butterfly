@@ -1,0 +1,422 @@
+{
+  "evidence_type": "host simulation",
+  "physical_measurements": null,
+  "flight_status": "unverified",
+  "limits": "Two common drive axes; no separate motion, wing interaction, balancing flight, or measured load.",
+  "r02_panels_per_side": {
+    "fore": {
+      "area_m2": 0.03572284954519675,
+      "area_moment2_m4": 0.001014503296652321,
+      "area_moment3_m5": 0.00020685155756835285
+    },
+    "hind": {
+      "area_m2": 0.015378763846682004,
+      "area_moment2_m4": 0.00024753896520817326,
+      "area_moment3_m5": 3.889849671097226e-05
+    }
+  },
+  "aggregate_aero_model": {
+    "area_m2": 0.10220322678375751,
+    "area_r2_m": 0.15715190255594091,
+    "area_moment3_m5": 0.0002457500542793251,
+    "weight_n": 0.34323275000000003,
+    "rho": 1.17
+  },
+  "estimated_inertia_per_side_kg_m2": 4.8921006468923204e-05,
+  "fault_checkpoints": [
+    {
+      "time_s": 0.0,
+      "reason": "NEEDS_VALID_ARM_LOW",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.01,
+      "reason": "NEEDS_VALID_ARM_LOW",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.02,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.03,
+      "reason": "ARM_REJECTED_HIGH_THROTTLE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.04,
+      "reason": "NEEDS_VALID_ARM_LOW",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.05,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.06,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.1,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1633,
+        "right": 1380
+      }
+    },
+    {
+      "time_s": 0.12,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1678,
+        "right": 1326
+      }
+    },
+    {
+      "time_s": 0.36,
+      "reason": "COMMAND_TIMEOUT",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.37,
+      "reason": "NEEDS_VALID_ARM_LOW",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.38,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.39,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.4,
+      "reason": "USB_VBUS_PRESENT_SIMULATED_LOCK",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.41,
+      "reason": "NEEDS_VALID_ARM_LOW",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.42,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.43,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.44,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.45,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.46,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.47,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.48,
+      "reason": "LINK_LOST",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.49,
+      "reason": "LINK_LOST",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.5,
+      "reason": "NEEDS_VALID_ARM_LOW",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.51,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.52,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.53,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.54,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.55,
+      "reason": "LINK_LOST",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.56,
+      "reason": "NEEDS_VALID_ARM_LOW",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.57,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    },
+    {
+      "time_s": 0.58,
+      "reason": "SIMULATED_TARGETS_ACTIVE",
+      "virtual_pwm_us": {
+        "left": 1520,
+        "right": 1520
+      }
+    },
+    {
+      "time_s": 0.59,
+      "reason": "ARM_LOW_SEEN_WAIT_NEW_EDGE",
+      "virtual_pwm_us": null
+    }
+  ],
+  "elapsed_s_per_replay": 65,
+  "trace_rows": 1969,
+  "cases": {
+    "straight_7p4V": {
+      "elapsed_simulated_s": 65,
+      "analysis_start_s": 5,
+      "commanded_wing_cap_deg": 50,
+      "neutral_command_half_amplitude_deg": 40.0,
+      "frequency_hz": 2.5,
+      "full_steering_required_rate_deg_s": 785.3981633974482,
+      "integrator_substeps_per_pwm_frame": 3,
+      "drive_assumptions": {
+        "voltage": 7.4,
+        "wing_mass_radius_m": 0.12364390207987816,
+        "drag_coefficient": 1.2,
+        "servo_bandwidth_hz": 12.0,
+        "factor": 1.0
+      },
+      "sides": {
+        "left": {
+          "target_half_range_deg": 40.0,
+          "simulated_half_range_deg": 38.78598567142241,
+          "tracking_rmse_deg": 10.54973140175097,
+          "torque_clip_pct": 0.0,
+          "peak_simulated_rate_deg_s": 585.1427858137157,
+          "positive_shaft_work_j": 5.139489166407521
+        },
+        "right": {
+          "target_half_range_deg": 40.0,
+          "simulated_half_range_deg": 38.78598567142241,
+          "tracking_rmse_deg": 10.54973140175097,
+          "torque_clip_pct": 0.0,
+          "peak_simulated_rate_deg_s": 585.1427858137157,
+          "positive_shaft_work_j": 5.139489166407521
+        }
+      },
+      "force_screen": [
+        {
+          "assumed_forward_speed_m_s": 0.0,
+          "qS_N": 0.08141636884314948,
+          "required_effective_Cz_weight": 4.215770794952129,
+          "required_effective_Cz_20pct_reserve": 5.0589249539425545
+        },
+        {
+          "assumed_forward_speed_m_s": 1.0,
+          "qS_N": 0.14120525651164761,
+          "required_effective_Cz_weight": 2.4307363513176843,
+          "required_effective_Cz_20pct_reserve": 2.916883621581221
+        },
+        {
+          "assumed_forward_speed_m_s": 2.0,
+          "qS_N": 0.32057191951714203,
+          "required_effective_Cz_weight": 1.0706887568848533,
+          "required_effective_Cz_20pct_reserve": 1.2848265082618238
+        },
+        {
+          "assumed_forward_speed_m_s": 3.0,
+          "qS_N": 0.6195163578596328,
+          "required_effective_Cz_weight": 0.5540333933809835,
+          "required_effective_Cz_20pct_reserve": 0.6648400720571801
+        }
+      ],
+      "left_dominant_samples": 0,
+      "right_dominant_samples": 0,
+      "pitch_offset_samples": 0,
+      "lost_pwm_frames_after_0p11s": 0,
+      "final_virtual_pwm_disabled": true
+    },
+    "straight_6V_derated": {
+      "elapsed_simulated_s": 65,
+      "analysis_start_s": 5,
+      "commanded_wing_cap_deg": 50,
+      "neutral_command_half_amplitude_deg": 40.0,
+      "frequency_hz": 2.5,
+      "full_steering_required_rate_deg_s": 785.3981633974482,
+      "integrator_substeps_per_pwm_frame": 3,
+      "drive_assumptions": {
+        "voltage": 6.0,
+        "wing_mass_radius_m": 0.16,
+        "drag_coefficient": 1.6,
+        "servo_bandwidth_hz": 9.0,
+        "factor": 0.75
+      },
+      "sides": {
+        "left": {
+          "target_half_range_deg": 40.0,
+          "simulated_half_range_deg": 37.027591117307296,
+          "tracking_rmse_deg": 15.300529944679251,
+          "torque_clip_pct": 42.34234234234234,
+          "peak_simulated_rate_deg_s": 490.78949177983657,
+          "positive_shaft_work_j": 5.637382566992371
+        },
+        "right": {
+          "target_half_range_deg": 40.0,
+          "simulated_half_range_deg": 37.027591117307296,
+          "tracking_rmse_deg": 15.300529944679251,
+          "torque_clip_pct": 42.34234234234234,
+          "peak_simulated_rate_deg_s": 490.78949177983657,
+          "positive_shaft_work_j": 5.637382566992371
+        }
+      },
+      "force_screen": [
+        {
+          "assumed_forward_speed_m_s": 0.0,
+          "qS_N": 0.07171680234355593,
+          "required_effective_Cz_weight": 4.785946093298469,
+          "required_effective_Cz_20pct_reserve": 5.743135311958163
+        },
+        {
+          "assumed_forward_speed_m_s": 1.0,
+          "qS_N": 0.13150569001205406,
+          "required_effective_Cz_weight": 2.6100220451946883,
+          "required_effective_Cz_20pct_reserve": 3.1320264542336256
+        },
+        {
+          "assumed_forward_speed_m_s": 2.0,
+          "qS_N": 0.31087235301754845,
+          "required_effective_Cz_weight": 1.1040954483997645,
+          "required_effective_Cz_20pct_reserve": 1.3249145380797172
+        },
+        {
+          "assumed_forward_speed_m_s": 3.0,
+          "qS_N": 0.6098167913600392,
+          "required_effective_Cz_weight": 0.5628456855615731,
+          "required_effective_Cz_20pct_reserve": 0.6754148226738876
+        }
+      ],
+      "left_dominant_samples": 0,
+      "right_dominant_samples": 0,
+      "pitch_offset_samples": 0,
+      "lost_pwm_frames_after_0p11s": 0,
+      "final_virtual_pwm_disabled": true
+    },
+    "full_turn_7p4V": {
+      "elapsed_simulated_s": 65,
+      "analysis_start_s": 5,
+      "commanded_wing_cap_deg": 50,
+      "neutral_command_half_amplitude_deg": 40.0,
+      "frequency_hz": 2.5,
+      "full_steering_required_rate_deg_s": 785.3981633974482,
+      "integrator_substeps_per_pwm_frame": 3,
+      "drive_assumptions": {
+        "voltage": 7.4,
+        "wing_mass_radius_m": 0.12364390207987816,
+        "drag_coefficient": 1.2,
+        "servo_bandwidth_hz": 12.0,
+        "factor": 1.0
+      },
+      "sides": {
+        "left": {
+          "target_half_range_deg": 50.0,
+          "simulated_half_range_deg": 48.20616499324524,
+          "tracking_rmse_deg": 10.754098807160085,
+          "torque_clip_pct": 0.0,
+          "peak_simulated_rate_deg_s": 721.8479491134677,
+          "positive_shaft_work_j": 5.434398107324959
+        },
+        "right": {
+          "target_half_range_deg": 50.0,
+          "simulated_half_range_deg": 48.203722408677606,
+          "tracking_rmse_deg": 10.747978390349441,
+          "torque_clip_pct": 0.0,
+          "peak_simulated_rate_deg_s": 721.964156814066,
+          "positive_shaft_work_j": 5.4292621456386945
+        }
+      },
+      "force_screen": [
+        {
+          "assumed_forward_speed_m_s": 0.0,
+          "qS_N": 0.0831073406456638,
+          "required_effective_Cz_weight": 4.129993179103229,
+          "required_effective_Cz_20pct_reserve": 4.955991814923874
+        },
+        {
+          "assumed_forward_speed_m_s": 1.0,
+          "qS_N": 0.14289622831416193,
+          "required_effective_Cz_weight": 2.4019720747659754,
+          "required_effective_Cz_20pct_reserve": 2.88236648971917
+        },
+        {
+          "assumed_forward_speed_m_s": 2.0,
+          "qS_N": 0.32226289131965635,
+          "required_effective_Cz_weight": 1.0650706589097887,
+          "required_effective_Cz_20pct_reserve": 1.2780847906917463
+        },
+        {
+          "assumed_forward_speed_m_s": 3.0,
+          "qS_N": 0.6212073296621471,
+          "required_effective_Cz_weight": 0.5525252739478659,
+          "required_effective_Cz_20pct_reserve": 0.663030328737439
+        }
+      ],
+      "left_dominant_samples": 3330,
+      "right_dominant_samples": 3330,
+      "pitch_offset_samples": 6660,
+      "lost_pwm_frames_after_0p11s": 0,
+      "final_virtual_pwm_disabled": true
+    }
+  }
+}

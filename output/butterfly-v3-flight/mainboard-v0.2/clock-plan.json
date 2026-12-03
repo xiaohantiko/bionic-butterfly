@@ -1,0 +1,53 @@
+{
+  "author": "赵栩晗",
+  "date": "2026-09-08",
+  "design_revision": "V3-MB-0.2",
+  "status": "design_requirements_not_executable_firmware",
+  "hse_hz_candidate": 8000000,
+  "hse_part_selected": true,
+  "pll": {
+    "M": 8,
+    "N": 336,
+    "P": 4,
+    "Q": 7
+  },
+  "sysclk_hz": 84000000,
+  "ahb_divisor": 1,
+  "apb1_divisor": 2,
+  "apb1_hz": 42000000,
+  "apb2_divisor": 1,
+  "apb2_hz": 84000000,
+  "tim4_hz": 84000000,
+  "tim4_ch1_ch2_share_period": true,
+  "usart1_brr": 200,
+  "usart1_ideal_baud": 420000,
+  "spi1_initial_divisor": 16,
+  "spi1_initial_hz": 5250000,
+  "spi1_mode": 3,
+  "adc_common_prescaler_required": 4,
+  "adc_clock_hz": 21000000,
+  "adc_max_hz": 36000000,
+  "adc_sample_time_cycles": null,
+  "firmware_implemented": false,
+  "hardware_tested": false,
+  "notes": [
+    "ADC /2 would be 42 MHz and exceed 36 MHz; explicitly program /4.",
+    "ADC acquisition time and source impedance need measurement; an unspecified value does not mean default is accepted.",
+    "Crystal selected; load capacitors/drive/startup still require PCB qualification.",
+    "Set VOS with PLL disabled, configure Flash latency and read back before 84MHz switch; check ready flags with timeouts. Do not wait indefinitely for VOSRDY with PLL off.",
+    "2WS at 84MHz assumes VDD>=2.7V; brownout/reset supervision still requires closure.",
+    "ADC /4=21MHz assumes VDDA>=2.4V; ADC sample cycles and unpowered behavior remain unresolved."
+  ],
+  "hse_part": "ECS-80-12-30-JGN-TR",
+  "hse_hardware_qualified": false,
+  "voltage_scale": 1,
+  "pwr_cr_vos_bits": "11",
+  "flash_latency_ws": 2,
+  "flash_latency_supply_range_v": [
+    2.7,
+    3.6
+  ],
+  "adc_ccr_adcpre_bits": "01",
+  "hse_mode": "crystal",
+  "rcc_cr_hsebyp": 0
+}

@@ -1,0 +1,398 @@
+[
+  {
+    "ref": "U1",
+    "value": "STM32F411CEU6",
+    "sheet": "core",
+    "pins": [
+      {
+        "number": "1",
+        "name": "VBAT",
+        "net": "3V3",
+        "type": "Passive"
+      },
+      {
+        "number": "2",
+        "name": "PC13",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "3",
+        "name": "PC14-OSC32_IN",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "4",
+        "name": "PC15-OSC32_OUT",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "5",
+        "name": "PH0-OSC_IN",
+        "net": "HSE_IN",
+        "type": "Passive"
+      },
+      {
+        "number": "6",
+        "name": "PH1-OSC_OUT",
+        "net": "HSE_OUT",
+        "type": "Passive"
+      },
+      {
+        "number": "7",
+        "name": "NRST",
+        "net": "NRST",
+        "type": "IN"
+      },
+      {
+        "number": "8",
+        "name": "VSSA/VREF−",
+        "net": "GND",
+        "type": "Passive"
+      },
+      {
+        "number": "9",
+        "name": "VDDA/VREF+",
+        "net": "VDDA",
+        "type": "Passive"
+      },
+      {
+        "number": "10",
+        "name": "PA0",
+        "net": "VBAT_ADC",
+        "type": "IN"
+      },
+      {
+        "number": "11",
+        "name": "PA1",
+        "net": "VMID_ADC",
+        "type": "IN"
+      },
+      {
+        "number": "12",
+        "name": "PA2",
+        "net": "LOG_TX",
+        "type": "OUT"
+      },
+      {
+        "number": "13",
+        "name": "PA3",
+        "net": "LOG_RX",
+        "type": "IN"
+      },
+      {
+        "number": "14",
+        "name": "PA4",
+        "net": "IMU_CS",
+        "type": "OUT"
+      },
+      {
+        "number": "15",
+        "name": "PA5",
+        "net": "SPI_SCK",
+        "type": "OUT"
+      },
+      {
+        "number": "16",
+        "name": "PA6",
+        "net": "SPI_MISO",
+        "type": "IN"
+      },
+      {
+        "number": "17",
+        "name": "PA7",
+        "net": "SPI_MOSI",
+        "type": "OUT"
+      },
+      {
+        "number": "18",
+        "name": "PB0",
+        "net": "CURRENT_ADC",
+        "type": "IN"
+      },
+      {
+        "number": "19",
+        "name": "PB1",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "20",
+        "name": "PB2",
+        "net": "BOOT1",
+        "type": "IN"
+      },
+      {
+        "number": "21",
+        "name": "PB10",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "22",
+        "name": "VCAP_1",
+        "net": "VCAP1",
+        "type": "Passive"
+      },
+      {
+        "number": "23",
+        "name": "VSS",
+        "net": "GND",
+        "type": "Passive"
+      },
+      {
+        "number": "24",
+        "name": "VDD",
+        "net": "3V3",
+        "type": "Passive"
+      },
+      {
+        "number": "25",
+        "name": "PB12",
+        "net": "ACT_PWR_EN",
+        "type": "OUT"
+      },
+      {
+        "number": "26",
+        "name": "PB13",
+        "net": "ACT_SIG_EN",
+        "type": "OUT"
+      },
+      {
+        "number": "27",
+        "name": "PB14",
+        "net": "5V_PG",
+        "type": "IN"
+      },
+      {
+        "number": "28",
+        "name": "PB15",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "29",
+        "name": "PA8",
+        "net": "IMU_INT",
+        "type": "IN"
+      },
+      {
+        "number": "30",
+        "name": "PA9",
+        "net": "CRSF_TX_MCU",
+        "type": "OUT"
+      },
+      {
+        "number": "31",
+        "name": "PA10",
+        "net": "CRSF_RX_MCU",
+        "type": "IN"
+      },
+      {
+        "number": "32",
+        "name": "PA11",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "33",
+        "name": "PA12",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "34",
+        "name": "PA13",
+        "net": "SWDIO",
+        "type": "BI"
+      },
+      {
+        "number": "35",
+        "name": "VSS",
+        "net": "GND",
+        "type": "Passive"
+      },
+      {
+        "number": "36",
+        "name": "VDD",
+        "net": "3V3",
+        "type": "Passive"
+      },
+      {
+        "number": "37",
+        "name": "PA14",
+        "net": "SWCLK",
+        "type": "Passive"
+      },
+      {
+        "number": "38",
+        "name": "PA15",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "39",
+        "name": "PB3",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "40",
+        "name": "PB4",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "41",
+        "name": "PB5",
+        "net": null,
+        "type": "Passive"
+      },
+      {
+        "number": "42",
+        "name": "PB6",
+        "net": "PWM_L_MCU",
+        "type": "OUT"
+      },
+      {
+        "number": "43",
+        "name": "PB7",
+        "net": "PWM_R_MCU",
+        "type": "OUT"
+      },
+      {
+        "number": "44",
+        "name": "BOOT0",
+        "net": "BOOT0",
+        "type": "IN"
+      },
+      {
+        "number": "45",
+        "name": "PB8",
+        "net": "FB_SCL",
+        "type": "BI"
+      },
+      {
+        "number": "46",
+        "name": "PB9",
+        "net": "FB_SDA",
+        "type": "BI"
+      },
+      {
+        "number": "47",
+        "name": "VSS",
+        "net": "GND",
+        "type": "Passive"
+      },
+      {
+        "number": "48",
+        "name": "VDD",
+        "net": "3V3",
+        "type": "Passive"
+      },
+      {
+        "number": "EP",
+        "name": "exposed pad",
+        "net": "GND",
+        "type": "Passive"
+      }
+    ],
+    "footprint_candidate": "UFQFPN-48 7x7mm + EP; EP mapping not yet bound",
+    "note": "84MHz HSE/PLL design. Single VCAP1 requires 4.7uF. Pin numbering from ST DS10314."
+  },
+  {
+    "ref": "U2",
+    "value": "LSM6DSOTR",
+    "sheet": "sense",
+    "pins": [
+      {
+        "number": "1",
+        "name": "SDO/SA0",
+        "net": "SPI_MISO",
+        "type": "OUT"
+      },
+      {
+        "number": "2",
+        "name": "SDx",
+        "net": "GND",
+        "type": "BI"
+      },
+      {
+        "number": "3",
+        "name": "SCx",
+        "net": "GND",
+        "type": "OUT"
+      },
+      {
+        "number": "4",
+        "name": "INT1",
+        "net": "IMU_INT",
+        "type": "OUT"
+      },
+      {
+        "number": "5",
+        "name": "VDDIO",
+        "net": "3V3",
+        "type": "Passive"
+      },
+      {
+        "number": "6",
+        "name": "GND",
+        "net": "GND",
+        "type": "Passive"
+      },
+      {
+        "number": "7",
+        "name": "GND",
+        "net": "GND",
+        "type": "Passive"
+      },
+      {
+        "number": "8",
+        "name": "VDD",
+        "net": "3V3",
+        "type": "Passive"
+      },
+      {
+        "number": "9",
+        "name": "INT2",
+        "net": null,
+        "type": "OUT"
+      },
+      {
+        "number": "10",
+        "name": "OCS_Aux",
+        "net": null,
+        "type": "IN"
+      },
+      {
+        "number": "11",
+        "name": "SDO_Aux",
+        "net": null,
+        "type": "OUT"
+      },
+      {
+        "number": "12",
+        "name": "CS",
+        "net": "IMU_CS",
+        "type": "IN"
+      },
+      {
+        "number": "13",
+        "name": "SCL/SPC",
+        "net": "SPI_SCK",
+        "type": "IN"
+      },
+      {
+        "number": "14",
+        "name": "SDA/SDI",
+        "net": "SPI_MOSI",
+        "type": "IN"
+      }
+    ],
+    "footprint_candidate": "LGA-14L 2.5x3mm",
+    "note": "Primary 4-wire SPI, clock mode3, 5.25MHz initial clock. Auxiliary pins per DS12140."
+  }
+]

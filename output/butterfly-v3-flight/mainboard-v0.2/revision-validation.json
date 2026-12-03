@@ -1,0 +1,30 @@
+{
+  "author": "赵栩晗",
+  "revision": "V3-MB-0.2",
+  "status": "SAVED_DATA_ARITHMETIC_CHECKS_PASS",
+  "design_sha256": "f6f1329d77025e6703e74284b74eef9dd56d3bd2fb0dd1034146abf25a444af3",
+  "signal_nominal_v": 4.499948,
+  "signal_conditional_static_envelope_v": [
+    4.401062336363637,
+    4.599265263963963
+  ],
+  "envelope_limits": "Uses 25 C bias-current bound and initial resistor tolerance. TCR, full-temperature and dynamic peaks remain unqualified.",
+  "short_to_ground_current_each_a_at_assumed_5v": [
+    0.01074575542660649,
+    0.01074575542660649
+  ],
+  "two_shorts_exceed_20ma_regulation_budget": true,
+  "powered_battery_adc_v": 2.0842105263157893,
+  "powered_midpoint_adc_v": 1.3722772277227724,
+  "computed_sysclk_hz": 84000000.0,
+  "computed_adc_hz": 21000000.0,
+  "native_erc_run": false,
+  "pcb_drc_run": false,
+  "electrical_simulation_run": false,
+  "hardware_tested": false,
+  "manufacturing_ready": false,
+  "limits": [
+    "Arithmetic from saved component values only.",
+    "Power-off injection, exact actuator compatibility, protection and capacitance qualification remain open."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-03",
+  "scope": "本轮改动的 5 份历史文件。archive 是存档原件的实际字节数与 SHA-256，public 是当前公开副本。路径相对于仓库根目录。",
+  "files": {
+    "output/docx/butterfly-engineering-report-v1.docx": {
+      "archive": {
+        "bytes": 1148662,
+        "sha256": "5af800f367f83f77be6c1c9ec0dad2f474cb24c5b6e43312cf5e0bd95d32324b"
+      },
+      "public": {
+        "bytes": 1148623,
+        "sha256": "3260ce50f73b07cbe4aa878f63e7fba9c3512eaa9e59288c03726eedd4ce509a",
+        "relative_links_checked": 4
+      }
+    },
+    "output/docx/butterfly-engineering-operations-v1-1.docx": {
+      "archive": {
+        "bytes": 1156131,
+        "sha256": "dce1b9d13dc8fe40b6d715e7f2d6bc4ebbd5ca73a9315fc43c510eb20a233e81"
+      },
+      "public": {
+        "bytes": 1156092,
+        "sha256": "48cb231fa90014e8ca3fcef0546afa4cad641f6d7d996963992f988f95d1455c",
+        "relative_links_checked": 5
+      }
+    },
+    "output/docx/butterfly-beginner-two-week-guide-v1-0.docx": {
+      "archive": {
+        "bytes": 52805,
+        "sha256": "85a9f70614807087c3bae7b7d3245bec54d8780bdfc48590fc1ba6d2cd265581"
+      },
+      "public": {
+        "bytes": 52790,
+        "sha256": "e42044f2133dca7f510b35d60ce46f4ede18580b7b915955511d7db03829b926",
+        "relative_links_checked": 0
+      }
+    },
+    "output/pdf/butterfly-beginner-two-week-guide-v1-0.pdf": {
+      "archive": {
+        "bytes": 854611,
+        "sha256": "2faac06f702efc745ecfc02288e83c0b5d97a41f229402b323b079ccb6ff289b"
+      },
+      "public": {
+        "bytes": 499334,
+        "sha256": "801a06394f0a8df3dc41b8a35da43f7061b7454b1712eac35992df3c678e7fb9",
+        "pages": 8
+      }
+    },
+    "output/pdf/butterfly-v3-mainboard.pdf": {
+      "archive": {
+        "bytes": 309538,
+        "sha256": "f5bf938e3d16ae842bdbac2ad930284cfc358a2d353b57d3923b479b0e99a4a4"
+      },
+      "public": {
+        "bytes": 221805,
+        "sha256": "506d774308a0569ca4f9f4e92494084e16fd4e73ec6818405530dcc68188ebaa",
+        "pages": 5
+      }
+    }
+  }
+}

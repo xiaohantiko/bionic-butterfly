@@ -1,0 +1,52 @@
+{
+  "wing-loading": {
+    "file": "equation-wing-loading.png",
+    "insert_width_in": 0.9058,
+    "insert_height_in": 0.4454,
+    "math_font_pt": 13,
+    "width_px": 543,
+    "height_px": 267,
+    "dpi": 600,
+    "background": "white"
+  },
+  "flapping": {
+    "file": "equation-flapping.png",
+    "insert_width_in": 2.9853,
+    "insert_height_in": 0.6686,
+    "math_font_pt": 13,
+    "width_px": 1791,
+    "height_px": 401,
+    "dpi": 600,
+    "background": "white"
+  },
+  "torque": {
+    "file": "equation-torque.png",
+    "insert_width_in": 3.6339,
+    "insert_height_in": 0.8383,
+    "math_font_pt": 13,
+    "width_px": 2180,
+    "height_px": 503,
+    "dpi": 600,
+    "background": "white"
+  },
+  "similarity": {
+    "file": "equation-similarity.png",
+    "insert_width_in": 2.5381,
+    "insert_height_in": 0.8088,
+    "math_font_pt": 13,
+    "width_px": 1523,
+    "height_px": 485,
+    "dpi": 600,
+    "background": "white"
+  },
+  "energy": {
+    "file": "equation-energy.png",
+    "insert_width_in": 2.6635,
+    "insert_height_in": 0.82,
+    "math_font_pt": 13,
+    "width_px": 1598,
+    "height_px": 492,
+    "dpi": 600,
+    "background": "white"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "top_shell_ground_only.stl": {
+    "triangles": 4652,
+    "bounds_mm": [
+      [
+        -12.987954139709473,
+        -39.987953186035156,
+        0.0
+      ],
+      [
+        12.987954139709473,
+        39.987953186035156,
+        13.987954139709473
+      ]
+    ],
+    "size_mm": [
+      25.97591,
+      79.97591,
+      13.98795
+    ],
+    "signed_volume_mm3": 2152.158232,
+    "every_edge_has_two_incident_faces": true
+  },
+  "bottom_shell_ground_only.stl": {
+    "triangles": 4652,
+    "bounds_mm": [
+      [
+        -12.987954139709473,
+        -39.987953186035156,
+        -13.987954139709473
+      ],
+      [
+        12.987954139709473,
+        39.987953186035156,
+        0.0
+      ]
+    ],
+    "size_mm": [
+      25.97591,
+      79.97591,
+      13.98795
+    ],
+    "signed_volume_mm3": 2152.158232,
+    "every_edge_has_two_incident_faces": true
+  },
+  "pcb_placeholder.stl": {
+    "triangles": 12,
+    "bounds_mm": [
+      [
+        -11.0,
+        -7.0,
+        -0.20000000298023224
+      ],
+      [
+        11.0,
+        7.0,
+        0.20000000298023224
+      ]
+    ],
+    "size_mm": [
+      22.0,
+      14.0,
+      0.4
+    ],
+    "signed_volume_mm3": 123.200002,
+    "every_edge_has_two_incident_faces": true
+  },
+  "controller_top.stl": {
+    "triangles": 5728,
+    "bounds_mm": [
+      [
+        -64.98554229736328,
+        -42.48554611206055,
+        0.0
+      ],
+      [
+        64.98554229736328,
+        42.48554611206055,
+        14.98554515838623
+      ]
+    ],
+    "size_mm": [
+      129.97108,
+      84.97109,
+      14.98555
+    ],
+    "signed_volume_mm3": 26299.038282,
+    "every_edge_has_two_incident_faces": true
+  },
+  "controller_bottom.stl": {
+    "triangles": 4724,
+    "bounds_mm": [
+      [
+        -64.98554229736328,
+        -42.48554611206055,
+        -14.98554515838623
+      ],
+      [
+        64.98554229736328,
+        42.48554611206055,
+        0.0
+      ]
+    ],
+    "size_mm": [
+      129.97108,
+      84.97109,
+      14.98555
+    ],
+    "signed_volume_mm3": 28292.608109,
+    "every_edge_has_two_incident_faces": true
+  },
+  "top_shell_film_012_concept.stl": {
+    "triangles": 4738,
+    "bounds_mm": [
+      [
+        -12.987954139709473,
+        -39.987953186035156,
+        0.0
+      ],
+      [
+        12.987954139709473,
+        39.987953186035156,
+        13.987954139709473
+      ]
+    ],
+    "size_mm": [
+      25.97591,
+      79.97591,
+      13.98795
+    ],
+    "signed_volume_mm3": 440.631862,
+    "every_edge_has_two_incident_faces": true
+  },
+  "bottom_shell_film_012_concept.stl": {
+    "triangles": 4728,
+    "bounds_mm": [
+      [
+        -12.987954139709473,
+        -39.987953186035156,
+        -13.987954139709473
+      ],
+      [
+        12.987954139709473,
+        39.987953186035156,
+        0.0
+      ]
+    ],
+    "size_mm": [
+      25.97591,
+      79.97591,
+      13.98795
+    ],
+    "signed_volume_mm3": 440.631853,
+    "every_edge_has_two_incident_faces": true
+  }
+}

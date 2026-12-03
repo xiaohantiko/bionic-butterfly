@@ -1,0 +1,38 @@
+test_arm_produces_no_pulse (test_bench_core.CoreTests) ... ok
+test_center_test (test_bench_core.CoreTests) ... ok
+test_challenge_expiration (test_bench_core.CoreTests) ... ok
+test_configure_while_running_faults (test_bench_core.CoreTests) ... ok
+test_duplicate_challenge_rejected (test_bench_core.CoreTests) ... ok
+test_duration_range_cannot_be_extended (test_bench_core.CoreTests) ... ok
+test_estop_latches_until_reset_and_reconfigure (test_bench_core.CoreTests) ... ok
+test_finite_and_bool_limits (test_bench_core.CoreTests) ... ok
+test_fragmented_lines_and_limits (test_bench_core.CoreTests) ... ok
+test_heartbeat_boundary (test_bench_core.CoreTests) ... ok
+test_latched_contact_blocks_configure_arm_and_run (test_bench_core.CoreTests) ... ok
+test_latched_status_preserves_physical_stability (test_bench_core.CoreTests) ... ok
+test_malformed_command_faults (test_bench_core.CoreTests) ... ok
+test_old_session_and_bool_nonce_rejected (test_bench_core.CoreTests) ... ok
+test_profile_limits (test_bench_core.CoreTests) ... ok
+test_run_requires_arm_and_proof (test_bench_core.CoreTests) ... ok
+test_shipped_profile_never_arms (test_bench_core.CoreTests) ... ok
+test_slew_and_acceleration_rejected (test_bench_core.CoreTests) ... ok
+test_startup_and_contact_stability (test_bench_core.CoreTests) ... ok
+test_status_does_not_keep_alive (test_bench_core.CoreTests) ... ok
+test_stop_reset_does_not_resume (test_bench_core.CoreTests) ... ok
+test_ten_second_cap_with_healthy_heartbeats (test_bench_core.CoreTests) ... ok
+test_ticks_wrap (test_bench_core.CoreTests) ... ok
+test_trajectory_range_and_smooth_envelope (test_bench_core.CoreTests) ... ok
+test_complete_emulated_run_and_close (test_host_protocol.HostProtocolTests) ... ok
+test_configuration_rejection_sends_stop (test_host_protocol.HostProtocolTests) ... ok
+test_enable_flag_before_connect (test_host_protocol.HostProtocolTests) ... ok
+test_keyboard_interrupt_sends_stop (test_host_protocol.HostProtocolTests) ... ok
+test_missing_ack_times_out_and_stops (test_host_protocol.HostProtocolTests) ... ok
+test_status_does_not_send_stop_or_heartbeat (test_host_protocol.HostProtocolTests) ... ok
+test_stop_is_first_command_despite_bad_received_data (test_host_protocol.HostProtocolTests) ... ok
+test_unconfirmed_profile_rejected (test_host_protocol.HostProtocolTests) ... ok
+test_wrong_protocol_stops (test_host_protocol.HostProtocolTests) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.010s
+
+OK

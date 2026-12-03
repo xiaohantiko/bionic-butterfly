@@ -1,0 +1,60 @@
+{
+  "status": "NATIVE_RECORD_PIN_NET_CHECKS_PASS",
+  "components": 117,
+  "pins": 379,
+  "connectedPins": 356,
+  "explicitNC": 23,
+  "namedNets": 69,
+  "output": "[scratch]/mainboard-v0.3/eda/Butterfly-V3-MB0.3-usb-interlock-review.epro2",
+  "nativeAppImportVerified": false,
+  "ercRun": false
+}
+{
+  "scope": "Connection readback, datasheet-based arithmetic and Boolean timing; hardware and full charger open.",
+  "usb_det_rise_v": [
+    3.06491017466418,
+    3.1839172607663317
+  ],
+  "usb_det_fall_v": [
+    2.9952300254104482,
+    3.1524034919221107
+  ],
+  "act_pg_rise_v": [
+    5.371999083955225,
+    5.589556704145728
+  ],
+  "act_pg_fall_v": [
+    5.24983639738806,
+    5.534246151381909
+  ],
+  "efuse_static_limit_mA_min_typ_max_estimate": [
+    298.34777898282664,
+    358.0905405175705,
+    423.6180035698004
+  ],
+  "efuse_en_v_at_4p75_min": 1.464041095890411,
+  "efuse_en_v_at_20_max": 6.336260978670012,
+  "bor_nominal_v": 3.07,
+  "reset_release_typ_ms": 20,
+  "corner_note": "Divider 0.5% combined allowances; eFuse steady-current formula only; not surge/charging approval.",
+  "logic_truth_table_states": 64,
+  "timing_checkpoints": [
+    "boot resetting",
+    "clock at release must wait",
+    "stale clock at ready",
+    "clock low",
+    "power before PWM",
+    "power settled",
+    "USB while armed",
+    "USB release stale",
+    "fresh low",
+    "fresh arm",
+    "power request drops",
+    "servo rail collapses",
+    "logic rail low",
+    "logic rail restarts",
+    "loss holds CLR low"
+  ],
+  "actual_hardware_data": null,
+  "manufacturing_release": false
+}

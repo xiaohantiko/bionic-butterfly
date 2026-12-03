@@ -1,0 +1,33 @@
+{
+  "status": "NOT_MEASURED",
+  "units": {"mass": "g", "length": "mm", "current": "A", "voltage": "V"},
+  "core_version": null,
+  "firmware_version": null,
+  "wingspan_mm": null,
+  "motor_model_and_ratio": null,
+  "encoder_model": null,
+  "battery_model": null,
+  "battery_capacity_mAh": null,
+  "battery_allowed_charge_rate_C": null,
+  "receiver_supply_measured_V": null,
+  "receiver_supply_rated_A": null,
+  "uart_logic_V": null,
+  "operating_current_average_A": null,
+  "operating_current_peak_A": null,
+  "mass_g": {
+    "motors_gears_encoders": null,
+    "frame_and_wing_roots": null,
+    "complete_wings": null,
+    "flight_controller": null,
+    "receiver": null,
+    "battery_with_lead": null,
+    "wiring_connectors_adhesive": null,
+    "cover_and_attachments": null,
+    "assembled_original_baseline": null,
+    "assembled_with_cover": null
+  },
+  "flight_tests": [],
+  "stop_and_link_loss_tests": [],
+  "print_trials": [],
+  "notes": "空值代表未知，不能当零或沿用V0占位重量。分项避免重复计入，整机称重独立复核。"
+}

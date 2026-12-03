@@ -1,0 +1,1733 @@
+{
+  "source": "Downloads/Butterfly-V1.epro2 actual exported associated footprints; units converted mil to mm",
+  "components": {
+    "U1": {
+      "localFootprintUuid": "b32a0e277322af6c",
+      "footprintName": "QFN-48_L6.0-W6.0-P0.40-BL-EP4.6",
+      "pads": [
+        {
+          "number": "1",
+          "xMm": -2.199869,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "DEC1"
+        },
+        {
+          "number": "2",
+          "xMm": -1.800073,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "3",
+          "xMm": -1.400023,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "4",
+          "xMm": -0.999973,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "VBAT_SENSE"
+        },
+        {
+          "number": "5",
+          "xMm": -0.599923,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "VMID_SENSE"
+        },
+        {
+          "number": "6",
+          "xMm": -0.199873,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "ISERVO_SENSE"
+        },
+        {
+          "number": "7",
+          "xMm": 0.199923,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "8",
+          "xMm": 0.599973,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "9",
+          "xMm": 1.000023,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "10",
+          "xMm": 1.400073,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "11",
+          "xMm": 1.800123,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "12",
+          "xMm": 2.199919,
+          "yMm": -2.979674,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "13",
+          "xMm": 2.979572,
+          "yMm": -2.200021,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "3V3"
+        },
+        {
+          "number": "14",
+          "xMm": 2.979572,
+          "yMm": -1.800225,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "PWM_L_MCU"
+        },
+        {
+          "number": "15",
+          "xMm": 2.979572,
+          "yMm": -1.400175,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "PWM_R_MCU"
+        },
+        {
+          "number": "16",
+          "xMm": 2.979572,
+          "yMm": -1.000125,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "SERVO_EN_MCU"
+        },
+        {
+          "number": "17",
+          "xMm": 2.979572,
+          "yMm": -0.600075,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "IMU_INT"
+        },
+        {
+          "number": "18",
+          "xMm": 2.979572,
+          "yMm": -0.200025,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "IMU_CS"
+        },
+        {
+          "number": "19",
+          "xMm": 2.979572,
+          "yMm": 0.199771,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "SPI_SCK"
+        },
+        {
+          "number": "20",
+          "xMm": 2.979572,
+          "yMm": 0.599821,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "SPI_MOSI"
+        },
+        {
+          "number": "21",
+          "xMm": 2.979572,
+          "yMm": 0.999871,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "SPI_MISO"
+        },
+        {
+          "number": "22",
+          "xMm": 2.979572,
+          "yMm": 1.399921,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "UART_TX"
+        },
+        {
+          "number": "23",
+          "xMm": 2.979572,
+          "yMm": 1.799971,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "UART_RX"
+        },
+        {
+          "number": "24",
+          "xMm": 2.979572,
+          "yMm": 2.199767,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "NRESET"
+        },
+        {
+          "number": "25",
+          "xMm": 2.199919,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "SWDCLK"
+        },
+        {
+          "number": "26",
+          "xMm": 1.800123,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "SWDIO"
+        },
+        {
+          "number": "27",
+          "xMm": 1.400073,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "28",
+          "xMm": 1.000023,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "29",
+          "xMm": 0.599973,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": ""
+        },
+        {
+          "number": "30",
+          "xMm": 0.199923,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "RF_SOC"
+        },
+        {
+          "number": "31",
+          "xMm": -0.199873,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "GND"
+        },
+        {
+          "number": "32",
+          "xMm": -0.599923,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "DEC2_DNP"
+        },
+        {
+          "number": "33",
+          "xMm": -0.999973,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "DEC3"
+        },
+        {
+          "number": "34",
+          "xMm": -1.400023,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "HFXO_1"
+        },
+        {
+          "number": "35",
+          "xMm": -1.800073,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "HFXO_2"
+        },
+        {
+          "number": "36",
+          "xMm": -2.199869,
+          "yMm": 2.97942,
+          "angle": 90,
+          "widthMm": 0.764997,
+          "heightMm": 0.2,
+          "net": "3V3"
+        },
+        {
+          "number": "37",
+          "xMm": -2.979522,
+          "yMm": 2.199767,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "38",
+          "xMm": -2.979522,
+          "yMm": 1.799971,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "39",
+          "xMm": -2.979522,
+          "yMm": 1.399921,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "40",
+          "xMm": -2.979522,
+          "yMm": 0.999871,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "41",
+          "xMm": -2.979522,
+          "yMm": 0.599821,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "42",
+          "xMm": -2.979522,
+          "yMm": 0.199771,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "43",
+          "xMm": -2.979522,
+          "yMm": -0.200025,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "44",
+          "xMm": -2.979522,
+          "yMm": -0.600075,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "45",
+          "xMm": -2.979522,
+          "yMm": -1.000125,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "GND"
+        },
+        {
+          "number": "46",
+          "xMm": -2.979522,
+          "yMm": -1.400175,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "DEC4"
+        },
+        {
+          "number": "47",
+          "xMm": -2.979522,
+          "yMm": -1.800225,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": ""
+        },
+        {
+          "number": "48",
+          "xMm": -2.979522,
+          "yMm": -2.200021,
+          "angle": 90,
+          "widthMm": 0.2,
+          "heightMm": 0.764997,
+          "net": "3V3"
+        },
+        {
+          "number": "49",
+          "xMm": 2.5e-05,
+          "yMm": -0.000127,
+          "angle": 90,
+          "widthMm": 4.599991,
+          "heightMm": 4.599991,
+          "net": "GND"
+        }
+      ]
+    },
+    "C1": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "DEC1"
+        }
+      ]
+    },
+    "C2": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "DEC2_DNP"
+        }
+      ]
+    },
+    "C3": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "DEC3"
+        }
+      ]
+    },
+    "C4": {
+      "localFootprintUuid": "bfa196d1be89a986",
+      "footprintName": "C0603",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.700024,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.799998,
+          "heightMm": 0.899998,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.700024,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.799998,
+          "heightMm": 0.899998,
+          "net": "DEC4"
+        }
+      ]
+    },
+    "C5": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "3V3"
+        }
+      ]
+    },
+    "C6": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "3V3"
+        }
+      ]
+    },
+    "C7": {
+      "localFootprintUuid": "bfa196d1be89a986",
+      "footprintName": "C0603",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.700024,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.799998,
+          "heightMm": 0.899998,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.700024,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.799998,
+          "heightMm": 0.899998,
+          "net": "3V3"
+        }
+      ]
+    },
+    "Y1": {
+      "localFootprintUuid": "35df479300fe5eea",
+      "footprintName": "CRYSTAL-SMD_4P-L2.0-W1.6-BL",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.700024,
+          "yMm": -0.54991,
+          "angle": 0,
+          "widthMm": 0.899998,
+          "heightMm": 0.799998,
+          "net": "GND"
+        },
+        {
+          "number": "3",
+          "xMm": 0.700024,
+          "yMm": 0.54991,
+          "angle": 0,
+          "widthMm": 0.899998,
+          "heightMm": 0.799998,
+          "net": "HFXO_2"
+        },
+        {
+          "number": "4",
+          "xMm": -0.700024,
+          "yMm": 0.54991,
+          "angle": 0,
+          "widthMm": 0.899998,
+          "heightMm": 0.799998,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.700024,
+          "yMm": -0.54991,
+          "angle": 0,
+          "widthMm": 0.899998,
+          "heightMm": 0.799998,
+          "net": "HFXO_1"
+        }
+      ]
+    },
+    "C8": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "HFXO_1"
+        }
+      ]
+    },
+    "C9": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "HFXO_2"
+        }
+      ]
+    },
+    "C10": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "RF_SOC"
+        }
+      ]
+    },
+    "L1": {
+      "localFootprintUuid": "3694f254c0c1665a",
+      "footprintName": "L0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.419989,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.540004,
+          "heightMm": 0.540004,
+          "net": "RF_50OHM"
+        },
+        {
+          "number": "1",
+          "xMm": -0.419989,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.540004,
+          "heightMm": 0.540004,
+          "net": "RF_SOC"
+        }
+      ]
+    },
+    "R2": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "3V3"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "NRESET"
+        }
+      ]
+    },
+    "U3": {
+      "localFootprintUuid": "612ae924eb962407",
+      "footprintName": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "pads": [
+        {
+          "number": "5",
+          "xMm": -1.300099,
+          "yMm": -0.94996,
+          "angle": 0,
+          "widthMm": 1.099998,
+          "heightMm": 0.599999,
+          "net": "3V3"
+        },
+        {
+          "number": "4",
+          "xMm": -1.300099,
+          "yMm": 0.94996,
+          "angle": 0,
+          "widthMm": 1.099998,
+          "heightMm": 0.599999,
+          "net": ""
+        },
+        {
+          "number": "3",
+          "xMm": 1.300099,
+          "yMm": 0.94996,
+          "angle": 0,
+          "widthMm": 1.099998,
+          "heightMm": 0.599999,
+          "net": ""
+        },
+        {
+          "number": "2",
+          "xMm": 1.300099,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.099998,
+          "heightMm": 0.599999,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": 1.300099,
+          "yMm": -0.94996,
+          "angle": 0,
+          "widthMm": 1.099998,
+          "heightMm": 0.599999,
+          "net": "BAT_RAW"
+        }
+      ]
+    },
+    "C11": {
+      "localFootprintUuid": "bfa196d1be89a986",
+      "footprintName": "C0603",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.700024,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.799998,
+          "heightMm": 0.899998,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.700024,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.799998,
+          "heightMm": 0.899998,
+          "net": "BAT_RAW"
+        }
+      ]
+    },
+    "C12": {
+      "localFootprintUuid": "087bd5fc590515fa",
+      "footprintName": "C0805",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.999998,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.410005,
+          "heightMm": 1.35001,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.999998,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.410005,
+          "heightMm": 1.35001,
+          "net": "3V3"
+        }
+      ]
+    },
+    "JP1": {
+      "localFootprintUuid": "7dc6ce12de96da5f",
+      "footprintName": "R0603",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.753364,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.806475,
+          "heightMm": 0.864006,
+          "net": "SERVO_IN"
+        },
+        {
+          "number": "1",
+          "xMm": -0.753364,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.806475,
+          "heightMm": 0.864006,
+          "net": "BAT_RAW"
+        }
+      ]
+    },
+    "JP2": {
+      "localFootprintUuid": "7dc6ce12de96da5f",
+      "footprintName": "R0603",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.753364,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.806475,
+          "heightMm": 0.864006,
+          "net": "SERVO_IN"
+        },
+        {
+          "number": "1",
+          "xMm": -0.753364,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.806475,
+          "heightMm": 0.864006,
+          "net": "SERVO_EXT"
+        }
+      ]
+    },
+    "U4": {
+      "localFootprintUuid": "44cee2d3115c2e0b",
+      "footprintName": "WSON-6_L2.0-W2.0-P0.65-TL-EP",
+      "pads": [
+        {
+          "number": "1",
+          "xMm": -1.028446,
+          "yMm": 0.649986,
+          "angle": 270,
+          "widthMm": 0.364007,
+          "heightMm": 0.607009,
+          "net": "SERVO_SW"
+        },
+        {
+          "number": "2",
+          "xMm": -1.028446,
+          "yMm": 0.0,
+          "angle": 270,
+          "widthMm": 0.364007,
+          "heightMm": 0.607009,
+          "net": "QOD"
+        },
+        {
+          "number": "3",
+          "xMm": -1.028446,
+          "yMm": -0.649986,
+          "angle": 270,
+          "widthMm": 0.364007,
+          "heightMm": 0.607009,
+          "net": "SW_CT"
+        },
+        {
+          "number": "4",
+          "xMm": 1.028446,
+          "yMm": -0.649986,
+          "angle": 270,
+          "widthMm": 0.364007,
+          "heightMm": 0.607009,
+          "net": "GND"
+        },
+        {
+          "number": "5",
+          "xMm": 1.028446,
+          "yMm": 0.0,
+          "angle": 270,
+          "widthMm": 0.364007,
+          "heightMm": 0.607009,
+          "net": "SERVO_EN"
+        },
+        {
+          "number": "6",
+          "xMm": 1.028446,
+          "yMm": 0.649986,
+          "angle": 270,
+          "widthMm": 0.364007,
+          "heightMm": 0.607009,
+          "net": "SERVO_IN"
+        },
+        {
+          "number": "7",
+          "xMm": 0.0,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.999998,
+          "heightMm": 1.599997,
+          "net": "GND"
+        }
+      ]
+    },
+    "C16": {
+      "localFootprintUuid": "087bd5fc590515fa",
+      "footprintName": "C0805",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.999998,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.410005,
+          "heightMm": 1.35001,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.999998,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.410005,
+          "heightMm": 1.35001,
+          "net": "SERVO_IN"
+        }
+      ]
+    },
+    "C15": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "SW_CT"
+        }
+      ]
+    },
+    "C17": {
+      "localFootprintUuid": "087bd5fc590515fa",
+      "footprintName": "C0805",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.999998,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.410005,
+          "heightMm": 1.35001,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.999998,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.410005,
+          "heightMm": 1.35001,
+          "net": "SERVO_V"
+        }
+      ]
+    },
+    "R3": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "SERVO_EN"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "SERVO_EN_MCU"
+        }
+      ]
+    },
+    "R4": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "SERVO_EN"
+        }
+      ]
+    },
+    "R5": {
+      "localFootprintUuid": "7dc6ce12de96da5f",
+      "footprintName": "R0603",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.753364,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.806475,
+          "heightMm": 0.864006,
+          "net": "QOD"
+        },
+        {
+          "number": "1",
+          "xMm": -0.753364,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.806475,
+          "heightMm": 0.864006,
+          "net": "SERVO_SW"
+        }
+      ]
+    },
+    "R6": {
+      "localFootprintUuid": "15166cabb95de805",
+      "footprintName": "R0805",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.999998,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.132535,
+          "heightMm": 1.37701,
+          "net": "SERVO_V"
+        },
+        {
+          "number": "1",
+          "xMm": -0.999998,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 1.132535,
+          "heightMm": 1.37701,
+          "net": "SERVO_SW"
+        }
+      ]
+    },
+    "U5": {
+      "localFootprintUuid": "44b967fe02033738",
+      "footprintName": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL",
+      "pads": [
+        {
+          "number": "1",
+          "xMm": -0.94996,
+          "yMm": -1.153668,
+          "angle": 0,
+          "widthMm": 0.489991,
+          "heightMm": 1.156995,
+          "net": "CURRENT_OUT"
+        },
+        {
+          "number": "2",
+          "xMm": 0.0,
+          "yMm": -1.153668,
+          "angle": 0,
+          "widthMm": 0.489991,
+          "heightMm": 1.156995,
+          "net": "GND"
+        },
+        {
+          "number": "3",
+          "xMm": 0.94996,
+          "yMm": -1.153668,
+          "angle": 0,
+          "widthMm": 0.489991,
+          "heightMm": 1.156995,
+          "net": "SERVO_SW"
+        },
+        {
+          "number": "4",
+          "xMm": 0.94996,
+          "yMm": 1.153668,
+          "angle": 0,
+          "widthMm": 0.489991,
+          "heightMm": 1.175004,
+          "net": "SERVO_V"
+        },
+        {
+          "number": "5",
+          "xMm": -0.94996,
+          "yMm": 1.153668,
+          "angle": 0,
+          "widthMm": 0.489991,
+          "heightMm": 1.175004,
+          "net": "3V3"
+        }
+      ]
+    },
+    "C18": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "3V3"
+        }
+      ]
+    },
+    "R7": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "ISERVO_SENSE"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "CURRENT_OUT"
+        }
+      ]
+    },
+    "C19": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "ISERVO_SENSE"
+        }
+      ]
+    },
+    "U2": {
+      "localFootprintUuid": "ec003ccb28b45d2b",
+      "footprintName": "LGA-14_L3.0-W2.5-P0.50-TL",
+      "pads": [
+        {
+          "number": "1",
+          "xMm": -1.261999,
+          "yMm": 0.750062,
+          "angle": 0,
+          "widthMm": 0.675005,
+          "heightMm": 0.28001,
+          "net": "SPI_MISO"
+        },
+        {
+          "number": "2",
+          "xMm": -1.261999,
+          "yMm": 0.249936,
+          "angle": 0,
+          "widthMm": 0.675005,
+          "heightMm": 0.28001,
+          "net": "GND"
+        },
+        {
+          "number": "3",
+          "xMm": -1.261999,
+          "yMm": -0.249936,
+          "angle": 0,
+          "widthMm": 0.675005,
+          "heightMm": 0.28001,
+          "net": "GND"
+        },
+        {
+          "number": "4",
+          "xMm": -1.261999,
+          "yMm": -0.750062,
+          "angle": 0,
+          "widthMm": 0.675005,
+          "heightMm": 0.28001,
+          "net": "IMU_INT"
+        },
+        {
+          "number": "5",
+          "xMm": -0.499999,
+          "yMm": -1.012444,
+          "angle": 0,
+          "widthMm": 0.28001,
+          "heightMm": 0.675005,
+          "net": "3V3"
+        },
+        {
+          "number": "6",
+          "xMm": -0.000127,
+          "yMm": -1.012444,
+          "angle": 0,
+          "widthMm": 0.28001,
+          "heightMm": 0.675005,
+          "net": "GND"
+        },
+        {
+          "number": "7",
+          "xMm": 0.499999,
+          "yMm": -1.012444,
+          "angle": 0,
+          "widthMm": 0.28001,
+          "heightMm": 0.675005,
+          "net": "GND"
+        },
+        {
+          "number": "8",
+          "xMm": 1.261999,
+          "yMm": -0.750062,
+          "angle": 0,
+          "widthMm": 0.675005,
+          "heightMm": 0.28001,
+          "net": "3V3"
+        },
+        {
+          "number": "9",
+          "xMm": 1.261999,
+          "yMm": -0.249936,
+          "angle": 0,
+          "widthMm": 0.675005,
+          "heightMm": 0.28001,
+          "net": ""
+        },
+        {
+          "number": "10",
+          "xMm": 1.261999,
+          "yMm": 0.249936,
+          "angle": 0,
+          "widthMm": 0.675005,
+          "heightMm": 0.28001,
+          "net": ""
+        },
+        {
+          "number": "11",
+          "xMm": 1.261999,
+          "yMm": 0.750062,
+          "angle": 0,
+          "widthMm": 0.675005,
+          "heightMm": 0.28001,
+          "net": ""
+        },
+        {
+          "number": "12",
+          "xMm": 0.499999,
+          "yMm": 1.012444,
+          "angle": 0,
+          "widthMm": 0.28001,
+          "heightMm": 0.675005,
+          "net": "IMU_CS"
+        },
+        {
+          "number": "13",
+          "xMm": -0.000127,
+          "yMm": 1.012444,
+          "angle": 0,
+          "widthMm": 0.28001,
+          "heightMm": 0.675005,
+          "net": "SPI_SCK"
+        },
+        {
+          "number": "14",
+          "xMm": -0.499999,
+          "yMm": 1.012444,
+          "angle": 0,
+          "widthMm": 0.28001,
+          "heightMm": 0.675005,
+          "net": "SPI_MOSI"
+        }
+      ]
+    },
+    "C13": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "3V3"
+        }
+      ]
+    },
+    "C14": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "3V3"
+        }
+      ]
+    },
+    "R1": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "3V3"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "IMU_CS"
+        }
+      ]
+    },
+    "R8": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "VBAT_SENSE"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "BAT_RAW"
+        }
+      ]
+    },
+    "R9": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "VBAT_SENSE"
+        }
+      ]
+    },
+    "C20": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "VBAT_SENSE"
+        }
+      ]
+    },
+    "R10": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "VMID_SENSE"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "BAT_MID"
+        }
+      ]
+    },
+    "R11": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "VMID_SENSE"
+        }
+      ]
+    },
+    "C21": {
+      "localFootprintUuid": "c59fe9f513017b29",
+      "footprintName": "C0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.420116,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.499999,
+          "heightMm": 0.540004,
+          "net": "VMID_SENSE"
+        }
+      ]
+    },
+    "R12": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "PWM_L"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "PWM_L_MCU"
+        }
+      ]
+    },
+    "R14": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "PWM_L"
+        }
+      ]
+    },
+    "R13": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "PWM_R"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "PWM_R_MCU"
+        }
+      ]
+    },
+    "R15": {
+      "localFootprintUuid": "df73e0878b66b3ab",
+      "footprintName": "R0402",
+      "pads": [
+        {
+          "number": "2",
+          "xMm": 0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "GND"
+        },
+        {
+          "number": "1",
+          "xMm": -0.432816,
+          "yMm": 0.0,
+          "angle": 0,
+          "widthMm": 0.565658,
+          "heightMm": 0.540004,
+          "net": "PWM_R"
+        }
+      ]
+    }
+  }
+}

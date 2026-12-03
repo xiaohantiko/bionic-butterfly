@@ -1,0 +1,396 @@
+{
+  "status": "APPEND_ONLY_MERGE_STRUCTURAL_CHECKS_PASS",
+  "source": "exports/Butterfly-V1.epro2",
+  "sourceSha256": "1da5a568063a76c57e93546be6b988edfb8bef9f91da409b8cbe7370e683bb2b",
+  "output": "output/butterfly-v1/engineering/Butterfly-V1-with-interfaces.epro2",
+  "outputSha256": "4d529491bead1e49b8f89402d60e482b9148fad75b2108276cdfca572d1fe70c",
+  "originalEntriesUnchangedExceptAppendToLog": true,
+  "sourceFileUnchanged": true,
+  "libraryDocumentsAdded": 12,
+  "componentsAdded": 7,
+  "wireStubsAdded": 21,
+  "namedElectricalNets": [
+    "3V3",
+    "BAT_MID",
+    "BAT_RAW",
+    "GND",
+    "PWM_L",
+    "PWM_R",
+    "RF_50OHM",
+    "SERVO_EXT",
+    "SERVO_V",
+    "SWDCLK",
+    "SWDIO",
+    "UART_RX",
+    "UART_TX",
+    "nRESET"
+  ],
+  "pageAdditions": {
+    "02_POWER_SERVO": 116,
+    "03_IMU_IO_SENSE": 68,
+    "01_MCU_RF": 26
+  },
+  "connections": [
+    {
+      "reference": "J1",
+      "page": "02_POWER_SERVO",
+      "pin": "1",
+      "net": "BAT_RAW",
+      "pinEndpoint": [
+        160,
+        -1180
+      ],
+      "wireEnd": [
+        15,
+        -1180
+      ],
+      "componentId": "1193bfc25c3fe86c",
+      "wireId": "377830f3d2de0d02",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J1",
+      "page": "02_POWER_SERVO",
+      "pin": "2",
+      "net": "BAT_MID",
+      "pinEndpoint": [
+        160,
+        -1200
+      ],
+      "wireEnd": [
+        15,
+        -1200
+      ],
+      "componentId": "1193bfc25c3fe86c",
+      "wireId": "6bb4af0dc1d837b6",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J1",
+      "page": "02_POWER_SERVO",
+      "pin": "3",
+      "net": "GND",
+      "pinEndpoint": [
+        160,
+        -1220
+      ],
+      "wireEnd": [
+        15,
+        -1220
+      ],
+      "componentId": "1193bfc25c3fe86c",
+      "wireId": "69f42bd2d022e56c",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J2",
+      "page": "02_POWER_SERVO",
+      "pin": "1",
+      "net": "GND",
+      "pinEndpoint": [
+        480,
+        -1180
+      ],
+      "wireEnd": [
+        335,
+        -1180
+      ],
+      "componentId": "119ff32ac813483d",
+      "wireId": "fc58bef35c29fdb3",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J2",
+      "page": "02_POWER_SERVO",
+      "pin": "2",
+      "net": "SERVO_V",
+      "pinEndpoint": [
+        480,
+        -1200
+      ],
+      "wireEnd": [
+        335,
+        -1200
+      ],
+      "componentId": "119ff32ac813483d",
+      "wireId": "43fac79e41aeee3f",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J2",
+      "page": "02_POWER_SERVO",
+      "pin": "3",
+      "net": "PWM_L",
+      "pinEndpoint": [
+        480,
+        -1220
+      ],
+      "wireEnd": [
+        335,
+        -1220
+      ],
+      "componentId": "119ff32ac813483d",
+      "wireId": "007326cfeb8a79e3",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J3",
+      "page": "02_POWER_SERVO",
+      "pin": "1",
+      "net": "GND",
+      "pinEndpoint": [
+        800,
+        -1180
+      ],
+      "wireEnd": [
+        655,
+        -1180
+      ],
+      "componentId": "5b72fcfa0e481c20",
+      "wireId": "4de7e57a373013aa",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J3",
+      "page": "02_POWER_SERVO",
+      "pin": "2",
+      "net": "SERVO_V",
+      "pinEndpoint": [
+        800,
+        -1200
+      ],
+      "wireEnd": [
+        655,
+        -1200
+      ],
+      "componentId": "5b72fcfa0e481c20",
+      "wireId": "5afd12c55a27b313",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J3",
+      "page": "02_POWER_SERVO",
+      "pin": "3",
+      "net": "PWM_R",
+      "pinEndpoint": [
+        800,
+        -1220
+      ],
+      "wireEnd": [
+        655,
+        -1220
+      ],
+      "componentId": "5b72fcfa0e481c20",
+      "wireId": "a7b8ed18043c7e2d",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J4",
+      "page": "02_POWER_SERVO",
+      "pin": "1",
+      "net": "SERVO_EXT",
+      "pinEndpoint": [
+        1120,
+        -1190
+      ],
+      "wireEnd": [
+        975,
+        -1190
+      ],
+      "componentId": "a6eaca7d6d61c2f8",
+      "wireId": "f1529c25ec89ffac",
+      "libraryDeviceUuid": "d6a074dbd55e7238"
+    },
+    {
+      "reference": "J4",
+      "page": "02_POWER_SERVO",
+      "pin": "2",
+      "net": "GND",
+      "pinEndpoint": [
+        1120,
+        -1210
+      ],
+      "wireEnd": [
+        975,
+        -1210
+      ],
+      "componentId": "a6eaca7d6d61c2f8",
+      "wireId": "9e3adfee7dda51b1",
+      "libraryDeviceUuid": "d6a074dbd55e7238"
+    },
+    {
+      "reference": "J5",
+      "page": "03_IMU_IO_SENSE",
+      "pin": "1",
+      "net": "3V3",
+      "pinEndpoint": [
+        280,
+        -1160
+      ],
+      "wireEnd": [
+        135,
+        -1160
+      ],
+      "componentId": "35d46f71b61ddf3d",
+      "wireId": "6daa5e1d8ae2e7f6",
+      "libraryDeviceUuid": "f715e1a9b6212e47"
+    },
+    {
+      "reference": "J5",
+      "page": "03_IMU_IO_SENSE",
+      "pin": "2",
+      "net": "GND",
+      "pinEndpoint": [
+        280,
+        -1180
+      ],
+      "wireEnd": [
+        135,
+        -1180
+      ],
+      "componentId": "35d46f71b61ddf3d",
+      "wireId": "6f36616770957832",
+      "libraryDeviceUuid": "f715e1a9b6212e47"
+    },
+    {
+      "reference": "J5",
+      "page": "03_IMU_IO_SENSE",
+      "pin": "3",
+      "net": "SWDIO",
+      "pinEndpoint": [
+        280,
+        -1200
+      ],
+      "wireEnd": [
+        135,
+        -1200
+      ],
+      "componentId": "35d46f71b61ddf3d",
+      "wireId": "796034a83116d681",
+      "libraryDeviceUuid": "f715e1a9b6212e47"
+    },
+    {
+      "reference": "J5",
+      "page": "03_IMU_IO_SENSE",
+      "pin": "4",
+      "net": "SWDCLK",
+      "pinEndpoint": [
+        280,
+        -1220
+      ],
+      "wireEnd": [
+        135,
+        -1220
+      ],
+      "componentId": "35d46f71b61ddf3d",
+      "wireId": "1af5bfeba6310657",
+      "libraryDeviceUuid": "f715e1a9b6212e47"
+    },
+    {
+      "reference": "J5",
+      "page": "03_IMU_IO_SENSE",
+      "pin": "5",
+      "net": "nRESET",
+      "pinEndpoint": [
+        280,
+        -1240
+      ],
+      "wireEnd": [
+        135,
+        -1240
+      ],
+      "componentId": "35d46f71b61ddf3d",
+      "wireId": "e2472e2b545c21ec",
+      "libraryDeviceUuid": "f715e1a9b6212e47"
+    },
+    {
+      "reference": "J6",
+      "page": "03_IMU_IO_SENSE",
+      "pin": "1",
+      "net": "UART_TX",
+      "pinEndpoint": [
+        800,
+        -1180
+      ],
+      "wireEnd": [
+        655,
+        -1180
+      ],
+      "componentId": "328d07f3c65a6c20",
+      "wireId": "b1a8b2ac691e080b",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J6",
+      "page": "03_IMU_IO_SENSE",
+      "pin": "2",
+      "net": "UART_RX",
+      "pinEndpoint": [
+        800,
+        -1200
+      ],
+      "wireEnd": [
+        655,
+        -1200
+      ],
+      "componentId": "328d07f3c65a6c20",
+      "wireId": "3a77c570242023a9",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "J6",
+      "page": "03_IMU_IO_SENSE",
+      "pin": "3",
+      "net": "GND",
+      "pinEndpoint": [
+        800,
+        -1220
+      ],
+      "wireEnd": [
+        655,
+        -1220
+      ],
+      "componentId": "328d07f3c65a6c20",
+      "wireId": "1539e8b433d97b30",
+      "libraryDeviceUuid": "b725f37268321437"
+    },
+    {
+      "reference": "ANT1",
+      "page": "01_MCU_RF",
+      "pin": "1",
+      "net": "RF_50OHM",
+      "pinEndpoint": [
+        480,
+        -1190
+      ],
+      "wireEnd": [
+        335,
+        -1190
+      ],
+      "componentId": "974adc27ec733cf5",
+      "wireId": "86b2d94f87eecf1d",
+      "libraryDeviceUuid": "d6a074dbd55e7238"
+    },
+    {
+      "reference": "ANT1",
+      "page": "01_MCU_RF",
+      "pin": "2",
+      "net": "GND",
+      "pinEndpoint": [
+        480,
+        -1210
+      ],
+      "wireEnd": [
+        335,
+        -1210
+      ],
+      "componentId": "974adc27ec733cf5",
+      "wireId": "8a6554bea916c28d",
+      "libraryDeviceUuid": "d6a074dbd55e7238"
+    }
+  ],
+  "appImportVerified": false,
+  "exportedNetlistVerified": false,
+  "pcbImportVerified": false,
+  "note": "NET attribute and WIRE/LINE shape cloned from actual V3.2.186 native export. Existing source content and files preserved byte-for-byte. Requires GUI re-import and netlist verification."
+}

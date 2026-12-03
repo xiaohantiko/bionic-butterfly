@@ -1,0 +1,279 @@
+{
+  "source": "output/butterfly-v1/eda/Butterfly-V1-flight-layout-draft.epro2",
+  "sourceSha256": "cfa5e1b891923a750f9a0a291a043be1a424bfa83c99b8891ba98625914ccb82",
+  "output": "output/butterfly-v1-slim/eda/Butterfly-V1-Slim-layout-draft.epro2",
+  "outputSha256": "b9211e75099bed3ae48b18fe24dafc49266b6603e7dcba71a14fada49244644a",
+  "projectTitle": "Butterfly_V1_Slim",
+  "layout": "output/butterfly-v1-slim/engineering/slim-layout-plan.json",
+  "layoutSha256": "06f7befee1839b92b9dde8e4f4ff96d1a75ffa9c1dc6706d56f98c0c5482092f",
+  "allLocalDocumentUuidsRemapped": {
+    "d409c909e416bdb7": "992f785bbf244778",
+    "ec003ccb28b45d2b": "a2009f18d487e36d",
+    "612ae924eb962407": "894cb39d55048ab6",
+    "44cee2d3115c2e0b": "de44f555caf089df",
+    "44b967fe02033738": "287402db4313cad5",
+    "b32a0e277322af6c": "1dbff46c1d563360",
+    "c59fe9f513017b29": "d771544f251e023a",
+    "bfa196d1be89a986": "ec48d4af3b2e13a8",
+    "35df479300fe5eea": "41536bf324260e5f",
+    "3694f254c0c1665a": "7ee8d8b8f87b985f",
+    "df73e0878b66b3ab": "0f920b642653ab2e",
+    "087bd5fc590515fa": "91d8b14294fedecf",
+    "7dc6ce12de96da5f": "88de7c469b6a7f5b",
+    "15166cabb95de805": "8f0491f40e21c8b4",
+    "43f8f48714cdd2a7": "3c7884d495ef008c",
+    "d9c2d260c8668348": "46a8270adb0f3120",
+    "2bf365aacd521e9b": "299a840561bda55e",
+    "215725df4477417f": "ad5c9824f1d0af2b",
+    "ee7569b0f862b605": "42bb4c1f6cad579d",
+    "f53a97cff011aa89": "78ca65fbdade3521",
+    "a3abeeb1d28ef0a0": "e86907565a0b997f",
+    "d03b421380c3201e": "09c5cfd930598b1a",
+    "d3780149ff0ce82b": "d28c800f8e2b7e40",
+    "334ded646c2057e1": "5948710928a227a5",
+    "d72ee26a90c9d869": "1122a2399a2c076e",
+    "b1029b1550665276": "512aaf96a2c1248e",
+    "54e6446ab4c7a604": "dff893257ac6f536",
+    "fe7f36aa505c0487": "0f1ad69bd635a3db",
+    "242ace8099c8fbf4": "5ae6755e1de07900",
+    "129079580b11e43c": "f5ba476f3c4bc59b",
+    "38fa6d3f9ebcf12e": "1ebf1ee494c0e58e",
+    "e827a82af2791b32": "27473985267ad6a1",
+    "59ca4db1bc48cc62": "bd5637ffcb487e99",
+    "e2c6a2d31522ac6b": "fa522cfff2af63e1",
+    "c2a68356e8c2f38c": "ce596e4cafdbc801",
+    "e365ea78ba461be2": "8b451647a0b59431",
+    "f0fa4a5505e31179": "5253beba0fcfb516",
+    "6fbba4baffc9bf8e": "3cf102d1aa16fb58",
+    "00195ba1499b97e5": "f03ecdc793088008",
+    "949eb95741887d09": "0294fa3fde64aa18",
+    "fad328d00504eddd": "38f5a3d7b7ac9898",
+    "3cef3dcc76f0b625": "b06df2cd7f6821c6",
+    "86df3b76116f2be3": "0a9baf4c4897cb6e",
+    "f7f4274da6f11eaf": "33421e1199f06fea",
+    "7ae93ef22d021c5c": "a6aa657b3e64f550",
+    "7172c89380aaa3ef": "31074c9423a29061",
+    "05d965c76239c12f": "774ba3c869e62834",
+    "31730b6ace0a7a7f": "95e5010d511e5db0",
+    "a94892c0696aad68": "68fffdaba09e599d",
+    "2aa0e03f6651c109": "d12dc5354e31b64b",
+    "4932e932a38694b2": "340ca6b18c8aad27",
+    "cddb72eac9b6f2e9": "6cae641bf015487d",
+    "2d4e644d77efff3b": "7ab9772a125c0b47",
+    "06f8667d1e80b8e8": "8f48a727270e982e",
+    "d80f1efd1057c27b": "c6eab4d2875cfa2d",
+    "8966478aeca606c4": "d85ce47cd781ab0c",
+    "9544ab167c003727": "640f7a4bbb3b12c3",
+    "df36f5283f1b6795": "f639ff3b933baa02",
+    "f891b0880c24733e": "9f7f85825fe5fbab",
+    "2a13c39b39210731": "6ef9a757eda2bf0c",
+    "8c891da139a8e2dd": "a098127e6c90a494",
+    "4f971d05b9a617bd": "abbb24e3b5f4ae04",
+    "0310634f1d01b6e3": "d936fd6839cec328",
+    "2098e09bc4245937": "01837b838de9fee7",
+    "007c61ce643c63be": "09854e7e1ed16fcd",
+    "5084c76424d0e1b4": "69ef2a982ce5c571",
+    "2a389e0f4cd0b104": "c067254a14fd81e2",
+    "ab1e934a5199834c": "4e089b6bcdf806f6",
+    "f4f4bd43d16c8b2c": "20a50c446a9d4607",
+    "8b86eddaae7f1b05": "8ce12a5351873929",
+    "451d42e70c3fa122": "1fa071fc2988488b",
+    "97f3cc796eb16ee3": "5f5fa58464fa6227",
+    "058aa8754d505bdd": "221c1e7c8db26ee7",
+    "3e6bd6803311e81b": "eb43940a5921a9d1",
+    "7bc505e7cb32fd78": "919b64a1fef72cce",
+    "858b10674c3e3201": "5ab40419624d1168",
+    "72adeacd190c2fd0": "0aeaf96e6283fd10",
+    "ad09bda5bf4edef5": "bddbe3dfbe4673ac",
+    "b725f37268321437": "edce9cd6d444fd40",
+    "d6a074dbd55e7238": "24cade052b972dde",
+    "f715e1a9b6212e47": "7da3fedc3f3f6222",
+    "4494e6ed7677d04e": "10221dd00209d856",
+    "8b3126604328dbfa": "bdd0e0c5464e280f",
+    "7f20ceb0e2e4178d": "08960e2f8c7594ef",
+    "5e143def43d87f4d": "37cf4b513f93eb04",
+    "76744b91f20856d7": "e48f6fd22725889b",
+    "442d13ae1600dedd": "c705f776d1e26a16",
+    "2133dc1715d7a92f": "10d7c094f66013eb",
+    "db21261ac3de2fe2": "af40380b6d43ed83"
+  },
+  "pcbUuid": "10d7c094f66013eb",
+  "boardUuid": "bdd0e0c5464e280f",
+  "schematicUuid": "08960e2f8c7594ef",
+  "schematicPages": [
+    {
+      "uuid": "37cf4b513f93eb04",
+      "title": "01_MCU_RF",
+      "schematic": "08960e2f8c7594ef",
+      "source": "",
+      "zIndex": 1
+    },
+    {
+      "uuid": "e48f6fd22725889b",
+      "title": "02_POWER_SERVO",
+      "schematic": "08960e2f8c7594ef",
+      "source": "",
+      "zIndex": 2
+    },
+    {
+      "uuid": "c705f776d1e26a16",
+      "title": "03_IMU_IO_SENSE",
+      "schematic": "08960e2f8c7594ef",
+      "source": "",
+      "zIndex": 3
+    }
+  ],
+  "documentCounts": {
+    "FOOTPRINT": 18,
+    "SYMBOL": 32,
+    "DEVICE": 32,
+    "BOARD": 1,
+    "SCH": 1,
+    "SCH_PAGE": 3,
+    "PCB": 1,
+    "CONFIG": 1,
+    "PANEL": 1,
+    "BLOB": 1
+  },
+  "schematicComponents": 52,
+  "pcbComponents": 52,
+  "pcbPadNets": 183,
+  "pcbNets": 39,
+  "outlineMm": [
+    10,
+    28
+  ],
+  "pcbBlankValuesFilled": [
+    {
+      "ref": "C1",
+      "value": "100nF"
+    },
+    {
+      "ref": "C3",
+      "value": "100pF"
+    },
+    {
+      "ref": "C4",
+      "value": "1uF"
+    },
+    {
+      "ref": "C5",
+      "value": "100nF"
+    },
+    {
+      "ref": "C6",
+      "value": "100nF"
+    },
+    {
+      "ref": "C7",
+      "value": "4.7uF"
+    },
+    {
+      "ref": "C8",
+      "value": "12pF"
+    },
+    {
+      "ref": "C9",
+      "value": "12pF"
+    },
+    {
+      "ref": "C10",
+      "value": "0.8pF"
+    },
+    {
+      "ref": "C11",
+      "value": "1uF"
+    },
+    {
+      "ref": "C13",
+      "value": "100nF"
+    },
+    {
+      "ref": "C14",
+      "value": "100nF"
+    },
+    {
+      "ref": "C15",
+      "value": "10nF"
+    },
+    {
+      "ref": "C17",
+      "value": "22uF"
+    },
+    {
+      "ref": "C18",
+      "value": "100nF"
+    },
+    {
+      "ref": "C19",
+      "value": "10nF"
+    },
+    {
+      "ref": "C20",
+      "value": "10nF"
+    },
+    {
+      "ref": "C21",
+      "value": "10nF"
+    },
+    {
+      "ref": "R1",
+      "value": "47kΩ"
+    },
+    {
+      "ref": "R2",
+      "value": "10kΩ"
+    },
+    {
+      "ref": "R3",
+      "value": "1kΩ"
+    },
+    {
+      "ref": "R4",
+      "value": "100kΩ"
+    },
+    {
+      "ref": "R5",
+      "value": "100Ω"
+    },
+    {
+      "ref": "R7",
+      "value": "1kΩ"
+    },
+    {
+      "ref": "R12",
+      "value": "1kΩ"
+    },
+    {
+      "ref": "R13",
+      "value": "1kΩ"
+    },
+    {
+      "ref": "R14",
+      "value": "100kΩ"
+    },
+    {
+      "ref": "R15",
+      "value": "100kΩ"
+    }
+  ],
+  "pcbMissingValueFieldsPreserved": [
+    "R8"
+  ],
+  "correctedSchematicValuesPreserved": {
+    "C1": "100nF",
+    "C11": "1uF",
+    "C13": "100nF"
+  },
+  "tombstoneCountPreserved": 28,
+  "allNonEditedNativeAtomsSemanticallyPreserved": true,
+  "librariesUnchangedExceptLocalDocumentReferenceRemapping": true,
+  "pinNetAssignmentsUnchanged": true,
+  "physicalStackUnchanged": true,
+  "originalSourceUnchanged": true,
+  "stalePcbThumbnailOmitted": true,
+  "actualGuiImportVerified": false,
+  "actualGuiENETVerified": false,
+  "manufacturingRelease": false,
+  "importInstruction": "Import into a NEW local project named Butterfly_V1_Slim; never select or merge into the V1 project."
+}

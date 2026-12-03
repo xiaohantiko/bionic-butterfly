@@ -1,0 +1,98 @@
+{
+  "date": "2026-09-08T20:51:59+08:00",
+  "author": "赵栩晗",
+  "protocol": "butterfly-scope-v1",
+  "scope": "Software-only scope diagnostic validation; no physical serial port opened, no USB or GPIO operation, no attached actuator and no measured waveform.",
+  "overall": "PASS_DIGITAL_CHECKS_ONLY",
+  "unittest_exit_code": 0,
+  "unittest_count": 38,
+  "unittest_command": "python3 -m unittest discover -s tests -v",
+  "compile": {
+    "mpy_cross": "/tmp/butterfly-bench-verify-20260908/bin/mpy-cross",
+    "mpy_cross_version": "MicroPython v1.29.0 on 2026-08-29; mpy-cross emitting mpy v6.3",
+    "micropython_compile": "PASS_BYTECODE_SYNTAX_ONLY",
+    "compiles": [
+      {
+        "file": "firmware/main.py",
+        "exit_code": 0,
+        "temporary_output": "tmp/butterfly-scope-verify-i8ic9v7l/main.mpy",
+        "output_bytes": 2511
+      },
+      {
+        "file": "firmware/scope_core.py",
+        "exit_code": 0,
+        "temporary_output": "tmp/butterfly-scope-verify-i8ic9v7l/scope_core.mpy",
+        "output_bytes": 4333
+      }
+    ],
+    "cpython_version": "3.12.14",
+    "cpython_syntax": "PASS",
+    "cpython_files": [
+      "host/scope_cli.py",
+      "firmware/scope_core.py",
+      "firmware/main.py"
+    ],
+    "temporary_directory": "tmp/butterfly-scope-verify-i8ic9v7l"
+  },
+  "simulation": {
+    "command": "python3 host/scope_cli.py simulate --out validation/scope-simulation.jsonl",
+    "exit_code": 0,
+    "records": 321,
+    "time_step_ms": 10,
+    "commanded_active_records": 300,
+    "commanded_pulse_us": 1000,
+    "commanded_active_elapsed_ms": [
+      0,
+      2990
+    ],
+    "inactive_records": 21,
+    "inactive_elapsed_ms": [
+      3000,
+      3200
+    ],
+    "all_measured_fields_null": true,
+    "checks": "PASS: contiguous simulated timestamps; only the fixed 1000 us command before 3000 ms; output disabled from 3000 ms; measured fields null."
+  },
+  "files_sha256": {
+    "firmware/main.py": "7e4123ccc10dfc32d9346a38a547b09417642a1ac52dcf7129a96e7717cfacdd",
+    "firmware/scope_core.py": "cc63ea3364bc90e78f25c190d5992ef7ed584bc764af0783525115794650d894",
+    "host/scope_cli.py": "75c08b6098ac27f7b468061f0e5a5ef0bc4d5502db0117f858a0f43aac184a3b",
+    "host/requirements.txt": "0b81718d1cbe8a7696e45a9388c9205272b5e345cd79d0cf1ccfb7a9fd1925e9",
+    "tests/test_scope_boot.py": "9de4fee0ce9b130a187e67dfaad7edbdf843a5c467b9e68d5ffa38ab21ddd8bf",
+    "tests/test_scope_core.py": "1d917d336e6d162fa03052fa86e2176116754b6f7908ae576730b7648b040f72",
+    "tests/test_scope_host.py": "665673febfa78f1beb7f2800738b8b929dd1e5d6322d722fa1295e001b576ae6"
+  },
+  "evidence_sha256": {
+    "validation/unittest.txt": "29692555f8973818fa1e3de30259d678c848237de4a9bd864ab029b56dbe4bef",
+    "validation/compile.txt": "2a72951391efb4bf6ba75d701fc323062a88bd89b8dd3c316c325895b8dfed7b",
+    "validation/compile-checks.json": "5143729718f73dbe0e5407b1869218baf99d1075a800d2633fb1d758558d7403",
+    "validation/scope-simulation.jsonl": "16d5ad2d2d23329219a381195adda94925f2de8eed137d1b6a08fdae5198c190"
+  },
+  "hardware": {
+    "physical_serial_port_opened": false,
+    "device_flashing_performed": false,
+    "gpio_or_pwm_measured": false,
+    "usb_or_estop_measured": false,
+    "actuator_connected": false,
+    "flight_tested": false,
+    "scope_measurement_record": "NOT_MEASURED; measurements-template.json is blank."
+  },
+  "unverified": [
+    "MicroPython bytecode compilation does not demonstrate execution on RP2350.",
+    "Fake GPIO, serial transports and clocks do not establish physical voltage, pulse width, stop latency or reset transients.",
+    "The normal 3 second software duration is not a measured hard real-time hardware cutoff.",
+    "Operator declarations are not physical actuator-disconnection detection.",
+    "First attached-servo without-wing qualification remains unavailable and unperformed."
+  ],
+  "old_bench_untouched": {
+    "existing_suite_count": 33,
+    "rerun_this_scope_validation": false,
+    "recorded_source_hashes_match": {
+      "firmware/bench_core.py": true,
+      "firmware/main.py": true,
+      "host/bench_cli.py": true
+    },
+    "servo_profile_confirmed": false,
+    "old_watchdog_installation_behavior_changed": false
+  }
+}

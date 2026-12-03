@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1210" viewBox="0 0 1800 1210" role="img">
+<title>系统连接：遥控、主控与左右翼组</title>
+<desc>无线控制进入EP2，EP2通过双向CRSF UART连接STM32。IMU、SWD和独立日志连接主控；主控经两路候选PWM接口驱动左右翼组。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="60" y="75" font-family="Arial Unicode MS" font-size="48" fill="#172430" text-anchor="start">系统连接：遥控、主控与左右翼组</text>
+<text x="60" y="137" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">主板原理图草案；两路位置驱动为待验证候选，执行器与飞控程序尚未定型。</text>
+<polyline points="60,165 1740,165" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<rect x="60" y="250" width="310" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="215" y="297" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">双摇杆遥控器</text>
+<text x="215" y="344" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">ELRS 2.4 GHz</text>
+<text x="215" y="385" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">频段与配置须匹配</text>
+<rect x="440" y="250" width="310" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="595" y="297" font-family="Arial Unicode MS" font-size="36" fill="#173E61" text-anchor="middle">外接 EP2 接收机</text>
+<text x="595" y="344" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">TCXO 版本</text>
+<text x="595" y="385" font-family="Arial Unicode MS" font-size="30" fill="#172430" text-anchor="middle">控制接收 / 遥测回传</text>
+<rect x="870" y="250" width="455" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1097.5" y="297" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">U1 自研主板主控</text>
+<text x="1097.5" y="344" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">STM32F411CEU6</text>
+<text x="1097.5" y="385" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">通道检查 / 姿态与轨迹</text>
+<rect x="1410" y="250" width="330" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1575" y="297" font-family="Arial Unicode MS" font-size="33" fill="#173E61" text-anchor="middle">两路候选位置 PWM</text>
+<text x="1575" y="344" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">U7/U8 电平缓冲</text>
+<text x="1575" y="385" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">U9 默认信号禁能</text>
+<polyline points="370,315 440,315" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="440.00,315.00 423.64,322.50 423.64,307.50" fill="#173E61"/>
+<text x="405" y="218" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">无线控制</text>
+<polyline points="440,373 370,373" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="370.00,373.00 386.36,365.50 386.36,380.50" fill="#173E61"/>
+<text x="405" y="455" font-family="Arial Unicode MS" font-size="30" fill="#172430" text-anchor="middle">遥测</text>
+<polyline points="750,305 870,305" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="870.00,305.00 853.64,312.50 853.64,297.50" fill="#173E61"/>
+<text x="810" y="218" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="middle">控制：TX → RX</text>
+<polyline points="870,370 750,370" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="750.00,370.00 766.36,362.50 766.36,377.50" fill="#173E61"/>
+<text x="630" y="455" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="middle">遥测：RX ← TX</text>
+<polyline points="1325,329 1410,329" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1410.00,329.00 1393.64,336.50 1393.64,321.50" fill="#173E61"/>
+<text x="1367" y="218" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">PWM</text>
+<rect x="870" y="590" width="455" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1097.5" y="637" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">U2 姿态传感器</text>
+<text x="1097.5" y="684" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">LSM6DSO</text>
+<text x="1097.5" y="725" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">角速度 / 加速度 / 数据就绪</text>
+<polyline points="980,405 980,590" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="980.00,590.00 972.50,573.64 987.50,573.64" fill="#173E61"/>
+<polygon points="980.00,405.00 987.50,421.36 972.50,421.36" fill="#173E61"/>
+<text x="1015" y="485" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">SPI 双向</text>
+<text x="1015" y="531" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">INT1 向主控上报</text>
+<rect x="440" y="580" width="310" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="595" y="627" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">SWD 调试接口</text>
+<text x="595" y="674" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">烧录 / 复位 / 调试</text>
+<text x="595" y="715" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">地面调试器连接</text>
+<polyline points="750,657 800,657 800,389 870,389" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="870.00,389.00 853.64,396.50 853.64,381.50" fill="#173E61"/>
+<polygon points="750.00,657.00 766.36,649.50 766.36,664.50" fill="#173E61"/>
+<rect x="440" y="840" width="310" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="595" y="887" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">独立日志接口</text>
+<text x="595" y="934" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">USART2 / 3.3 V</text>
+<text x="595" y="975" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">不占用接收机串口</text>
+<polyline points="750,917 829,917 829,492 907,492 907,405" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="907.00,405.00 914.50,421.36 899.50,421.36" fill="#173E61"/>
+<polygon points="750.00,917.00 766.36,909.50 766.36,924.50" fill="#173E61"/>
+<rect x="1410" y="590" width="330" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1575" y="637" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">左候选位置舵机</text>
+<text x="1575" y="684" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">驱动左前后翼组</text>
+<text x="1575" y="725" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">电气参数与负载待验</text>
+<rect x="1410" y="840" width="330" height="155" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1575" y="887" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="middle">右候选位置舵机</text>
+<text x="1575" y="934" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">驱动右前后翼组</text>
+<text x="1575" y="975" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="middle">执行器型号未冻结</text>
+<polyline points="1575,405 1575,590" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1575.00,590.00 1567.50,573.64 1582.50,573.64" fill="#173E61"/>
+<text x="1594" y="520" font-family="Arial Unicode MS" font-size="30" fill="#172430" text-anchor="start">左路 PWM</text>
+<polyline points="1480,405 1370,405 1370,918 1410,918" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1410.00,918.00 1393.64,925.50 1393.64,910.50" fill="#173E61"/>
+<text x="1390" y="811" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">右路</text>
+<text x="60" y="634" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">实线箭头：数据方向</text>
+<text x="60" y="686" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">双箭头：双向接口</text>
+<text x="60" y="738" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">翼组由机构承力</text>
+<text x="60" y="790" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">不是 PCB 焊盘承力</text>
+<text x="60" y="1090" font-family="Arial Unicode MS" font-size="34" fill="#172430" text-anchor="start">CRSF：420000 baud、非反相、全双工；动力许可与独立电源路径见电源图。</text>
+<text x="60" y="1150" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">当前无已验证飞控固件、PCB 布线或试飞结果；两路执行器不能直接等同独立三轴控制。</text>
+</svg>

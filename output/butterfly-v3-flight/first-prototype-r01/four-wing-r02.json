@@ -1,0 +1,1356 @@
+{
+  "four_panels_total_area_m2": 0.10220322678375748,
+  "nominal_span_mm": 600,
+  "panels_total": 4,
+  "drives_total": 2,
+  "static_gap_mm": 4.0,
+  "panels": {
+    "fore": {
+      "outline_outboard_aft_mm": [
+        [
+          0,
+          -4
+        ],
+        [
+          30,
+          -64
+        ],
+        [
+          71,
+          -112
+        ],
+        [
+          124,
+          -144
+        ],
+        [
+          169,
+          -150
+        ],
+        [
+          209,
+          -138
+        ],
+        [
+          245,
+          -113
+        ],
+        [
+          273,
+          -82
+        ],
+        [
+          288,
+          -44
+        ],
+        [
+          282,
+          -12
+        ],
+        [
+          255,
+          15
+        ],
+        [
+          216.33390173841832,
+          25.545299525885913
+        ],
+        [
+          0.0,
+          2.9891581124015367
+        ]
+      ],
+      "root_mm": [
+        0,
+        1
+      ],
+      "rods_mm": [
+        [
+          "F1",
+          1.0,
+          [
+            0,
+            1
+          ],
+          [
+            279,
+            -44
+          ]
+        ],
+        [
+          "F2",
+          0.8,
+          [
+            0,
+            1
+          ],
+          [
+            73,
+            -105
+          ]
+        ],
+        [
+          "F3",
+          0.8,
+          [
+            73,
+            -105
+          ],
+          [
+            167,
+            -143
+          ]
+        ],
+        [
+          "F4",
+          0.8,
+          [
+            167,
+            -143
+          ],
+          [
+            241,
+            -108
+          ]
+        ],
+        [
+          "F5",
+          0.8,
+          [
+            241,
+            -108
+          ],
+          [
+            279,
+            -44
+          ]
+        ],
+        [
+          "F6",
+          0.5,
+          [
+            73,
+            -105
+          ],
+          [
+            86,
+            -10
+          ]
+        ],
+        [
+          "F7",
+          0.5,
+          [
+            167,
+            -143
+          ],
+          [
+            154,
+            -22
+          ]
+        ],
+        [
+          "F8",
+          0.5,
+          [
+            241,
+            -108
+          ],
+          [
+            222,
+            -34
+          ]
+        ],
+        [
+          "F9",
+          0.5,
+          [
+            154,
+            -22
+          ],
+          [
+            205,
+            23
+          ]
+        ],
+        [
+          "F10",
+          0.5,
+          [
+            92,
+            9
+          ],
+          [
+            205,
+            23
+          ]
+        ]
+      ],
+      "single_area_m2": 0.03572284954519674,
+      "rms_area_radius_m": 0.168530693286605,
+      "film_mass_g": 0.6078600078610678,
+      "rods_mass_g": 0.7644179124704487,
+      "film_rods_inertia_kgm2": 3.736449911918229e-05,
+      "spanwise_reach_m": 0.288
+    },
+    "hind": {
+      "outline_outboard_aft_mm": [
+        [
+          212.44070505359346,
+          29.1610575803902
+        ],
+        [
+          225,
+          48
+        ],
+        [
+          215,
+          72
+        ],
+        [
+          185,
+          96
+        ],
+        [
+          144,
+          108
+        ],
+        [
+          98,
+          108
+        ],
+        [
+          55,
+          91
+        ],
+        [
+          23,
+          56
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0.0,
+          7.010841887598464
+        ]
+      ],
+      "root_mm": [
+        0,
+        10
+      ],
+      "rods_mm": [
+        [
+          "H1",
+          0.8,
+          [
+            0,
+            10
+          ],
+          [
+            144,
+            100
+          ]
+        ],
+        [
+          "H2",
+          0.8,
+          [
+            144,
+            100
+          ],
+          [
+            208,
+            68
+          ]
+        ],
+        [
+          "H3",
+          0.8,
+          [
+            0,
+            10
+          ],
+          [
+            208,
+            31
+          ]
+        ],
+        [
+          "H4",
+          0.5,
+          [
+            50,
+            26
+          ],
+          [
+            91,
+            95
+          ]
+        ],
+        [
+          "H5",
+          0.5,
+          [
+            123,
+            28
+          ],
+          [
+            173,
+            92
+          ]
+        ],
+        [
+          "H6",
+          0.5,
+          [
+            200,
+            32
+          ],
+          [
+            215,
+            61
+          ]
+        ]
+      ],
+      "single_area_m2": 0.015378763846682002,
+      "rms_area_radius_m": 0.12687619383756227,
+      "film_mass_g": 0.26168504561514094,
+      "rods_mass_g": 0.3967863898360186,
+      "film_rods_inertia_kgm2": 1.0124175310574692e-05,
+      "spanwise_reach_m": 0.225
+    }
+  },
+  "physical_flight": "UNVERIFIED",
+  "scenarios": [
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.02282119198406279,
+        "net_force_x_N": 0.02491883268473551,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.03875808244316899,
+        "net_force_x_N": 0.001290624323677002,
+        "fore_bias_tip_twist_lag_deg": [
+          10,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          15,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "reference",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.01833043760009816,
+        "net_force_x_N": 0.032705967898715355,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "reference",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.06997120322429208,
+        "net_force_x_N": 0.002904784521976516,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "reference",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.07193253453377996,
+        "net_force_x_N": 0.0023839897667797465,
+        "fore_bias_tip_twist_lag_deg": [
+          10,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          15,
+          30,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "reference",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.050392114093473495,
+        "net_force_x_N": 0.0013346256976809953,
+        "fore_bias_tip_twist_lag_deg": [
+          5,
+          30,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          5,
+          30,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "reference",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "reference",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "reference",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.013099665972037752,
+        "net_force_x_N": 0.04205053015549118,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.07752193686455125,
+        "net_force_x_N": 0.02077065581792748,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.12460557581192183,
+        "net_force_x_N": 0.0001452239590789327,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          10,
+          30,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.13906713228950873,
+        "net_force_x_N": 0.0003177885963825157,
+        "fore_bias_tip_twist_lag_deg": [
+          15,
+          20,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          5,
+          20,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.12597240665705922,
+        "net_force_x_N": 0.0002541449330680781,
+        "fore_bias_tip_twist_lag_deg": [
+          10,
+          20,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          0,
+          10,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.08974911381676524,
+        "net_force_x_N": 0.0013191038121419824,
+        "fore_bias_tip_twist_lag_deg": [
+          5,
+          20,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          0,
+          10,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 32,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.03501078198989939,
+        "net_force_x_N": 0.038935676069899235,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.06770558612203027,
+        "net_force_x_N": 0.00150063689847593,
+        "fore_bias_tip_twist_lag_deg": [
+          15,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.03995675284149649,
+        "net_force_x_N": 0.0017108744156394047,
+        "fore_bias_tip_twist_lag_deg": [
+          5,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          10,
+          30,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "reference",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.028130589334089906,
+        "net_force_x_N": 0.05110307484174274,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "reference",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.08219290429300416,
+        "net_force_x_N": 0.01869272058684202,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "reference",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.11122955390621944,
+        "net_force_x_N": 0.003457472659726695,
+        "fore_bias_tip_twist_lag_deg": [
+          15,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "reference",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.10554820126418006,
+        "net_force_x_N": 0.0038925768701076197,
+        "fore_bias_tip_twist_lag_deg": [
+          10,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          10,
+          30,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "reference",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.07554266658848666,
+        "net_force_x_N": 0.0020853526526265443,
+        "fore_bias_tip_twist_lag_deg": [
+          5,
+          30,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          5,
+          30,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "reference",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "reference",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.02011947482147187,
+        "net_force_x_N": 0.06570395336795495,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.08538407612190661,
+        "net_force_x_N": 0.04663085840573354,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.15267310059177427,
+        "net_force_x_N": 0.01499428552478401,
+        "fore_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          40,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.1979354561977327,
+        "net_force_x_N": 1.6586653822569727e-05,
+        "fore_bias_tip_twist_lag_deg": [
+          15,
+          40,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          20,
+          20,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.20666170159655206,
+        "net_force_x_N": 0.00518865735600491,
+        "fore_bias_tip_twist_lag_deg": [
+          10,
+          30,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          15,
+          30,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.178835108943332,
+        "net_force_x_N": 0.0019057175797375508,
+        "fore_bias_tip_twist_lag_deg": [
+          10,
+          30,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          0,
+          20,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 40,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": {
+        "force_z_N": 0.1191486705290315,
+        "net_force_x_N": 0.0022535527642039872,
+        "fore_bias_tip_twist_lag_deg": [
+          5,
+          30,
+          0
+        ],
+        "hind_bias_tip_twist_lag_deg": [
+          0,
+          10,
+          0
+        ]
+      },
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "reference",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "reference",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "reference",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "reference",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "reference",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "reference",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "reference",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 2.5,
+      "single_amplitude_deg": 50,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "conservative",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "reference",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "reference",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "reference",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "reference",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "reference",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "reference",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "reference",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 0.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 1.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 1.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 2.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 2.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 3.0,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    },
+    {
+      "freq_hz": 3.0,
+      "single_amplitude_deg": 45,
+      "polar": "optimistic",
+      "prescribed_speed_m_s": 3.5,
+      "best_with_thrust_and_drive": null,
+      "passing_1p2_weight": 0
+    }
+  ],
+  "combinations_per_scenario": 5625,
+  "assumptions": "Fore and hind root stroke in phase with distinct imposed passive twist; illustrative polars, no wing-wake interaction or 6DoF.",
+  "side_inertia_with_remainder_near_root_kgm2": 4.8921006468923204e-05,
+  "target_weight_N": 0.34323275000000003,
+  "reserve_weight_N": 0.4118793
+}

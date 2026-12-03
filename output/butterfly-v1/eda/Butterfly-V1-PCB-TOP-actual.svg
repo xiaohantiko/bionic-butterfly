@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="845" viewBox="0 0 1080 845"><style>text{font-family:Arial,"PingFang SC","Noto Sans CJK SC",sans-serif}.title{font-size:34px;font-weight:700;fill:#173b37}.sub{font-size:19px;fill:#546663}.pt{font-size:24px;font-weight:700;fill:#173b37}.ps{font-size:17px;fill:#667a76}.copper{fill:#eac879}.ref{font-size:13px;font-weight:700;text-anchor:middle;dominant-baseline:central;fill:#123f3b;stroke:#ebf3e8;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}.dim{font-size:16px;text-anchor:middle;fill:#677975}.foot{font-size:16px;fill:#667a76}</style><rect width="100%" height="100%" fill="#f6f7f2"/><g transform="translate(10,14)">
+<text x="18" y="28" class="pt">正面 · TOP</text>
+<text x="18" y="54" class="ps">28 个器件 · 125 个焊盘</text>
+<rect x="25" y="92" width="990" height="630" fill="#123f3b" stroke="#32645e" stroke-width="2"/>
+<g class="copper" data-pad="ANT1.1" transform="translate(78.9496,411.4469) rotate(-90)"><title>ANT1.1 · RF_50OHM</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="ANT1.2" transform="translate(78.9496,312.4631) rotate(-90)"><title>ANT1.2 · GND</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="C1.2" transform="translate(642.4486,532.9478) rotate(0)"><title>C1.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C1.1" transform="translate(604.6153,532.9478) rotate(0)"><title>C1.1 · DEC1</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C3.2" transform="translate(215.3095,469.9685) rotate(-180)"><title>C3.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C3.1" transform="translate(253.1428,469.9685) rotate(-180)"><title>C3.1 · DEC3</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C4.2" transform="translate(474.9991,649.9910) rotate(90.00000000000001)"><title>C4.2 · GND</title><rect x="-18.0022" y="-20.2311" width="36.0045" height="40.4622" rx="0.0000"/></g>
+<g class="copper" data-pad="C4.1" transform="translate(474.9991,587.0117) rotate(90.00000000000001)"><title>C4.1 · DEC4</title><rect x="-18.0022" y="-20.2311" width="36.0045" height="40.4622" rx="0.0000"/></g>
+<g class="copper" data-pad="C5.2" transform="translate(564.9532,214.8509) rotate(-90)"><title>C5.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C5.1" transform="translate(564.9532,252.6842) rotate(-90)"><title>C5.1 · 3V3</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C6.2" transform="translate(268.0018,574.4387) rotate(90.00000000000001)"><title>C6.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C6.1" transform="translate(268.0018,536.6054) rotate(90.00000000000001)"><title>C6.1 · 3V3</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C7.2" transform="translate(564.9532,620.7302) rotate(90.00000000000001)"><title>C7.2 · GND</title><rect x="-18.0022" y="-20.2311" width="36.0045" height="40.4622" rx="0.0000"/></g>
+<g class="copper" data-pad="C7.1" transform="translate(564.9532,557.7509) rotate(90.00000000000001)"><title>C7.1 · 3V3</title><rect x="-18.0022" y="-20.2311" width="36.0045" height="40.4622" rx="0.0000"/></g>
+<g class="copper" data-pad="C8.2" transform="translate(105.1243,532.9478) rotate(-180)"><title>C8.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C8.1" transform="translate(142.9576,532.9478) rotate(-180)"><title>C8.1 · HFXO_1</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C9.2" transform="translate(220.7959,650.9054) rotate(90.00000000000001)"><title>C9.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C9.1" transform="translate(220.7959,613.0721) rotate(90.00000000000001)"><title>C9.1 · HFXO_2</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C10.2" transform="translate(250.0567,439.4504) rotate(90.00000000000001)"><title>C10.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C10.1" transform="translate(250.0567,401.6171) rotate(90.00000000000001)"><title>C10.1 · RF_SOC</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C13.2" transform="translate(552.3802,111.7523) rotate(0)"><title>C13.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C13.1" transform="translate(514.5469,111.7523) rotate(0)"><title>C13.1 · 3V3</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C14.2" transform="translate(318.8653,146.0423) rotate(-180)"><title>C14.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C14.1" transform="translate(356.6986,146.0423) rotate(-180)"><title>C14.1 · 3V3</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C15.2" transform="translate(898.9378,361.9550) rotate(0)"><title>C15.2 · GND</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C15.1" transform="translate(861.1045,361.9550) rotate(0)"><title>C15.1 · SW_CT</title><rect x="-11.2585" y="-12.1729" width="22.5171" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="C16.2" transform="translate(670.7950,380.0144) rotate(-90)"><title>C16.2 · GND</title><rect x="-31.7182" y="-30.3467" width="63.4365" height="60.6933" rx="0.0000"/></g>
+<g class="copper" data-pad="C16.1" transform="translate(670.7950,469.9685) rotate(-90)"><title>C16.1 · SERVO_IN</title><rect x="-31.7182" y="-30.3467" width="63.4365" height="60.6933" rx="0.0000"/></g>
+<g class="copper" data-pad="C17.2" transform="translate(879.9640,587.0117) rotate(0)"><title>C17.2 · GND</title><rect x="-31.7182" y="-30.3467" width="63.4365" height="60.6933" rx="0.0000"/></g>
+<g class="copper" data-pad="C17.1" transform="translate(790.0099,587.0117) rotate(0)"><title>C17.1 · SERVO_V</title><rect x="-31.7182" y="-30.3467" width="63.4365" height="60.6933" rx="0.0000"/></g>
+<g class="copper" data-pad="J1.1" transform="translate(961.0027,425.0486) rotate(-90)"><title>J1.1 · BAT_RAW</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J1.2" transform="translate(961.0027,325.9505) rotate(-90)"><title>J1.2 · BAT_MID</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J1.3" transform="translate(961.0027,226.9667) rotate(-90)"><title>J1.3 · GND</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J2.1" transform="translate(776.5225,146.0423) rotate(0)"><title>J2.1 · GND</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J2.2" transform="translate(875.5063,146.0423) rotate(0)"><title>J2.2 · SERVO_V</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J2.3" transform="translate(974.4901,146.0423) rotate(0)"><title>J2.3 · PWM_L</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J3.1" transform="translate(776.5225,668.0504) rotate(0)"><title>J3.1 · GND</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J3.2" transform="translate(875.5063,668.0504) rotate(0)"><title>J3.2 · SERVO_V</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J3.3" transform="translate(974.4901,668.0504) rotate(0)"><title>J3.3 · PWM_R</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J4.1" transform="translate(605.5297,146.0423) rotate(0)"><title>J4.1 · SERVO_EXT</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="J4.2" transform="translate(704.5135,146.0423) rotate(0)"><title>J4.2 · GND</title><rect x="-31.4897" y="-40.5194" width="62.9793" height="81.0387" rx="6.7500"/></g>
+<g class="copper" data-pad="JP1.2" transform="translate(691.0261,224.5664) rotate(-90)"><title>JP1.2 · SERVO_IN</title><rect x="-18.1737" y="-19.4310" width="36.3474" height="38.8620" rx="0.0000"/></g>
+<g class="copper" data-pad="JP1.1" transform="translate(691.0261,292.3463) rotate(-90)"><title>JP1.1 · BAT_RAW</title><rect x="-18.1737" y="-19.4310" width="36.3474" height="38.8620" rx="0.0000"/></g>
+<g class="copper" data-pad="JP2.2" transform="translate(767.4928,224.5664) rotate(-90)"><title>JP2.2 · SERVO_IN</title><rect x="-18.1737" y="-19.4310" width="36.3474" height="38.8620" rx="0.0000"/></g>
+<g class="copper" data-pad="JP2.1" transform="translate(767.4928,292.3463) rotate(-90)"><title>JP2.1 · SERVO_EXT</title><rect x="-18.1737" y="-19.4310" width="36.3474" height="38.8620" rx="0.0000"/></g>
+<g class="copper" data-pad="L1.2" transform="translate(172.5613,397.9595) rotate(-180)"><title>L1.2 · RF_50OHM</title><rect x="-12.1729" y="-12.1729" width="24.3459" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="L1.1" transform="translate(210.3946,397.9595) rotate(-180)"><title>L1.1 · RF_SOC</title><rect x="-12.1729" y="-12.1729" width="24.3459" height="24.3459" rx="0.0000"/></g>
+<g class="copper" data-pad="R5.2" transform="translate(886.9363,294.5180) rotate(0)"><title>R5.2 · QOD</title><rect x="-18.1737" y="-19.4310" width="36.3474" height="38.8620" rx="0.0000"/></g>
+<g class="copper" data-pad="R5.1" transform="translate(819.0421,294.5180) rotate(0)"><title>R5.1 · SERVO_SW</title><rect x="-18.1737" y="-19.4310" width="36.3474" height="38.8620" rx="0.0000"/></g>
+<g class="copper" data-pad="R6.2" transform="translate(915.9685,510.5450) rotate(0)"><title>R6.2 · SERVO_V</title><rect x="-25.4889" y="-30.9753" width="50.9778" height="61.9506" rx="0.0000"/></g>
+<g class="copper" data-pad="R6.1" transform="translate(826.0144,510.5450) rotate(0)"><title>R6.1 · SERVO_SW</title><rect x="-25.4889" y="-30.9753" width="50.9778" height="61.9506" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.1" transform="translate(564.0388,505.9730) rotate(-180)"><title>U1.1 · DEC1</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.2" transform="translate(564.0388,488.0279) rotate(-180)"><title>U1.2 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.3" transform="translate(564.0388,469.9685) rotate(-180)"><title>U1.3 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.4" transform="translate(564.0388,452.0234) rotate(-180)"><title>U1.4 · VBAT_SENSE</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.5" transform="translate(564.0388,433.9640) rotate(-180)"><title>U1.5 · VMID_SENSE</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.6" transform="translate(564.0388,416.0189) rotate(-180)"><title>U1.6 · ISERVO_SENSE</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.7" transform="translate(564.0388,397.9595) rotate(-180)"><title>U1.7 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.8" transform="translate(564.0388,380.0144) rotate(-180)"><title>U1.8 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.9" transform="translate(564.0388,361.9550) rotate(-180)"><title>U1.9 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.10" transform="translate(564.0388,344.0099) rotate(-180)"><title>U1.10 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.11" transform="translate(564.0388,325.9505) rotate(-180)"><title>U1.11 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.12" transform="translate(564.0388,308.0054) rotate(-180)"><title>U1.12 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.13" transform="translate(528.9487,272.9153) rotate(-180)"><title>U1.13 · 3V3</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.14" transform="translate(511.0036,272.9153) rotate(-180)"><title>U1.14 · PWM_L_MCU</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.15" transform="translate(493.0585,272.9153) rotate(-180)"><title>U1.15 · PWM_R_MCU</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.16" transform="translate(474.9991,272.9153) rotate(-180)"><title>U1.16 · SERVO_EN_MCU</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.17" transform="translate(457.0540,272.9153) rotate(-180)"><title>U1.17 · IMU_INT</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.18" transform="translate(438.9946,272.9153) rotate(-180)"><title>U1.18 · IMU_CS</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.19" transform="translate(421.0495,272.9153) rotate(-180)"><title>U1.19 · SPI_SCK</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.20" transform="translate(402.9901,272.9153) rotate(-180)"><title>U1.20 · SPI_MOSI</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.21" transform="translate(385.0450,272.9153) rotate(-180)"><title>U1.21 · SPI_MISO</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.22" transform="translate(366.9856,272.9153) rotate(-180)"><title>U1.22 · UART_TX</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.23" transform="translate(349.0405,272.9153) rotate(-180)"><title>U1.23 · UART_RX</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.24" transform="translate(330.9811,272.9153) rotate(-180)"><title>U1.24 · NRESET</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.25" transform="translate(295.8910,308.0054) rotate(-180)"><title>U1.25 · SWDCLK</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.26" transform="translate(295.8910,325.9505) rotate(-180)"><title>U1.26 · SWDIO</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.27" transform="translate(295.8910,344.0099) rotate(-180)"><title>U1.27 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.28" transform="translate(295.8910,361.9550) rotate(-180)"><title>U1.28 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.29" transform="translate(295.8910,380.0144) rotate(-180)"><title>U1.29 · NC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.30" transform="translate(295.8910,397.9595) rotate(-180)"><title>U1.30 · RF_SOC</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.31" transform="translate(295.8910,416.0189) rotate(-180)"><title>U1.31 · GND</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.32" transform="translate(295.8910,433.9640) rotate(-180)"><title>U1.32 · DEC2_DNP</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.33" transform="translate(295.8910,452.0234) rotate(-180)"><title>U1.33 · DEC3</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.34" transform="translate(295.8910,469.9685) rotate(-180)"><title>U1.34 · HFXO_1</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.35" transform="translate(295.8910,488.0279) rotate(-180)"><title>U1.35 · HFXO_2</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.36" transform="translate(295.8910,505.9730) rotate(-180)"><title>U1.36 · 3V3</title><rect x="-17.2021" y="-4.5149" width="34.4043" height="9.0297" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.37" transform="translate(330.9811,541.0631) rotate(-180)"><title>U1.37 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.38" transform="translate(349.0405,541.0631) rotate(-180)"><title>U1.38 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.39" transform="translate(366.9856,541.0631) rotate(-180)"><title>U1.39 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.40" transform="translate(385.0450,541.0631) rotate(-180)"><title>U1.40 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.41" transform="translate(402.9901,541.0631) rotate(-180)"><title>U1.41 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.42" transform="translate(421.0495,541.0631) rotate(-180)"><title>U1.42 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.43" transform="translate(438.9946,541.0631) rotate(-180)"><title>U1.43 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.44" transform="translate(457.0540,541.0631) rotate(-180)"><title>U1.44 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.45" transform="translate(474.9991,541.0631) rotate(-180)"><title>U1.45 · GND</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.46" transform="translate(493.0585,541.0631) rotate(-180)"><title>U1.46 · DEC4</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.47" transform="translate(511.0036,541.0631) rotate(-180)"><title>U1.47 · NC</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.48" transform="translate(528.9487,541.0631) rotate(-180)"><title>U1.48 · 3V3</title><rect x="-4.5149" y="-17.2021" width="9.0297" height="34.4043" rx="0.0000"/></g>
+<g class="copper" data-pad="U1.49" transform="translate(429.9649,406.9892) rotate(-180)"><title>U1.49 · GND</title><rect x="-103.4986" y="-103.4986" width="206.9973" height="206.9973" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.1" transform="translate(509.2891,221.1374) rotate(-180)"><title>U2.1 · SPI_MISO</title><rect x="-15.2019" y="-6.2865" width="30.4038" height="12.5730" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.2" transform="translate(509.2891,198.6203) rotate(-180)"><title>U2.2 · GND</title><rect x="-15.2019" y="-6.2865" width="30.4038" height="12.5730" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.3" transform="translate(509.2891,176.1032) rotate(-180)"><title>U2.3 · GND</title><rect x="-15.2019" y="-6.2865" width="30.4038" height="12.5730" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.4" transform="translate(509.2891,153.7004) rotate(-180)"><title>U2.4 · IMU_INT</title><rect x="-15.2019" y="-6.2865" width="30.4038" height="12.5730" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.5" transform="translate(474.9991,141.8132) rotate(-180)"><title>U2.5 · 3V3</title><rect x="-6.2865" y="-15.2019" width="12.5730" height="30.4038" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.6" transform="translate(452.4820,141.8132) rotate(-180)"><title>U2.6 · GND</title><rect x="-6.2865" y="-15.2019" width="12.5730" height="30.4038" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.7" transform="translate(429.9649,141.8132) rotate(-180)"><title>U2.7 · GND</title><rect x="-6.2865" y="-15.2019" width="12.5730" height="30.4038" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.8" transform="translate(395.6749,153.7004) rotate(-180)"><title>U2.8 · 3V3</title><rect x="-15.2019" y="-6.2865" width="30.4038" height="12.5730" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.9" transform="translate(395.6749,176.1032) rotate(-180)"><title>U2.9 · NC</title><rect x="-15.2019" y="-6.2865" width="30.4038" height="12.5730" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.10" transform="translate(395.6749,198.6203) rotate(-180)"><title>U2.10 · NC</title><rect x="-15.2019" y="-6.2865" width="30.4038" height="12.5730" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.11" transform="translate(395.6749,221.1374) rotate(-180)"><title>U2.11 · NC</title><rect x="-15.2019" y="-6.2865" width="30.4038" height="12.5730" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.12" transform="translate(429.9649,232.9103) rotate(-180)"><title>U2.12 · IMU_CS</title><rect x="-6.2865" y="-15.2019" width="12.5730" height="30.4038" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.13" transform="translate(452.4820,232.9103) rotate(-180)"><title>U2.13 · SPI_SCK</title><rect x="-6.2865" y="-15.2019" width="12.5730" height="30.4038" rx="0.0000"/></g>
+<g class="copper" data-pad="U2.14" transform="translate(474.9991,232.9103) rotate(-180)"><title>U2.14 · SPI_MOSI</title><rect x="-6.2865" y="-15.2019" width="12.5730" height="30.4038" rx="0.0000"/></g>
+<g class="copper" data-pad="U4.1" transform="translate(827.2717,427.2203) rotate(-89.99999999999997)"><title>U4.1 · SERVO_SW</title><rect x="-8.1724" y="-13.6588" width="16.3449" height="27.3177" rx="8.1724"/></g>
+<g class="copper" data-pad="U4.2" transform="translate(827.2717,397.9595) rotate(-89.99999999999997)"><title>U4.2 · QOD</title><rect x="-8.1724" y="-13.6588" width="16.3449" height="27.3177" rx="8.1724"/></g>
+<g class="copper" data-pad="U4.3" transform="translate(827.2717,368.6987) rotate(-89.99999999999997)"><title>U4.3 · SW_CT</title><rect x="-8.1724" y="-13.6588" width="16.3449" height="27.3177" rx="8.1724"/></g>
+<g class="copper" data-pad="U4.4" transform="translate(734.6887,368.6987) rotate(-89.99999999999997)"><title>U4.4 · GND</title><rect x="-8.1724" y="-13.6588" width="16.3449" height="27.3177" rx="8.1724"/></g>
+<g class="copper" data-pad="U4.5" transform="translate(734.6887,397.9595) rotate(-89.99999999999997)"><title>U4.5 · SERVO_EN</title><rect x="-8.1724" y="-13.6588" width="16.3449" height="27.3177" rx="8.1724"/></g>
+<g class="copper" data-pad="U4.6" transform="translate(734.6887,427.2203) rotate(-89.99999999999997)"><title>U4.6 · SERVO_IN</title><rect x="-8.1724" y="-13.6588" width="16.3449" height="27.3177" rx="8.1724"/></g>
+<g class="copper" data-pad="U4.7" transform="translate(780.9802,397.9595) rotate(-180)"><title>U4.7 · GND</title><rect x="-22.5171" y="-36.0045" width="45.0342" height="72.0090" rx="0.0000"/></g>
+<g class="copper" data-pad="Y1.2" transform="translate(180.2194,573.5243) rotate(90.00000000000001)"><title>Y1.2 · GND</title><rect x="-20.2311" y="-18.0022" width="40.4622" height="36.0045" rx="0.0000"/></g>
+<g class="copper" data-pad="Y1.3" transform="translate(229.7113,573.5243) rotate(90.00000000000001)"><title>Y1.3 · HFXO_2</title><rect x="-20.2311" y="-18.0022" width="40.4622" height="36.0045" rx="0.0000"/></g>
+<g class="copper" data-pad="Y1.4" transform="translate(229.7113,510.5450) rotate(90.00000000000001)"><title>Y1.4 · GND</title><rect x="-20.2311" y="-18.0022" width="40.4622" height="36.0045" rx="0.0000"/></g>
+<g class="copper" data-pad="Y1.1" transform="translate(180.2194,510.5450) rotate(90.00000000000001)"><title>Y1.1 · HFXO_1</title><rect x="-20.2311" y="-18.0022" width="40.4622" height="36.0045" rx="0.0000"/></g>
+<text class="ref" x="78.950" y="361.955">ANT1</text>
+<text class="ref" x="623.532" y="532.948">C1</text>
+<text class="ref" x="234.226" y="469.969">C3</text>
+<text class="ref" x="474.999" y="618.501">C4</text>
+<text class="ref" x="564.953" y="233.768">C5</text>
+<text class="ref" x="268.002" y="555.522">C6</text>
+<text class="ref" x="564.953" y="589.241">C7</text>
+<text class="ref" x="124.041" y="532.948">C8</text>
+<text class="ref" x="220.796" y="631.989">C9</text>
+<text class="ref" x="250.057" y="420.534">C10</text>
+<text class="ref" x="533.464" y="111.752">C13</text>
+<text class="ref" x="337.782" y="146.042">C14</text>
+<text class="ref" x="880.021" y="361.955">C15</text>
+<text class="ref" x="670.795" y="424.991">C16</text>
+<text class="ref" x="834.987" y="587.012">C17</text>
+<text class="ref" x="961.003" y="325.989">J1</text>
+<text class="ref" x="875.506" y="146.042">J2</text>
+<text class="ref" x="875.506" y="668.050">J3</text>
+<text class="ref" x="655.022" y="146.042">J4</text>
+<text class="ref" x="691.026" y="258.456">JP1</text>
+<text class="ref" x="767.493" y="258.456">JP2</text>
+<text class="ref" x="191.478" y="397.959">L1</text>
+<text class="ref" x="852.989" y="294.518">R5</text>
+<text class="ref" x="870.991" y="510.545">R6</text>
+<text class="ref" x="429.988" y="406.989">U1</text>
+<text class="ref" x="452.482" y="187.378">U2</text>
+<text class="ref" x="780.980" y="397.959">U4</text>
+<text class="ref" x="204.965" y="542.035">Y1</text>
+<path d="M 25,750 H 1015" stroke="#8a9698"/><path d="M 25,744 V 756 M 1015,744 V 756" stroke="#8a9698"/>
+<text x="520.0" y="772" class="dim">22 mm</text>
+<text x="1037" y="407.0" class="dim" transform="rotate(-90 1037 407.0)">14 mm</text>
+</g><text x="35" y="817" class="foot">实际铜焊盘位置 · 位号仅为预览标注 · 未布线工程草稿</text></svg>

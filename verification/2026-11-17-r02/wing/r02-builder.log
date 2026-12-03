@@ -1,0 +1,5 @@
+Area 0.102203, per-panel [('fore', 0.03572284954519674), ('hind', 0.015378763846682002)]
+84 × 5625 trials; passes = 0
+conservative {'freq_hz': 2.5, 'single_amplitude_deg': 40, 'polar': 'conservative', 'prescribed_speed_m_s': 1.0, 'best_with_thrust_and_drive': {'force_z_N': 0.06770558612203027, 'net_force_x_N': 0.00150063689847593, 'fore_bias_tip_twist_lag_deg': (15, 40, 0), 'hind_bias_tip_twist_lag_deg': (20, 40, 0)}, 'passing_1p2_weight': 0}
+reference {'freq_hz': 2.5, 'single_amplitude_deg': 40, 'polar': 'reference', 'prescribed_speed_m_s': 1.5, 'best_with_thrust_and_drive': {'force_z_N': 0.11122955390621944, 'net_force_x_N': 0.003457472659726695, 'fore_bias_tip_twist_lag_deg': (15, 40, 0), 'hind_bias_tip_twist_lag_deg': (20, 40, 0)}, 'passing_1p2_weight': 0}
+optimistic {'freq_hz': 2.5, 'single_amplitude_deg': 40, 'polar': 'optimistic', 'prescribed_speed_m_s': 2.5, 'best_with_thrust_and_drive': {'force_z_N': 0.20666170159655206, 'net_force_x_N': 0.00518865735600491, 'fore_bias_tip_twist_lag_deg': (10, 30, 0), 'hind_bias_tip_twist_lag_deg': (15, 30, 0)}, 'passing_1p2_weight': 0}

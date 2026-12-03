@@ -1,0 +1,3301 @@
+{
+  "43f8f48714cdd2a7": {
+    "head": {
+      "docType": "FOOTPRINT",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "43f8f48714cdd2a7",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "43f8f48714cdd2a7"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "LAYER",
+          "ticket": 1,
+          "id": "[\"LAYER\",1]"
+        },
+        {
+          "layerType": "TOP",
+          "layerName": "Top Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FF0000",
+          "activateTransparency": 1,
+          "inactiveColor": "#FF0000",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 2,
+          "id": "[\"LAYER\",2]"
+        },
+        {
+          "layerType": "BOTTOM",
+          "layerName": "Bottom Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#0000FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#0000FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 3,
+          "id": "[\"LAYER\",3]"
+        },
+        {
+          "layerType": "TOP_SILK",
+          "layerName": "Top Silkscreen Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FFCC00",
+          "activateTransparency": 1,
+          "inactiveColor": "#FFCC00",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 4,
+          "id": "[\"LAYER\",4]"
+        },
+        {
+          "layerType": "BOT_SILK",
+          "layerName": "Bottom Silkscreen Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#66CC33",
+          "activateTransparency": 1,
+          "inactiveColor": "#66CC33",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 5,
+          "id": "[\"LAYER\",5]"
+        },
+        {
+          "layerType": "TOP_SOLDER_MASK",
+          "layerName": "Top Solder Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#800080",
+          "activateTransparency": 1,
+          "inactiveColor": "#800080",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 6,
+          "id": "[\"LAYER\",6]"
+        },
+        {
+          "layerType": "BOT_SOLDER_MASK",
+          "layerName": "Bottom Solder Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#AA00FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#AA00FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 7,
+          "id": "[\"LAYER\",7]"
+        },
+        {
+          "layerType": "TOP_PASTE_MASK",
+          "layerName": "Top Paste Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#808080",
+          "activateTransparency": 1,
+          "inactiveColor": "#808080",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 8,
+          "id": "[\"LAYER\",8]"
+        },
+        {
+          "layerType": "BOT_PASTE_MASK",
+          "layerName": "Bottom Paste Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#800000",
+          "activateTransparency": 1,
+          "inactiveColor": "#800000",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 9,
+          "id": "[\"LAYER\",9]"
+        },
+        {
+          "layerType": "TOP_ASSEMBLY",
+          "layerName": "Top Assembly Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#33CC99",
+          "activateTransparency": 1,
+          "inactiveColor": "#33CC99",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 10,
+          "id": "[\"LAYER\",10]"
+        },
+        {
+          "layerType": "BOT_ASSEMBLY",
+          "layerName": "Bottom Assembly Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#5555FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#5555FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 11,
+          "id": "[\"LAYER\",11]"
+        },
+        {
+          "layerType": "OUTLINE",
+          "layerName": "Board Outline Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FF00FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#FF00FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 12,
+          "id": "[\"LAYER\",12]"
+        },
+        {
+          "layerType": "MULTI",
+          "layerName": "Multi-Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#C0C0C0",
+          "activateTransparency": 1,
+          "inactiveColor": "#C0C0C0",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 13,
+          "id": "[\"LAYER\",13]"
+        },
+        {
+          "layerType": "DOCUMENT",
+          "layerName": "Document Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FFFFFF",
+          "activateTransparency": 1,
+          "inactiveColor": "#FFFFFF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 14,
+          "id": "[\"LAYER\",14]"
+        },
+        {
+          "layerType": "MECHANICAL",
+          "layerName": "Mechanical Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#F022F0",
+          "activateTransparency": 1,
+          "inactiveColor": "#F022F0",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "CANVAS",
+          "ticket": 15,
+          "id": "CANVAS"
+        },
+        {
+          "originX": 0,
+          "originY": 0,
+          "unit": "mm",
+          "gridXSize": 10,
+          "gridYSize": 10,
+          "snapXSize": 0.5,
+          "snapYSize": 0.5,
+          "gridType": "NONE",
+          "multiGridType": "NONE",
+          "highlightValue": 0.5
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 16,
+          "id": "pad1"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "1",
+          "centerX": 0.0,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "RECT",
+            "width": 55.11811024,
+            "height": 70.86614173,
+            "radius": 5.90551181
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 1,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 17,
+          "id": "pad2"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "2",
+          "centerX": 86.61417323,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "RECT",
+            "width": 55.11811024,
+            "height": 70.86614173,
+            "radius": 5.90551181
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 2,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 18,
+          "id": "pad3"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "3",
+          "centerX": 173.22834646,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "RECT",
+            "width": 55.11811024,
+            "height": 70.86614173,
+            "radius": 5.90551181
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 3,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "FILL",
+          "ticket": 19,
+          "id": "pin1_mark"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 3,
+          "width": 3.93700787,
+          "fillStyle": "SOLID",
+          "path": [
+            [
+              "CIRCLE",
+              -41.33858268,
+              0,
+              3.93700787
+            ]
+          ],
+          "locked": false,
+          "zIndex": 4,
+          "isBridgingCopper": false,
+          "networkList": [],
+          "refs": []
+        }
+      ],
+      [
+        {
+          "type": "META",
+          "ticket": 20,
+          "id": "META"
+        },
+        {
+          "title": "BF_SOLDER3_2P2_FP",
+          "description": "Copper-only pads. No fitted connector. Top paste suppressed; verify imported mask and Gerber.",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "source": ""
+        }
+      ]
+    ]
+  },
+  "d9c2d260c8668348": {
+    "head": {
+      "docType": "FOOTPRINT",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "d9c2d260c8668348",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "d9c2d260c8668348"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "LAYER",
+          "ticket": 1,
+          "id": "[\"LAYER\",1]"
+        },
+        {
+          "layerType": "TOP",
+          "layerName": "Top Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FF0000",
+          "activateTransparency": 1,
+          "inactiveColor": "#FF0000",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 2,
+          "id": "[\"LAYER\",2]"
+        },
+        {
+          "layerType": "BOTTOM",
+          "layerName": "Bottom Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#0000FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#0000FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 3,
+          "id": "[\"LAYER\",3]"
+        },
+        {
+          "layerType": "TOP_SILK",
+          "layerName": "Top Silkscreen Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FFCC00",
+          "activateTransparency": 1,
+          "inactiveColor": "#FFCC00",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 4,
+          "id": "[\"LAYER\",4]"
+        },
+        {
+          "layerType": "BOT_SILK",
+          "layerName": "Bottom Silkscreen Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#66CC33",
+          "activateTransparency": 1,
+          "inactiveColor": "#66CC33",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 5,
+          "id": "[\"LAYER\",5]"
+        },
+        {
+          "layerType": "TOP_SOLDER_MASK",
+          "layerName": "Top Solder Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#800080",
+          "activateTransparency": 1,
+          "inactiveColor": "#800080",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 6,
+          "id": "[\"LAYER\",6]"
+        },
+        {
+          "layerType": "BOT_SOLDER_MASK",
+          "layerName": "Bottom Solder Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#AA00FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#AA00FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 7,
+          "id": "[\"LAYER\",7]"
+        },
+        {
+          "layerType": "TOP_PASTE_MASK",
+          "layerName": "Top Paste Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#808080",
+          "activateTransparency": 1,
+          "inactiveColor": "#808080",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 8,
+          "id": "[\"LAYER\",8]"
+        },
+        {
+          "layerType": "BOT_PASTE_MASK",
+          "layerName": "Bottom Paste Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#800000",
+          "activateTransparency": 1,
+          "inactiveColor": "#800000",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 9,
+          "id": "[\"LAYER\",9]"
+        },
+        {
+          "layerType": "TOP_ASSEMBLY",
+          "layerName": "Top Assembly Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#33CC99",
+          "activateTransparency": 1,
+          "inactiveColor": "#33CC99",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 10,
+          "id": "[\"LAYER\",10]"
+        },
+        {
+          "layerType": "BOT_ASSEMBLY",
+          "layerName": "Bottom Assembly Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#5555FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#5555FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 11,
+          "id": "[\"LAYER\",11]"
+        },
+        {
+          "layerType": "OUTLINE",
+          "layerName": "Board Outline Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FF00FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#FF00FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 12,
+          "id": "[\"LAYER\",12]"
+        },
+        {
+          "layerType": "MULTI",
+          "layerName": "Multi-Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#C0C0C0",
+          "activateTransparency": 1,
+          "inactiveColor": "#C0C0C0",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 13,
+          "id": "[\"LAYER\",13]"
+        },
+        {
+          "layerType": "DOCUMENT",
+          "layerName": "Document Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FFFFFF",
+          "activateTransparency": 1,
+          "inactiveColor": "#FFFFFF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 14,
+          "id": "[\"LAYER\",14]"
+        },
+        {
+          "layerType": "MECHANICAL",
+          "layerName": "Mechanical Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#F022F0",
+          "activateTransparency": 1,
+          "inactiveColor": "#F022F0",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "CANVAS",
+          "ticket": 15,
+          "id": "CANVAS"
+        },
+        {
+          "originX": 0,
+          "originY": 0,
+          "unit": "mm",
+          "gridXSize": 10,
+          "gridYSize": 10,
+          "snapXSize": 0.5,
+          "snapYSize": 0.5,
+          "gridType": "NONE",
+          "multiGridType": "NONE",
+          "highlightValue": 0.5
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 16,
+          "id": "pad1"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "1",
+          "centerX": 0.0,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "RECT",
+            "width": 55.11811024,
+            "height": 70.86614173,
+            "radius": 5.90551181
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 1,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 17,
+          "id": "pad2"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "2",
+          "centerX": 86.61417323,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "RECT",
+            "width": 55.11811024,
+            "height": 70.86614173,
+            "radius": 5.90551181
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 2,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "FILL",
+          "ticket": 18,
+          "id": "pin1_mark"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 3,
+          "width": 3.93700787,
+          "fillStyle": "SOLID",
+          "path": [
+            [
+              "CIRCLE",
+              -41.33858268,
+              0,
+              3.93700787
+            ]
+          ],
+          "locked": false,
+          "zIndex": 3,
+          "isBridgingCopper": false,
+          "networkList": [],
+          "refs": []
+        }
+      ],
+      [
+        {
+          "type": "META",
+          "ticket": 19,
+          "id": "META"
+        },
+        {
+          "title": "BF_SOLDER2_2P2_FP",
+          "description": "Copper-only pads. No fitted connector. Top paste suppressed; verify imported mask and Gerber.",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "source": ""
+        }
+      ]
+    ]
+  },
+  "2bf365aacd521e9b": {
+    "head": {
+      "docType": "FOOTPRINT",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "2bf365aacd521e9b",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "2bf365aacd521e9b"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "LAYER",
+          "ticket": 1,
+          "id": "[\"LAYER\",1]"
+        },
+        {
+          "layerType": "TOP",
+          "layerName": "Top Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FF0000",
+          "activateTransparency": 1,
+          "inactiveColor": "#FF0000",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 2,
+          "id": "[\"LAYER\",2]"
+        },
+        {
+          "layerType": "BOTTOM",
+          "layerName": "Bottom Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#0000FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#0000FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 3,
+          "id": "[\"LAYER\",3]"
+        },
+        {
+          "layerType": "TOP_SILK",
+          "layerName": "Top Silkscreen Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FFCC00",
+          "activateTransparency": 1,
+          "inactiveColor": "#FFCC00",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 4,
+          "id": "[\"LAYER\",4]"
+        },
+        {
+          "layerType": "BOT_SILK",
+          "layerName": "Bottom Silkscreen Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#66CC33",
+          "activateTransparency": 1,
+          "inactiveColor": "#66CC33",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 5,
+          "id": "[\"LAYER\",5]"
+        },
+        {
+          "layerType": "TOP_SOLDER_MASK",
+          "layerName": "Top Solder Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#800080",
+          "activateTransparency": 1,
+          "inactiveColor": "#800080",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 6,
+          "id": "[\"LAYER\",6]"
+        },
+        {
+          "layerType": "BOT_SOLDER_MASK",
+          "layerName": "Bottom Solder Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#AA00FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#AA00FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 7,
+          "id": "[\"LAYER\",7]"
+        },
+        {
+          "layerType": "TOP_PASTE_MASK",
+          "layerName": "Top Paste Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#808080",
+          "activateTransparency": 1,
+          "inactiveColor": "#808080",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 8,
+          "id": "[\"LAYER\",8]"
+        },
+        {
+          "layerType": "BOT_PASTE_MASK",
+          "layerName": "Bottom Paste Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#800000",
+          "activateTransparency": 1,
+          "inactiveColor": "#800000",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 9,
+          "id": "[\"LAYER\",9]"
+        },
+        {
+          "layerType": "TOP_ASSEMBLY",
+          "layerName": "Top Assembly Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#33CC99",
+          "activateTransparency": 1,
+          "inactiveColor": "#33CC99",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 10,
+          "id": "[\"LAYER\",10]"
+        },
+        {
+          "layerType": "BOT_ASSEMBLY",
+          "layerName": "Bottom Assembly Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#5555FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#5555FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 11,
+          "id": "[\"LAYER\",11]"
+        },
+        {
+          "layerType": "OUTLINE",
+          "layerName": "Board Outline Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FF00FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#FF00FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 12,
+          "id": "[\"LAYER\",12]"
+        },
+        {
+          "layerType": "MULTI",
+          "layerName": "Multi-Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#C0C0C0",
+          "activateTransparency": 1,
+          "inactiveColor": "#C0C0C0",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 13,
+          "id": "[\"LAYER\",13]"
+        },
+        {
+          "layerType": "DOCUMENT",
+          "layerName": "Document Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FFFFFF",
+          "activateTransparency": 1,
+          "inactiveColor": "#FFFFFF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 14,
+          "id": "[\"LAYER\",14]"
+        },
+        {
+          "layerType": "MECHANICAL",
+          "layerName": "Mechanical Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#F022F0",
+          "activateTransparency": 1,
+          "inactiveColor": "#F022F0",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "CANVAS",
+          "ticket": 15,
+          "id": "CANVAS"
+        },
+        {
+          "originX": 0,
+          "originY": 0,
+          "unit": "mm",
+          "gridXSize": 10,
+          "gridYSize": 10,
+          "snapXSize": 0.5,
+          "snapYSize": 0.5,
+          "gridType": "NONE",
+          "multiGridType": "NONE",
+          "highlightValue": 0.5
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 16,
+          "id": "pad1"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "1",
+          "centerX": 0.0,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "ELLIPSE",
+            "width": 35.43307087,
+            "height": 35.43307087
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 1,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 17,
+          "id": "pad2"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "2",
+          "centerX": 50.0,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "ELLIPSE",
+            "width": 35.43307087,
+            "height": 35.43307087
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 2,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 18,
+          "id": "pad3"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "3",
+          "centerX": 100.0,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "ELLIPSE",
+            "width": 35.43307087,
+            "height": 35.43307087
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 3,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 19,
+          "id": "pad4"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "4",
+          "centerX": 150.0,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "ELLIPSE",
+            "width": 35.43307087,
+            "height": 35.43307087
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 4,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 20,
+          "id": "pad5"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "5",
+          "centerX": 200.0,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "ELLIPSE",
+            "width": 35.43307087,
+            "height": 35.43307087
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 5,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "FILL",
+          "ticket": 21,
+          "id": "pin1_mark"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 3,
+          "width": 3.93700787,
+          "fillStyle": "SOLID",
+          "path": [
+            [
+              "CIRCLE",
+              -31.49606299,
+              0,
+              3.93700787
+            ]
+          ],
+          "locked": false,
+          "zIndex": 6,
+          "isBridgingCopper": false,
+          "networkList": [],
+          "refs": []
+        }
+      ],
+      [
+        {
+          "type": "META",
+          "ticket": 22,
+          "id": "META"
+        },
+        {
+          "title": "BF_SWD5_POGO_1P27_FP",
+          "description": "Copper-only pads. No fitted connector. Top paste suppressed; verify imported mask and Gerber.",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "source": ""
+        }
+      ]
+    ]
+  },
+  "215725df4477417f": {
+    "head": {
+      "docType": "FOOTPRINT",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "215725df4477417f",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "215725df4477417f"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "LAYER",
+          "ticket": 1,
+          "id": "[\"LAYER\",1]"
+        },
+        {
+          "layerType": "TOP",
+          "layerName": "Top Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FF0000",
+          "activateTransparency": 1,
+          "inactiveColor": "#FF0000",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 2,
+          "id": "[\"LAYER\",2]"
+        },
+        {
+          "layerType": "BOTTOM",
+          "layerName": "Bottom Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#0000FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#0000FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 3,
+          "id": "[\"LAYER\",3]"
+        },
+        {
+          "layerType": "TOP_SILK",
+          "layerName": "Top Silkscreen Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FFCC00",
+          "activateTransparency": 1,
+          "inactiveColor": "#FFCC00",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 4,
+          "id": "[\"LAYER\",4]"
+        },
+        {
+          "layerType": "BOT_SILK",
+          "layerName": "Bottom Silkscreen Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#66CC33",
+          "activateTransparency": 1,
+          "inactiveColor": "#66CC33",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 5,
+          "id": "[\"LAYER\",5]"
+        },
+        {
+          "layerType": "TOP_SOLDER_MASK",
+          "layerName": "Top Solder Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#800080",
+          "activateTransparency": 1,
+          "inactiveColor": "#800080",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 6,
+          "id": "[\"LAYER\",6]"
+        },
+        {
+          "layerType": "BOT_SOLDER_MASK",
+          "layerName": "Bottom Solder Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#AA00FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#AA00FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 7,
+          "id": "[\"LAYER\",7]"
+        },
+        {
+          "layerType": "TOP_PASTE_MASK",
+          "layerName": "Top Paste Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#808080",
+          "activateTransparency": 1,
+          "inactiveColor": "#808080",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 8,
+          "id": "[\"LAYER\",8]"
+        },
+        {
+          "layerType": "BOT_PASTE_MASK",
+          "layerName": "Bottom Paste Mask Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#800000",
+          "activateTransparency": 1,
+          "inactiveColor": "#800000",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 9,
+          "id": "[\"LAYER\",9]"
+        },
+        {
+          "layerType": "TOP_ASSEMBLY",
+          "layerName": "Top Assembly Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#33CC99",
+          "activateTransparency": 1,
+          "inactiveColor": "#33CC99",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 10,
+          "id": "[\"LAYER\",10]"
+        },
+        {
+          "layerType": "BOT_ASSEMBLY",
+          "layerName": "Bottom Assembly Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#5555FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#5555FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 11,
+          "id": "[\"LAYER\",11]"
+        },
+        {
+          "layerType": "OUTLINE",
+          "layerName": "Board Outline Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FF00FF",
+          "activateTransparency": 1,
+          "inactiveColor": "#FF00FF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 12,
+          "id": "[\"LAYER\",12]"
+        },
+        {
+          "layerType": "MULTI",
+          "layerName": "Multi-Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#C0C0C0",
+          "activateTransparency": 1,
+          "inactiveColor": "#C0C0C0",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 13,
+          "id": "[\"LAYER\",13]"
+        },
+        {
+          "layerType": "DOCUMENT",
+          "layerName": "Document Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#FFFFFF",
+          "activateTransparency": 1,
+          "inactiveColor": "#FFFFFF",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "LAYER",
+          "ticket": 14,
+          "id": "[\"LAYER\",14]"
+        },
+        {
+          "layerType": "MECHANICAL",
+          "layerName": "Mechanical Layer",
+          "use": true,
+          "show": true,
+          "locked": false,
+          "activeColor": "#F022F0",
+          "activateTransparency": 1,
+          "inactiveColor": "#F022F0",
+          "inactiveTransparency": 0.5
+        }
+      ],
+      [
+        {
+          "type": "CANVAS",
+          "ticket": 15,
+          "id": "CANVAS"
+        },
+        {
+          "originX": 0,
+          "originY": 0,
+          "unit": "mm",
+          "gridXSize": 10,
+          "gridYSize": 10,
+          "snapXSize": 0.5,
+          "snapYSize": 0.5,
+          "gridType": "NONE",
+          "multiGridType": "NONE",
+          "highlightValue": 0.5
+        }
+      ],
+      [
+        {
+          "type": "PAD",
+          "ticket": 16,
+          "id": "pad1"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 1,
+          "num": "1",
+          "centerX": 0.0,
+          "centerY": 0,
+          "padAngle": 0,
+          "hole": null,
+          "defaultPad": {
+            "padType": "ELLIPSE",
+            "width": 35.43307087,
+            "height": 35.43307087
+          },
+          "specialPad": [],
+          "padOffsetX": 0,
+          "padOffsetY": 0,
+          "relativeAngle": 0,
+          "plated": false,
+          "padType": "NORMAL",
+          "topSolderExpansion": 1.96850394,
+          "bottomSolderExpansion": null,
+          "topPasteExpansion": -3937,
+          "bottomPasteExpansion": -3937,
+          "locked": false,
+          "zIndex": 1,
+          "connectMode": null,
+          "spokeSpace": null,
+          "spokeWidth": null,
+          "spokeAngle": null,
+          "unusedInnerLayers": [],
+          "padLen": 0
+        }
+      ],
+      [
+        {
+          "type": "FILL",
+          "ticket": 17,
+          "id": "pin1_mark"
+        },
+        {
+          "groupId": 0,
+          "netName": "",
+          "layerId": 3,
+          "width": 3.93700787,
+          "fillStyle": "SOLID",
+          "path": [
+            [
+              "CIRCLE",
+              -31.49606299,
+              0,
+              3.93700787
+            ]
+          ],
+          "locked": false,
+          "zIndex": 2,
+          "isBridgingCopper": false,
+          "networkList": [],
+          "refs": []
+        }
+      ],
+      [
+        {
+          "type": "META",
+          "ticket": 18,
+          "id": "META"
+        },
+        {
+          "title": "BF_TP1_0P9_FP",
+          "description": "Copper-only pads. No fitted connector. Top paste suppressed; verify imported mask and Gerber.",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "source": ""
+        }
+      ]
+    ]
+  },
+  "31730b6ace0a7a7f": {
+    "head": {
+      "docType": "SYMBOL",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "31730b6ace0a7a7f",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "31730b6ace0a7a7f"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "CANVAS",
+          "ticket": 1,
+          "id": "CANVAS"
+        },
+        {
+          "originX": 0,
+          "originY": 0
+        }
+      ],
+      [
+        {
+          "type": "PART",
+          "ticket": 2,
+          "id": "BF_SOLDER2_2P2.1"
+        },
+        {
+          "BBOX": [
+            -20,
+            20,
+            50,
+            -20
+          ],
+          "title": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "RECT",
+          "ticket": 3,
+          "id": "body"
+        },
+        {
+          "partId": "BF_SOLDER2_2P2.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 1,
+          "dotX1": 0,
+          "dotY1": -20,
+          "dotX2": 50,
+          "dotY2": 20,
+          "radiusX": 0,
+          "radiusY": 0,
+          "rotation": 0,
+          "strokeColor": null,
+          "strokeStyle": "SOLID",
+          "fillColor": null,
+          "strokeWidth": 1,
+          "fillStyle": null
+        }
+      ],
+      [
+        {
+          "type": "PIN",
+          "ticket": 4,
+          "id": "p1"
+        },
+        {
+          "partId": "BF_SOLDER2_2P2.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 4,
+          "display": true,
+          "x": -20,
+          "y": 10,
+          "length": 20,
+          "rotation": 0,
+          "color": null,
+          "pinShape": "NONE"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 5,
+          "id": "a5"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 5,
+          "parentId": "p1",
+          "key": "Pin Name",
+          "value": "1",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": 3,
+          "y": 10,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 6,
+          "id": "a6"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 6,
+          "parentId": "p1",
+          "key": "Pin Number",
+          "value": "1",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": -10,
+          "y": 14,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 7,
+          "id": "a7"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 7,
+          "parentId": "p1",
+          "key": "Pin Type",
+          "value": "Passive",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": null,
+          "y": null,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "PIN",
+          "ticket": 8,
+          "id": "p2"
+        },
+        {
+          "partId": "BF_SOLDER2_2P2.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 8,
+          "display": true,
+          "x": -20,
+          "y": -10,
+          "length": 20,
+          "rotation": 0,
+          "color": null,
+          "pinShape": "NONE"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 9,
+          "id": "a9"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 9,
+          "parentId": "p2",
+          "key": "Pin Name",
+          "value": "2",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": 3,
+          "y": -10,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 10,
+          "id": "a10"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 10,
+          "parentId": "p2",
+          "key": "Pin Number",
+          "value": "2",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": -10,
+          "y": -6,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 11,
+          "id": "a11"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 11,
+          "parentId": "p2",
+          "key": "Pin Type",
+          "value": "Passive",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": null,
+          "y": null,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 12,
+          "id": "a12"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 12,
+          "parentId": "",
+          "key": "Designator",
+          "value": "J2",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": 0,
+          "y": 32,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 13,
+          "id": "a13"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 13,
+          "parentId": "",
+          "key": "Name",
+          "value": "BF_SOLDER2_2P2",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": 0,
+          "y": -32,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SOLDER2_2P2.1"
+        }
+      ],
+      [
+        {
+          "type": "META",
+          "ticket": 14,
+          "id": "META"
+        },
+        {
+          "title": "BF_SOLDER2_2P2_SYM",
+          "description": "Original passive copper-interface symbol; pin numbers match footprint pads.",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "docType": 2,
+          "source": ""
+        }
+      ]
+    ]
+  },
+  "a94892c0696aad68": {
+    "head": {
+      "docType": "SYMBOL",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "a94892c0696aad68",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "a94892c0696aad68"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "CANVAS",
+          "ticket": 1,
+          "id": "CANVAS"
+        },
+        {
+          "originX": 0,
+          "originY": 0
+        }
+      ],
+      [
+        {
+          "type": "PART",
+          "ticket": 2,
+          "id": "BF_SWD5_POGO_1P27.1"
+        },
+        {
+          "BBOX": [
+            -20,
+            50,
+            50,
+            -50
+          ],
+          "title": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "RECT",
+          "ticket": 3,
+          "id": "body"
+        },
+        {
+          "partId": "BF_SWD5_POGO_1P27.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 1,
+          "dotX1": 0,
+          "dotY1": -50,
+          "dotX2": 50,
+          "dotY2": 50,
+          "radiusX": 0,
+          "radiusY": 0,
+          "rotation": 0,
+          "strokeColor": null,
+          "strokeStyle": "SOLID",
+          "fillColor": null,
+          "strokeWidth": 1,
+          "fillStyle": null
+        }
+      ],
+      [
+        {
+          "type": "PIN",
+          "ticket": 4,
+          "id": "p1"
+        },
+        {
+          "partId": "BF_SWD5_POGO_1P27.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 4,
+          "display": true,
+          "x": -20,
+          "y": 40,
+          "length": 20,
+          "rotation": 0,
+          "color": null,
+          "pinShape": "NONE"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 5,
+          "id": "a5"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 5,
+          "parentId": "p1",
+          "key": "Pin Name",
+          "value": "1",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": 3,
+          "y": 40,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 6,
+          "id": "a6"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 6,
+          "parentId": "p1",
+          "key": "Pin Number",
+          "value": "1",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": -10,
+          "y": 44,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 7,
+          "id": "a7"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 7,
+          "parentId": "p1",
+          "key": "Pin Type",
+          "value": "Passive",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": null,
+          "y": null,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "PIN",
+          "ticket": 8,
+          "id": "p2"
+        },
+        {
+          "partId": "BF_SWD5_POGO_1P27.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 8,
+          "display": true,
+          "x": -20,
+          "y": 20,
+          "length": 20,
+          "rotation": 0,
+          "color": null,
+          "pinShape": "NONE"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 9,
+          "id": "a9"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 9,
+          "parentId": "p2",
+          "key": "Pin Name",
+          "value": "2",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": 3,
+          "y": 20,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 10,
+          "id": "a10"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 10,
+          "parentId": "p2",
+          "key": "Pin Number",
+          "value": "2",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": -10,
+          "y": 24,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 11,
+          "id": "a11"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 11,
+          "parentId": "p2",
+          "key": "Pin Type",
+          "value": "Passive",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": null,
+          "y": null,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "PIN",
+          "ticket": 12,
+          "id": "p3"
+        },
+        {
+          "partId": "BF_SWD5_POGO_1P27.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 12,
+          "display": true,
+          "x": -20,
+          "y": 0,
+          "length": 20,
+          "rotation": 0,
+          "color": null,
+          "pinShape": "NONE"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 13,
+          "id": "a13"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 13,
+          "parentId": "p3",
+          "key": "Pin Name",
+          "value": "3",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": 3,
+          "y": 0,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 14,
+          "id": "a14"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 14,
+          "parentId": "p3",
+          "key": "Pin Number",
+          "value": "3",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": -10,
+          "y": 4,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 15,
+          "id": "a15"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 15,
+          "parentId": "p3",
+          "key": "Pin Type",
+          "value": "Passive",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": null,
+          "y": null,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "PIN",
+          "ticket": 16,
+          "id": "p4"
+        },
+        {
+          "partId": "BF_SWD5_POGO_1P27.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 16,
+          "display": true,
+          "x": -20,
+          "y": -20,
+          "length": 20,
+          "rotation": 0,
+          "color": null,
+          "pinShape": "NONE"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 17,
+          "id": "a17"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 17,
+          "parentId": "p4",
+          "key": "Pin Name",
+          "value": "4",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": 3,
+          "y": -20,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 18,
+          "id": "a18"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 18,
+          "parentId": "p4",
+          "key": "Pin Number",
+          "value": "4",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": -10,
+          "y": -16,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 19,
+          "id": "a19"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 19,
+          "parentId": "p4",
+          "key": "Pin Type",
+          "value": "Passive",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": null,
+          "y": null,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "PIN",
+          "ticket": 20,
+          "id": "p5"
+        },
+        {
+          "partId": "BF_SWD5_POGO_1P27.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 20,
+          "display": true,
+          "x": -20,
+          "y": -40,
+          "length": 20,
+          "rotation": 0,
+          "color": null,
+          "pinShape": "NONE"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 21,
+          "id": "a21"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 21,
+          "parentId": "p5",
+          "key": "Pin Name",
+          "value": "5",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": 3,
+          "y": -40,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 22,
+          "id": "a22"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 22,
+          "parentId": "p5",
+          "key": "Pin Number",
+          "value": "5",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": -10,
+          "y": -36,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 23,
+          "id": "a23"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 23,
+          "parentId": "p5",
+          "key": "Pin Type",
+          "value": "Passive",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": null,
+          "y": null,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 24,
+          "id": "a24"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 24,
+          "parentId": "",
+          "key": "Designator",
+          "value": "J3",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": 0,
+          "y": 62,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 25,
+          "id": "a25"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 25,
+          "parentId": "",
+          "key": "Name",
+          "value": "BF_SWD5_POGO_1P27",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": 0,
+          "y": -62,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_SWD5_POGO_1P27.1"
+        }
+      ],
+      [
+        {
+          "type": "META",
+          "ticket": 26,
+          "id": "META"
+        },
+        {
+          "title": "BF_SWD5_POGO_1P27_SYM",
+          "description": "Original passive copper-interface symbol; pin numbers match footprint pads.",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "docType": 2,
+          "source": ""
+        }
+      ]
+    ]
+  },
+  "2aa0e03f6651c109": {
+    "head": {
+      "docType": "SYMBOL",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "2aa0e03f6651c109",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "2aa0e03f6651c109"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "CANVAS",
+          "ticket": 1,
+          "id": "CANVAS"
+        },
+        {
+          "originX": 0,
+          "originY": 0
+        }
+      ],
+      [
+        {
+          "type": "PART",
+          "ticket": 2,
+          "id": "BF_TP1_0P9.1"
+        },
+        {
+          "BBOX": [
+            -20,
+            10,
+            50,
+            -10
+          ],
+          "title": "BF_TP1_0P9.1"
+        }
+      ],
+      [
+        {
+          "type": "RECT",
+          "ticket": 3,
+          "id": "body"
+        },
+        {
+          "partId": "BF_TP1_0P9.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 1,
+          "dotX1": 0,
+          "dotY1": -10,
+          "dotX2": 50,
+          "dotY2": 10,
+          "radiusX": 0,
+          "radiusY": 0,
+          "rotation": 0,
+          "strokeColor": null,
+          "strokeStyle": "SOLID",
+          "fillColor": null,
+          "strokeWidth": 1,
+          "fillStyle": null
+        }
+      ],
+      [
+        {
+          "type": "PIN",
+          "ticket": 4,
+          "id": "p1"
+        },
+        {
+          "partId": "BF_TP1_0P9.1",
+          "groupId": "",
+          "locked": false,
+          "zIndex": 4,
+          "display": true,
+          "x": -20,
+          "y": 0,
+          "length": 20,
+          "rotation": 0,
+          "color": null,
+          "pinShape": "NONE"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 5,
+          "id": "a5"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 5,
+          "parentId": "p1",
+          "key": "Pin Name",
+          "value": "1",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": 3,
+          "y": 0,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_TP1_0P9.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 6,
+          "id": "a6"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 6,
+          "parentId": "p1",
+          "key": "Pin Number",
+          "value": "1",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": -10,
+          "y": 4,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_TP1_0P9.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 7,
+          "id": "a7"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 7,
+          "parentId": "p1",
+          "key": "Pin Type",
+          "value": "Passive",
+          "keyVisible": false,
+          "valueVisible": false,
+          "x": null,
+          "y": null,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_TP1_0P9.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 8,
+          "id": "a8"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 8,
+          "parentId": "",
+          "key": "Designator",
+          "value": "TP1",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": 0,
+          "y": 22,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_TP1_0P9.1"
+        }
+      ],
+      [
+        {
+          "type": "ATTR",
+          "ticket": 9,
+          "id": "a9"
+        },
+        {
+          "groupId": "",
+          "locked": false,
+          "zIndex": 9,
+          "parentId": "",
+          "key": "Name",
+          "value": "BF_TP1_0P9",
+          "keyVisible": false,
+          "valueVisible": true,
+          "x": 0,
+          "y": -22,
+          "rotation": 0,
+          "color": null,
+          "fillColor": null,
+          "fontFamily": null,
+          "fontSize": 10,
+          "strikeout": null,
+          "underline": null,
+          "italic": null,
+          "fontWeight": null,
+          "align": "LEFT_MIDDLE",
+          "version": "2.0",
+          "partId": "BF_TP1_0P9.1"
+        }
+      ],
+      [
+        {
+          "type": "META",
+          "ticket": 10,
+          "id": "META"
+        },
+        {
+          "title": "BF_TP1_0P9_SYM",
+          "description": "Original passive copper-interface symbol; pin numbers match footprint pads.",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "docType": 2,
+          "source": ""
+        }
+      ]
+    ]
+  },
+  "b725f37268321437": {
+    "head": {
+      "docType": "DEVICE",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "b725f37268321437",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "b725f37268321437"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "META",
+          "ticket": 1,
+          "id": "META"
+        },
+        {
+          "title": "BF_SOLDER3_2P2",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "source": "",
+          "images": [],
+          "attributes": {
+            "Name": "BF_SOLDER3_2P2",
+            "Designator": "J1",
+            "Footprint Name": "BF_SOLDER3_2P2_FP",
+            "Add into BOM": "no",
+            "Convert to PCB": "yes",
+            "Symbol": "05d965c76239c12f",
+            "Footprint": "43f8f48714cdd2a7",
+            "3D Model": "",
+            "3D Model Title": "",
+            "3D Model Transform": "",
+            "Description": "Copper pads only; no purchased/fitted connector.",
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Supplier": "",
+            "Supplier Part": "",
+            "Copper only": "yes"
+          }
+        }
+      ]
+    ]
+  },
+  "d6a074dbd55e7238": {
+    "head": {
+      "docType": "DEVICE",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "d6a074dbd55e7238",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "d6a074dbd55e7238"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "META",
+          "ticket": 1,
+          "id": "META"
+        },
+        {
+          "title": "BF_SOLDER2_2P2",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "source": "",
+          "images": [],
+          "attributes": {
+            "Name": "BF_SOLDER2_2P2",
+            "Designator": "J2",
+            "Footprint Name": "BF_SOLDER2_2P2_FP",
+            "Add into BOM": "no",
+            "Convert to PCB": "yes",
+            "Symbol": "31730b6ace0a7a7f",
+            "Footprint": "d9c2d260c8668348",
+            "3D Model": "",
+            "3D Model Title": "",
+            "3D Model Transform": "",
+            "Description": "Copper pads only; no purchased/fitted connector.",
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Supplier": "",
+            "Supplier Part": "",
+            "Copper only": "yes"
+          }
+        }
+      ]
+    ]
+  },
+  "f715e1a9b6212e47": {
+    "head": {
+      "docType": "DEVICE",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "f715e1a9b6212e47",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "f715e1a9b6212e47"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "META",
+          "ticket": 1,
+          "id": "META"
+        },
+        {
+          "title": "BF_SWD5_POGO_1P27",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "source": "",
+          "images": [],
+          "attributes": {
+            "Name": "BF_SWD5_POGO_1P27",
+            "Designator": "J3",
+            "Footprint Name": "BF_SWD5_POGO_1P27_FP",
+            "Add into BOM": "no",
+            "Convert to PCB": "yes",
+            "Symbol": "a94892c0696aad68",
+            "Footprint": "2bf365aacd521e9b",
+            "3D Model": "",
+            "3D Model Title": "",
+            "3D Model Transform": "",
+            "Description": "Copper pads only; no purchased/fitted connector.",
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Supplier": "",
+            "Supplier Part": "",
+            "Copper only": "yes"
+          }
+        }
+      ]
+    ]
+  },
+  "4494e6ed7677d04e": {
+    "head": {
+      "docType": "DEVICE",
+      "client": "b95ad7eb08337c5a",
+      "uuid": "4494e6ed7677d04e",
+      "updateTime": 1788802258635,
+      "version": "1788802258635",
+      "editVersion": "3.2.186",
+      "user": {
+        "uuid": "4494e6ed7677d04e"
+      }
+    },
+    "rows": [
+      [
+        {
+          "type": "META",
+          "ticket": 1,
+          "id": "META"
+        },
+        {
+          "title": "BF_TP1_0P9",
+          "tags": [
+            "Butterfly V1",
+            "Copper interfaces"
+          ],
+          "source": "",
+          "images": [],
+          "attributes": {
+            "Name": "BF_TP1_0P9",
+            "Designator": "TP1",
+            "Footprint Name": "BF_TP1_0P9_FP",
+            "Add into BOM": "no",
+            "Convert to PCB": "yes",
+            "Symbol": "2aa0e03f6651c109",
+            "Footprint": "215725df4477417f",
+            "3D Model": "",
+            "3D Model Title": "",
+            "3D Model Transform": "",
+            "Description": "Copper pads only; no purchased/fitted connector.",
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Supplier": "",
+            "Supplier Part": "",
+            "Copper only": "yes"
+          }
+        }
+      ]
+    ]
+  }
+}

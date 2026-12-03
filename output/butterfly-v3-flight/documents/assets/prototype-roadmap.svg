@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1280" viewBox="0 0 1800 1280" role="img">
+<title>原型路线：地面验证通过后，再进入自由飞行</title>
+<desc>路线分为本周单翼USB地面样机、双翼力矩与控制、最终主板电池配置下至少60秒重复5次自由飞行。每阶段未通过不得跳步。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="60" y="75" font-family="Arial Unicode MS" font-size="48" fill="#172430" text-anchor="start">原型路线：地面验证通过后，再进入自由飞行</text>
+<text x="60" y="137" font-family="Arial Unicode MS" font-size="32" fill="#172430" text-anchor="start">本周只安排 9/8-9/13 的单翼地面样机；后续阶段按实测验收推进，不预设完成日期。</text>
+<polyline points="60,165 1740,165" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<rect x="60" y="230" width="500" height="695" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="84" y="285" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="start">01 单翼 USB 地面样机</text>
+<text x="84" y="350" font-family="Arial Unicode MS" font-size="34" fill="#173E61" text-anchor="start">本周 9/8-9/13</text>
+<polyline points="84,384 536,384" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<text x="84" y="447" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">电脑 USB → Pico 2</text>
+<text x="84" y="509" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">单侧候选驱动 + 固定夹具</text>
+<text x="84" y="571" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">无翼中位 / 电气参数</text>
+<text x="84" y="633" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">小幅带翼 / 跟踪与温升</text>
+<text x="84" y="695" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">急停、限位和断连验证</text>
+<polyline points="84,736 536,736" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<text x="84" y="791" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">进入下一阶段的依据</text>
+<text x="84" y="838" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">驱动参数与带翼动态可复核</text>
+<text x="84" y="885" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">当前夹具不测升力</text>
+<rect x="650" y="230" width="500" height="695" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="674" y="285" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="start">02 双翼力矩与控制</text>
+<text x="674" y="350" font-family="Arial Unicode MS" font-size="34" fill="#173E61" text-anchor="start">单翼实测通过后</text>
+<polyline points="674,384 1126,384" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<text x="674" y="447" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">完整翼组气动力 / 控制力矩</text>
+<text x="674" y="509" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">整机实际质量 / 重心</text>
+<text x="674" y="571" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">两侧动态 / 电源压降</text>
+<text x="674" y="633" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">能量预算 / 连续工作温升</text>
+<text x="674" y="695" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">姿态闭环 / 遥控失联停机</text>
+<polyline points="674,736 1126,736" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<text x="674" y="791" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">进入下一阶段的依据</text>
+<text x="674" y="838" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">气动、驱动和控制共同达标</text>
+<text x="674" y="885" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">飞行板与电池配置被冻结</text>
+<rect x="1240" y="230" width="500" height="695" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="1264" y="285" font-family="Arial Unicode MS" font-size="37" fill="#173E61" text-anchor="start">03 最终配置自由飞行</text>
+<text x="1264" y="350" font-family="Arial Unicode MS" font-size="34" fill="#173E61" text-anchor="start">前两阶段实测通过后</text>
+<polyline points="1264,384 1716,384" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<text x="1264" y="447" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">最终主板 + 最终电池</text>
+<text x="1264" y="509" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">单次持续 ≥60 秒</text>
+<text x="1264" y="571" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">独立重复 5 次</text>
+<text x="1264" y="633" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">能够转向、爬升与下降</text>
+<text x="1264" y="695" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">保留完整试验记录</text>
+<polyline points="1264,736 1716,736" fill="none" stroke="#B7C3CD" stroke-width="2" stroke-linejoin="round"/>
+<text x="1264" y="791" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">这是待完成的验收目标</text>
+<text x="1264" y="838" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">不是已有试飞成绩</text>
+<text x="1264" y="885" font-family="Arial Unicode MS" font-size="31" fill="#172430" text-anchor="start">不得以台架仿真替代</text>
+<polyline points="560,584 650,584" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="650.00,584.00 633.64,591.50 633.64,576.50" fill="#173E61"/>
+<text x="605" y="544" font-family="Arial Unicode MS" font-size="33" fill="#173E61" text-anchor="middle">通过</text>
+<polyline points="1150,584 1240,584" fill="none" stroke="#173E61" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1240.00,584.00 1223.64,591.50 1223.64,576.50" fill="#173E61"/>
+<text x="1195" y="544" font-family="Arial Unicode MS" font-size="33" fill="#173E61" text-anchor="middle">通过</text>
+<rect x="60" y="986" width="1680" height="157" rx="7" fill="white" stroke="#173E61" stroke-width="2.6"/>
+<text x="84" y="1040" font-family="Arial Unicode MS" font-size="40" fill="#173E61" text-anchor="start">未通过：留在当前阶段，修正后重新测试</text>
+<text x="84" y="1102" font-family="Arial Unicode MS" font-size="34" fill="#172430" text-anchor="start">候选位置舵机若不满足带翼动态与效率，必须调整执行器和动力板，不能跳步进入自由飞行。</text>
+<text x="60" y="1217" font-family="Arial Unicode MS" font-size="33" fill="#172430" text-anchor="start">软件测试、参数仿真和原理图文件不能替代升力、角度、电流、温升与飞行的真实测量。</text>
+</svg>
