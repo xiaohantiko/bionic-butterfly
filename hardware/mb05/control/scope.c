@@ -56,14 +56,18 @@ void reset(void){
         if(status&15u){(void)REG(UART+4);decoder.count=0;lock(&controller);gpio_outputs((struct pins){0});}
         else if(status&BIT(5))receive(&decoder,&controller,now,REG(UART+4)&255,ready);
 #ifdef MB05_BENCH_TELEMETRY
-        log_poll(now,!!(REG(PORTC+16)&BIT(13)));
+        log_transmit_byte();
 #endif
         if(now==last && controller.phase!=LOCKED) continue;
         last=now;
-        struct pins pins=step(&controller,now,ready,!!(REG(PORTC+16)&BIT(13)),!!(REG(PORTA+16)&BIT(12)));
+        int rail_ok=!!(REG(PORTC+16)&BIT(13));
+        struct pins pins=step(&controller,now,ready,rail_ok,!!(REG(PORTA+16)&BIT(12)));
         gpio_outputs(pins);
         REG(TIMER+52)=pins.waveform?pulse(&controller,now,1):0;
         REG(TIMER+56)=pins.waveform?pulse(&controller,now,-1):0;
+#ifdef MB05_BENCH_TELEMETRY
+        log_sample(now,pins.waveform,rail_ok);
+#endif
         REG(0x40003000u)=0xaaaa;
     }
 }

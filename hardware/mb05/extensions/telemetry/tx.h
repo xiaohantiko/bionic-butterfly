@@ -20,13 +20,15 @@ static void log_setup(void) {
     REG(LOG_UART+8)=139;
     REG(LOG_UART+12)=BIT(13)|BIT(3);
 }
-static void log_poll(uint32_t now,int rail) {
+static void log_sample(uint32_t now,int running,int rail) {
     if(log_tx.sent==log_tx.length && now-log_tx.previous>=100u) {
         log_tx.sent=0;log_tx.length=0;log_tx.previous=now;
         append_text("MB05,seq=");append_uint(log_tx.sequence++);
-        append_text(",run=");append_uint(controller.phase==RUN);
+        append_text(",run=");append_uint(running!=0);
         append_text(",rail=");append_uint(rail!=0);append_text("\n");
     }
+}
+static void log_transmit_byte(void) {
     if(log_tx.sent<log_tx.length && (REG(LOG_UART)&BIT(7)))
         REG(LOG_UART+4)=(uint8_t)log_tx.bytes[log_tx.sent++];
 }

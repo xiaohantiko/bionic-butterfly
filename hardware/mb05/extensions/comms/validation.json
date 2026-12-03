@@ -4,14 +4,15 @@
   "build": "PlatformIO platform espressif32 6.10.0, Arduino-ESP32 2.0.17, GCC riscv32-esp 8.4.0+2021r2-patch5",
   "result": "SUCCESS; linked ELF and generated ESP32-C3 flash image; no hardware flash performed",
   "application_partition": "min_spiffs.csv",
-  "reported_application_bytes": 1455362,
+  "reported_application_bytes": 1455404,
   "available_application_bytes": 1966080,
-  "static_ram_bytes": 60452,
-  "firmware_image_bytes": 1492640,
-  "local_built_image_sha256": "88f190c73336782ef3cd8dc47e25b41545a93b5570b4a0b713875c75bf8c1da5",
+  "static_ram_bytes": 60460,
+  "firmware_image_bytes": 1492688,
+  "local_built_image_sha256": "8fc6a5812daae3babedd316b7a5b2754426fb7f3dab629e78a17f7e024d58907",
   "image_note": "The toolchain embeds build metadata. A recompilation is not required to produce an identical image digest.",
-  "source_main_sha256": "fbd15326eb7194972e20ce61f8aa63b2aaaddbf1a865182ff7ce5ebd7dcff639",
+  "source_main_sha256": "0614dca180544e64643337d8034c6b66177ed7987c12de6566fa73a95b65fa5f",
   "source_protocol_sha256": "dd9d79a610a171a26ec67a320703cbd8ea07daa7a1976be21297d1698ffa6a9e",
   "host_tests": "PASS: UART extreme and malformed values, overflow and non-status text; classic NEC complete frame, all 32 one-bit corruptions, truncation, ambiguous pulse and short repeat rejected",
-  "board_samples": 0
+  "board_samples": 0,
+  "host_status_flow": "PASS: production setup, UART buffering, loop, HTTP GET handlers, BLE displayed text and IR lamp with I/O test doubles; sample expiry at 1000 ms, independent lamp while disconnected and across a 32-bit millis rollover. No radio or actual hardware."
 }

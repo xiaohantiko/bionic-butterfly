@@ -32,3 +32,5 @@
 4. 对比 USB 串口日志、Wi-Fi 页面、BLE 读数。拔 J3.1 后等待超过 1.2 s，应只见 NO DATA / null，不能把上次数值当当前数据。分别只给一块板上电，测另一块的 3.3 V 与地间电压/电流，记录背供与两地电势；若异常，断开连接再检查。连续高网络流量下复测串口与红外丢帧。
 
 [固件源文件](src/main.cpp)、[协议解析](src/protocol.h)、[构建及检查记录](validation.json)。在电脑上可用 `c++ -std=c++11 -Wall -Wextra -Werror tests/protocol.cpp -o /tmp/mb05-protocol && /tmp/mb05-protocol` 复跑串口与 NEC 校验，并用 `python3 -B make_schematic.py` 从本仓库重建并核对 9 条网。[接线回读](wire-check.json)仅是文件格式/引脚对照。ESP 固件已实际编译，未烧板。网页、GATT 广播/读取、红外与遥控共存均待实物端到端验证。
+
+运行 `python3 tests/status_flow.py` 可在电脑上执行固件的初始化、主循环以及状态页回调，检查拆分串口行、灯的独立动作、超时和长时间断线。夹具代替蓝牙、HTTP 传输和红外硬件。过时处理使用 64 位启动计时，断开的扩展不会因 32 位毫秒计数回绕重新显示旧数据。

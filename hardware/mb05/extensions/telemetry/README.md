@@ -5,3 +5,5 @@
 用 `sh ../../control/build.sh telemetry` 交叉编译；用具备 unicorn、pyelftools 的 Python 运行 `python3 check.py`。七组 ARM 指令回放、21 条解码记录见 [results.json](results.json)。本次未刷板，串口和轨压反馈由夹具模拟；下载到目标前必须确认引脚方向与示波器波形。MB0.5 插充电线切断飞控电源时，模块不可能收到新的主板遥测；模块自身在线不代表飞控在线。
 
 安装本机 C++ 编译器后，运行 `python3 check_bridge.py` 可将这 21 条 ARM 输出逐条交给扩展固件使用的同一个 C++ 解析函数，并核对三个字段的数值。本次复跑 21 条均吻合。
+
+运行 `python3 test_sample_edge.py` 可模拟故障恰好落在同一采样毫秒。每条日志的 run 取自这一轮联锁检查完成后的输出许可，rail 取自同一轮的轨压采样；UART 在之后的主循环中逐字节发送。这是状态快照，不能替代舵机运动、物理引脚与脉宽测量。

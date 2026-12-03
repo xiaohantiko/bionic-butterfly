@@ -6,24 +6,26 @@
 #include <BLEServer.h>
 #include <driver/rmt.h>
 #include <esp_system.h>
+#include <esp_timer.h>
 #include "protocol.h"
 
 constexpr int log_rx=4, led_pin=5, unused_tx=7;
 constexpr rmt_channel_t ir_channel=RMT_CHANNEL_2;
 constexpr char service_uuid[]="76f19201-4d42-4055-8010-a0c000000001";
 constexpr char char_uuid[]="76f19201-4d42-4055-8010-a0c000000002";
-constexpr unsigned telemetry_timeout=1000;
+constexpr int64_t telemetry_timeout_us=1000000;
 HardwareSerial mb(1);
 WebServer web(80);
 BLECharacteristic *status_item;
 RingbufHandle_t ir_buffer=nullptr;
 Sample sample={0,false,false};
 bool received=false,led=false,discard=false;
-uint32_t last_seen=0,next_ble=0,ir_count=0;
+int64_t last_seen_us=0;
+uint32_t next_ble=0,ir_count=0;
 char line_buffer[64];
 size_t used=0;
 
-bool fresh(){return received && static_cast<uint32_t>(millis()-last_seen)<telemetry_timeout;}
+bool fresh(){return received && esp_timer_get_time()-last_seen_us<telemetry_timeout_us;}
 String status_json(){
     char output[180];
     if(fresh()) snprintf(output,sizeof output,"{\"source\":\"MB05\",\"seq\":%lu,\"run\":%d,\"rail\":%d,\"led\":%d,\"ir_frames\":%lu}",(unsigned long)sample.seq,sample.run,sample.rail,led,(unsigned long)ir_count);
@@ -67,7 +69,7 @@ void loop(){
         char value=mb.read();
         if(value=='\n'){
             line_buffer[used]=0;
-            if(!discard && telemetry(line_buffer,sample)){received=true;last_seen=millis();}
+            if(!discard && telemetry(line_buffer,sample)){received=true;last_seen_us=esp_timer_get_time();}
             used=0;discard=false;
         } else if(value=='\r' || value<' ' || value>'~'||used>=sizeof(line_buffer)-1) discard=true;
         else line_buffer[used++]=value;
