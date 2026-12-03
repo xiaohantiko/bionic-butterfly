@@ -1,0 +1,262 @@
+{
+  "run_at": "2026-12-03T23:24:32+08:00",
+  "source_commit": "88bf3048686449b53536610d6ab03a1faee9ad43",
+  "physical_samples": 0,
+  "arm_image_sha256": "9f732df1a561d8e12fd0576b15dd8fac10724a16b903a8e817a93a78edbdb91f",
+  "servo_rail": [
+    {
+      "case": "stiff",
+      "open_V": 7.4,
+      "source_equiv_ohm": 0.15,
+      "pulse_A": 1.25,
+      "loaded_ACT_V": 7.06249,
+      "analytic_V": 7.06249,
+      "below_nominal_5V48": false
+    },
+    {
+      "case": "soft",
+      "open_V": 6.6,
+      "source_equiv_ohm": 0.6,
+      "pulse_A": 2,
+      "loaded_ACT_V": 5.15997,
+      "analytic_V": 5.15997,
+      "below_nominal_5V48": true
+    },
+    {
+      "case": "mid",
+      "open_V": 7.4,
+      "source_equiv_ohm": 0.35,
+      "pulse_A": 2,
+      "loaded_ACT_V": 6.45998,
+      "analytic_V": 6.45998,
+      "below_nominal_5V48": false
+    }
+  ],
+  "usb_interlock": [
+    {
+      "sample_ms": 1,
+      "USB_V": 0,
+      "JP2_closed": false,
+      "BAT_RAW_V": 0.0
+    },
+    {
+      "sample_ms": 8,
+      "USB_V": 0,
+      "JP2_closed": true,
+      "BAT_RAW_V": 7.39189
+    },
+    {
+      "sample_ms": 27,
+      "USB_V": 5,
+      "JP2_closed": true,
+      "BAT_RAW_V": 0.000249
+    },
+    {
+      "sample_ms": 38,
+      "USB_V": 0,
+      "JP2_closed": true,
+      "BAT_RAW_V": 7.39189
+    },
+    {
+      "sample_ms": 53,
+      "USB_V": 0,
+      "JP2_closed": false,
+      "BAT_RAW_V": 0.002866
+    },
+    {
+      "sample_ms": 69,
+      "USB_V": 5,
+      "JP2_closed": false,
+      "BAT_RAW_V": 0.0
+    }
+  ],
+  "arm_cases": {
+    "normal": {
+      "case": "normal",
+      "first_gate_on_ms": 29,
+      "last_gate_on_ms": 354,
+      "gate_edges_ms": [
+        29,
+        332,
+        349
+      ],
+      "clock_edges": [
+        [
+          "power",
+          22
+        ],
+        [
+          "pwm",
+          29
+        ],
+        [
+          "power",
+          342
+        ],
+        [
+          "pwm",
+          349
+        ]
+      ]
+    },
+    "boot-high": {
+      "case": "boot-high",
+      "first_gate_on_ms": 349,
+      "last_gate_on_ms": 354,
+      "gate_edges_ms": [
+        349
+      ],
+      "clock_edges": [
+        [
+          "power",
+          342
+        ],
+        [
+          "pwm",
+          349
+        ]
+      ]
+    },
+    "usb": {
+      "case": "usb",
+      "first_gate_on_ms": 29,
+      "last_gate_on_ms": 354,
+      "gate_edges_ms": [
+        29,
+        70,
+        349
+      ],
+      "clock_edges": [
+        [
+          "power",
+          22
+        ],
+        [
+          "pwm",
+          29
+        ],
+        [
+          "power",
+          342
+        ],
+        [
+          "pwm",
+          349
+        ]
+      ]
+    },
+    "dip": {
+      "case": "dip",
+      "first_gate_on_ms": 29,
+      "last_gate_on_ms": 354,
+      "gate_edges_ms": [
+        29,
+        72,
+        349
+      ],
+      "clock_edges": [
+        [
+          "power",
+          22
+        ],
+        [
+          "pwm",
+          29
+        ],
+        [
+          "power",
+          342
+        ],
+        [
+          "pwm",
+          349
+        ]
+      ]
+    },
+    "timeout": {
+      "case": "timeout",
+      "first_gate_on_ms": 29,
+      "last_gate_on_ms": 320,
+      "gate_edges_ms": [
+        29,
+        321
+      ],
+      "clock_edges": [
+        [
+          "power",
+          22
+        ],
+        [
+          "pwm",
+          29
+        ]
+      ]
+    },
+    "bad-crc": {
+      "case": "bad-crc",
+      "first_gate_on_ms": 29,
+      "last_gate_on_ms": 321,
+      "gate_edges_ms": [
+        29,
+        322
+      ],
+      "clock_edges": [
+        [
+          "power",
+          22
+        ],
+        [
+          "pwm",
+          29
+        ]
+      ]
+    },
+    "lq-batch": {
+      "case": "lq-batch",
+      "first_gate_on_ms": 29,
+      "last_gate_on_ms": 354,
+      "gate_edges_ms": [
+        29,
+        75,
+        349
+      ],
+      "clock_edges": [
+        [
+          "power",
+          22
+        ],
+        [
+          "pwm",
+          29
+        ],
+        [
+          "power",
+          342
+        ],
+        [
+          "pwm",
+          349
+        ]
+      ]
+    },
+    "held-throttle": {
+      "case": "held-throttle",
+      "first_gate_on_ms": 29,
+      "last_gate_on_ms": 3031,
+      "gate_edges_ms": [
+        29,
+        3032
+      ],
+      "clock_edges": [
+        [
+          "power",
+          22
+        ],
+        [
+          "pwm",
+          29
+        ]
+      ]
+    }
+  }
+}

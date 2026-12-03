@@ -6,6 +6,8 @@
 
 [嘉立创专业版测试操作指南（PDF）](verification/2026-12-03-system/howto/嘉立创EDA主板测试操作指南.pdf) · [查看操作步骤和核对值](verification/2026-12-03-system/howto/README.md)
 
+[本次实际运行的仿真波形](verification/2026-12-03-system/live/README.md)展示了插入 USB 后的动力关断、舵机负载压降与遥控失联后撤销 PWM 的过程，并附原始 CSV。
+
 **[下载《主板逐件说明与扩展》PDF（21 页）](https://raw.githubusercontent.com/xiaohantiko/bionic-butterfly/main/hardware/mb05/guide/主板逐件说明与扩展.pdf)**　·　[在线预览同一份手册](hardware/mb05/guide/主板逐件说明与扩展.pdf)
 
 ![MB0.5 六层台架板中文位置图](hardware/mb05/guide/board-guide.png)
