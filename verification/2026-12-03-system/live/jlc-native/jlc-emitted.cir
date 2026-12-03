@@ -1,0 +1,6 @@
+**LCEDA NGSPICE CIRCUIT**
+VV1 act_v GND 7.4V AC 1 0
+RR49 act_v act_mon 127kΩ
+RR50 act_mon GND 10kΩ
+.tran 5u 25m 0 
+.end

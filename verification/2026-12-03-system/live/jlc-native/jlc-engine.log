@@ -1,0 +1,54 @@
+-----LC_PRO_SIM:1.12.3-----
+STATE:READY
+PORT:51115
+2026-12-3
+Activation confirmed. Server is operational.
+Circuit Array:
+**LCEDA NGSPICE CIRCUIT**
+VV1 act_v GND 7.4V AC 1 0
+RR49 act_v act_mon 127kΩ
+RR50 act_mon GND 10kΩ
+.tran 5u 25m 0 
+.end
+Send Char Message: stderr Warning: can't find the initialization file spinit.
+Send Char Message: stdout ******
+Send Char Message: stdout ** ngspice-47 shared library
+Send Char Message: stdout ******
+ngSpice init success.
+**LCEDA NGSPICE CIRCUIT**
+Send Char Message: stdout Note: No compatibility mode selected!
+Send Char Message: stdout Circuit: **lceda ngspice circuit**
+circuit set to ngSpice is success.
+ngSpice is stoping .
+Send Char Message: stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Send Char Message: stdout Using SPARSE 1.3 as Direct Linear Solver
+Plot name: Transient Analysis
+Plot title: **lceda ngspice circuit**
+Plot date: Thu Dec  3 23:41:58  2026
+Plot type: tran1
+Vector count: 4
+Vector number: 0
+Vector name: vv1#branch
+Is real data: Yes
+Vector number: 1
+Vector name: act_mon
+Is real data: Yes
+Vector number: 2
+Vector name: act_v
+Is real data: Yes
+Vector number: 3
+Vector name: time
+Is real data: Yes
+Send Char Message: stdout Initial Transient Solution
+Send Char Message: stdout --------------------------
+Send Char Message: stdout Node                                   Voltage
+Send Char Message: stdout ----                                   -------
+Send Char Message: stdout act_v                                      7.4
+Send Char Message: stdout act_mon                               0.540146
+Send Char Message: stdout vv1#branch                        -5.40146e-05
+Send Stat Message:--ready--
+Send Char Message: stdout No. of Data Rows : 5008
+Data sent and cleared
+ngspice exit
+
+[2026-12-03 23:41:58.269] PID:71574 TID:0x1ef659300 - Connection closed, stopping server.

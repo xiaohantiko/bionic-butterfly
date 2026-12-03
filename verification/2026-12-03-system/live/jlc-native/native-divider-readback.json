@@ -1,0 +1,86 @@
+{
+  "nodes": [
+    [
+      "PRV2.1",
+      "R49.1",
+      "V1.1"
+    ],
+    [
+      "GND.1",
+      "R50.2",
+      "V1.2"
+    ],
+    [
+      "PRV1.1",
+      "R49.2",
+      "R50.1"
+    ]
+  ],
+  "models": {
+    "V1": [
+      "Voltage Source",
+      null,
+      "7.4V"
+    ],
+    "R49": [
+      "Resistor",
+      "127kΩ",
+      null
+    ],
+    "R50": [
+      "Resistor",
+      "10kΩ",
+      null
+    ],
+    "GND": [
+      "Ground",
+      null,
+      null
+    ],
+    "PRV1": [
+      "PRV",
+      null,
+      null
+    ],
+    "PRV2": [
+      "PRV",
+      null,
+      null
+    ]
+  },
+  "analysis": {
+    "acSetting": {
+      "acAnalysisType": "DEC",
+      "freMult": "10",
+      "startFrequency": "500",
+      "stopFrequency": "5G"
+    },
+    "dcSetting": {
+      "dcSourceData1": {
+        "sourceName": "",
+        "startValue": "",
+        "stopValue": "",
+        "increment": ""
+      },
+      "dcSourceData2": {
+        "sourceName": "",
+        "startValue": "",
+        "stopValue": "",
+        "increment": ""
+      },
+      "sourceStatus": false
+    },
+    "trSetting": {
+      "timeStep": "5u",
+      "stopTime": "25m",
+      "startTime": "0",
+      "maxTimeStep": ""
+    },
+    "startDisable": {
+      "DC": true,
+      "AC": false,
+      "tr": false
+    },
+    "currentSetting": "TR"
+  }
+}

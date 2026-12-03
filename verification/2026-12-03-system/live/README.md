@@ -14,6 +14,8 @@
 
 电源模型使用简化 MOS、等效内阻、电容和电流负载。ARM 模拟器执行实际编译的程序，串口、计时器及供电反馈由测试夹具模拟；CSV 中 CCR 为寄存器命令值。真实电池内阻、充电温升、两只舵机的换向尖峰、发射机覆盖、翅膀运动与实飞能力仍待样机测量。[USB 测试电路](../electronics/usb-override.cir) · [舵机轨模型](../../../hardware/mb05/analog/servo-rail.cir) · [主控固件与回放](../../../hardware/mb05/control/)
 
+[在嘉立创原生窗口运行的 R49/R50 分压测试](jlc-native/README.md)包含独立工程、软件截图、实际网表和返回的采样。
+
 ## 在独立目录复跑
 
 在仓库根目录使用带完整提交历史的 Git 副本。需要 Python 3.9+、unicorn 2.1.4、pyelftools、ngspice 及用于交叉编译的 Clang/LLVM。构建脚本支持用 `LD_LLD` 和 `LLVM_OBJCOPY` 指定链接工具；仅安装 ngspice 共享库时可用 `NGSPICE_LIBRARY` 指定实际文件。绘图另需 matplotlib 及中文字体；可用 `CJK_FONT` 指向字体文件。

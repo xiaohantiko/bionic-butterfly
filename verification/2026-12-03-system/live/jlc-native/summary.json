@@ -1,0 +1,47 @@
+{
+  "when": "2026-12-03T23:41:58+08:00",
+  "capture": "嘉立创 EDA 专业版 3.2.186 原生仿真页点击运行，保存实际发出的 SPICE 网表和实际返回的波形。",
+  "engine": {
+    "platform": "macOS Apple Silicon / arm64",
+    "edition": "EasyEDA official open-source engine, locally compiled for macOS; ngspice-47 shared library",
+    "source": "https://github.com/easyeda/easyeda-simulation-engine/tree/f06a1dd20b60ea37284ab8033269ddf1212f31af",
+    "source_commit": "f06a1dd20b60ea37284ab8033269ddf1212f31af"
+  },
+  "analysis": {
+    "analysis": "transient",
+    "requested_step_s": 5e-06,
+    "from_s": 0.0,
+    "to_s": 0.025,
+    "samples_per_channel": 5008,
+    "temperature_C": 27
+  },
+  "ranges_V": {
+    "act_mon": [
+      0.5401459854014599,
+      0.5401459854014599
+    ],
+    "act_v": [
+      7.4,
+      7.4
+    ]
+  },
+  "nominals": {
+    "R49_ohm": 127000,
+    "R50_ohm": 10000,
+    "supply_V": 7.4,
+    "ACT_MON_calculated_V": 0.5401459854014599,
+    "max_abs_error_V": 0.0
+  },
+  "simulation_errors": [],
+  "simulation_warnings": [
+    "can't find the initialization file spinit."
+  ],
+  "files_sha256": {
+    "Butterfly-MB05-ACT-MON-Live.epro2": "e008214cfb58e2711be3b75ccaf66cefe09de33f5fd2d83c33e5ecc84296960f",
+    "jlc-emitted.cir": "ae43d1353bfcd5e6b2fec8934be6e95f357b347228b049e1d5ef65e963c4398a",
+    "jlc-engine.log": "7287008970fe590b0f84a821f57f7ae76a00fd5060d5c1d3d810cecf1542b4b9",
+    "jlc-response.json": "cf4c52b8a1e627bdc7faf73d9ce61684af47efa30f4422b4bac2f88bd410da16",
+    "jlc-waveforms.csv": "257853872c3dd1a482156977c01fe1c0ed278ded8e95630c3cee8365c58a58ba",
+    "native-divider-readback.json": "ef1b9b8347817ab92b9e4eef2731e3d00e511b1c7f1d28e4cd8c2e29b8142a1d"
+  }
+}
