@@ -1,0 +1,23 @@
+MB05 actuator rail with separate left and right timed current sinks
+Vpack src 0 6.6
+Rfeed src act_in 0.6
+Cin act_in 0 10u
+Ron act_in act_sw 0.11
+Rshunt act_sw act_v 0.01
+Resr act_v ctop 0.035
+Cout ctop 0 22u
+R49 act_v act_mon 127k
+R50 act_mon 0 10k
+Vleft act_v left_load 0
+Vright act_v right_load 0
+Ileft left_load 0 PULSE(0.04 1.0 2m 100u 100u 9m 30m)
+Iright right_load 0 PULSE(0.04 1.0 2m 100u 100u 9m 30m)
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+tran 5u 20m
+let ifeed = -i(vpack)
+wrdata trace.dat v(act_v) v(act_mon) i(vleft) i(vright) ifeed
+.endc
+.end

@@ -1,0 +1,25 @@
+{
+  "case": "low",
+  "instrument": "嘉立创 EDA 专业版 3.2.186 / 本机 ngspice 47",
+  "physical_samples": 0,
+  "samples_per_probe": 4020,
+  "probes": [
+    "act_v",
+    "limit_5v48"
+  ],
+  "initial_V": 6.542365616764643,
+  "v_at_10_ms_V": 5.159972881894451,
+  "minimum_V": 5.159972881894425,
+  "after_pulse_V": 6.5423656167647195,
+  "drop_V": 1.3823927348702183,
+  "margin_V": -0.3200271181055756,
+  "threshold_V": 5.48,
+  "crossings_ms": [
+    2.0974613021334605,
+    11.14082785699769
+  ],
+  "below_threshold_ms": 9.04336655486423,
+  "warnings": [],
+  "errors": [],
+  "independent_comparison": "initial, minimum and plateau matched to within 1 mV; crossing times matched to within 0.01 ms"
+}

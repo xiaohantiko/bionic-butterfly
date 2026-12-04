@@ -1,0 +1,35 @@
+{
+  "simulation": "ngspice transient; independent of EDA GUI",
+  "load_model": "Two independent synchronous pulsed current sinks (each 0.04 to 1.00 A, 2 ms delay, 100 us rise/fall, 9 ms high, 30 ms period). 20 ms simulated; U5 remains enabled.",
+  "nominal_gate_threshold_V": 5.48,
+  "physical_measurements": 0,
+  "cases": {
+    "low": {
+      "samples": 4020,
+      "before_V": 6.542365616764763,
+      "loaded_V": 5.159972881894446,
+      "min_V": 5.159972881894423,
+      "after_V": 6.542365616764761,
+      "drop_V": 1.3823927348703169,
+      "margin_to_5p48_V": -0.3200271181055543,
+      "crossings_ms": [
+        2.09746130213346,
+        11.14082785699769
+      ],
+      "below_duration_ms": 9.04336655486423,
+      "end_below_V": false
+    },
+    "nominal": {
+      "samples": 4020,
+      "before_V": 7.362374742218074,
+      "loaded_V": 6.459977838032275,
+      "min_V": 6.459977838032261,
+      "after_V": 7.362374742218077,
+      "drop_V": 0.9023969041857987,
+      "margin_to_5p48_V": 0.9799778380322746,
+      "crossings_ms": [],
+      "below_duration_ms": 0,
+      "end_below_V": false
+    }
+  }
+}

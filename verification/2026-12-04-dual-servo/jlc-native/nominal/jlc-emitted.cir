@@ -1,0 +1,15 @@
+**LCEDA NGSPICE CIRCUIT**
+VVBAT pack GND 7.4V AC 1 0
+VVREF limit_5v48 GND 5.48V AC 1 0
+RRFEED pack act_in 0.35
+RRON act_in act_sw 0.11
+RRSHUNT act_sw act_v 0.01
+RRESR act_v ctop 0.035
+RR49 act_v act_mon 127k
+RR50 act_mon GND 10k
+CCIN act_in GND 10u
+CCOUT ctop GND 22u
+IILEFT act_v GND PULSE(0.04 1 2m 100u 100u 9m 30m)
+IIRIGHT act_v GND PULSE(0.04 1 2m 100u 100u 9m 30m)
+.tran 5u 20m 0 
+.end

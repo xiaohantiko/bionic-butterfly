@@ -1,0 +1,23 @@
+stdout ******
+stdout ** ngspice-47 shared library
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: mb05 actuator rail with separate left and right timed current sinks
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        6.6
+stdout act_in                                 6.55197
+stdout act_sw                                 6.54317
+stdout act_v                                  6.54237
+stdout ctop                                   6.54237
+stdout act_mon                               0.477545
+stdout left_load                              6.54237
+stdout right_load                             6.54237
+stdout vright#branch                             0.04
+stdout vleft#branch                              0.04
+stdout vpack#branch                        -0.0800478
+stdout No. of Data Rows : 4020
