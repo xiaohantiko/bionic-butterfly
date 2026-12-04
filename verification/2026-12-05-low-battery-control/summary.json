@@ -1,0 +1,200 @@
+{
+  "execution_path": "native netlist generation and native simulation service; headless",
+  "engine": "嘉立创 EDA 专业版 3.2.186 / 本机 ngspice 47",
+  "physical_samples": 0,
+  "pages": {
+    "1": [
+      "bor_ref",
+      "rail5",
+      "rail3",
+      "nrst",
+      "act_v"
+    ],
+    "2": [
+      "gate",
+      "pwm_in",
+      "pwm_l",
+      "pwm_r",
+      "rail_ok",
+      "pwm_in_r"
+    ]
+  },
+  "channels": {
+    "vdd": "rail3",
+    "nrst": "nrst",
+    "act": "act_v",
+    "left": "pwm_l",
+    "right": "pwm_r",
+    "rail5": "rail5",
+    "gate": "gate",
+    "rail_ok": "rail_ok",
+    "cmdl": "pwm_in",
+    "cmdr": "pwm_in_r"
+  },
+  "start_V": {
+    "rail3": 3.2957988565749994,
+    "nrst": 3.2957988236170115,
+    "act_v": 6.260286411446012,
+    "pwm_l": 0.0,
+    "pwm_r": 0.0,
+    "rail5": 4.979880056014849,
+    "gate": 3.2957988565749994,
+    "rail_ok": 3.2957988565749994,
+    "pwm_in": 0.0,
+    "pwm_in_r": 0.0
+  },
+  "min_V": {
+    "rail3": 3.2948123875826685,
+    "nrst": 3.29481245877809,
+    "act_v": 4.817277016713707,
+    "pwm_l": -7.877688972101085e-09,
+    "pwm_r": -7.877688587285999e-09,
+    "rail5": 4.881231841448022,
+    "gate": 0.0,
+    "rail_ok": 0.0,
+    "pwm_in": 0.0,
+    "pwm_in_r": 0.0
+  },
+  "crossings_ms_at_1p65V": {
+    "nrst": [],
+    "pwm_l": [
+      [
+        1.0004154382230874,
+        "rise"
+      ],
+      [
+        2.5016765988691723,
+        "fall"
+      ],
+      [
+        21.000416143520095,
+        "rise"
+      ],
+      [
+        22.1197430029661,
+        "fall"
+      ]
+    ],
+    "pwm_r": [
+      [
+        1.0004154382230874,
+        "rise"
+      ],
+      [
+        2.541676598869116,
+        "fall"
+      ],
+      [
+        21.000416143520095,
+        "rise"
+      ],
+      [
+        22.1197430029661,
+        "fall"
+      ]
+    ],
+    "gate": [
+      [
+        22.10953651898341,
+        "fall"
+      ]
+    ],
+    "rail_ok": [
+      [
+        22.10953651898341,
+        "fall"
+      ],
+      [
+        31.205502549395195,
+        "rise"
+      ]
+    ],
+    "pwm_in": [
+      [
+        1.0005000000000006,
+        "rise"
+      ],
+      [
+        2.501499999999999,
+        "fall"
+      ],
+      [
+        21.000500000000002,
+        "rise"
+      ],
+      [
+        22.5015,
+        "fall"
+      ],
+      [
+        41.0005,
+        "rise"
+      ],
+      [
+        42.50150000000001,
+        "fall"
+      ]
+    ],
+    "pwm_in_r": [
+      [
+        1.0005000000000006,
+        "rise"
+      ],
+      [
+        2.5414999999999996,
+        "fall"
+      ],
+      [
+        21.000500000000002,
+        "rise"
+      ],
+      [
+        22.541500000000003,
+        "fall"
+      ],
+      [
+        41.0005,
+        "rise"
+      ],
+      [
+        42.541500000000006,
+        "fall"
+      ]
+    ]
+  },
+  "points": {
+    "rail3": 9782,
+    "nrst": 9782,
+    "act_v": 9782,
+    "pwm_l": 9782,
+    "pwm_r": 9782,
+    "rail5": 9782,
+    "gate": 9782,
+    "rail_ok": 9782,
+    "pwm_in": 9782,
+    "pwm_in_r": 9782
+  },
+  "engine_errors": [],
+  "engine_warnings_per_page": {
+    "1": [
+      "singular matrix:  check node rail5",
+      "singular matrix:  check node rail5",
+      "Dynamic gmin stepping failed",
+      "singular matrix:  check node rail5",
+      "singular matrix:  check node rail5",
+      "singular matrix:  check node rail5",
+      "singular matrix:  check node rail5",
+      "True gmin stepping failed"
+    ],
+    "2": [
+      "singular matrix:  check node rail5",
+      "singular matrix:  check node rail5",
+      "Dynamic gmin stepping failed",
+      "singular matrix:  check node rail5",
+      "singular matrix:  check node rail5",
+      "singular matrix:  check node rail5",
+      "singular matrix:  check node rail5",
+      "True gmin stepping failed"
+    ]
+  }
+}

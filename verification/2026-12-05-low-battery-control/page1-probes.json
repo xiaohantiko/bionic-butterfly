@@ -1,0 +1,41 @@
+{
+  "probes": [
+    {
+      "ProbeNode": "bor_ref",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "rail5",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "rail3",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "nrst",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "act_v",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    }
+  ],
+  "mapping": {
+    "bor_ref-voltData": "PRV5",
+    "rail5-voltData": "PRV2",
+    "rail3-voltData": "PRV3",
+    "nrst-voltData": "PRV4",
+    "act_v-voltData": "PRV1"
+  }
+}

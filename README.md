@@ -4,6 +4,8 @@
 
 **当前停止投板与试飞。** 嘉立创 EDA 专业版复测六层台架板，修正焊盘圆角后，默认规则报告从 290 项降到 229 项。其中 196 项是过孔尺寸，32 项是同封装焊盘间距，1 项是图板信息同步提示。用已发布的主控程序驱动四翼模型时，平均竖直力只有 35 g 预算重力的 44.4%。[整项目复测报告与原始数据](verification/2026-12-03-system/README.md) · [下载复测报告 PDF](verification/2026-12-03-system/report.pdf)
 
+低电量下两只舵机按每只 1 A 同时启动，嘉立创本地引擎算得主控电源最低 3.295 V，模型未触发欠压复位。两路舵机控制脉冲被截短，下一帧未输出。[查看电源、复位和脉冲波形及 PDF](verification/2026-12-05-low-battery-control/README.md)
+
 两只舵机同时取电、按每只 1 A 建模时，标称供电工况降到 6.460 V，低电高阻工况降到 5.160 V，跌破主板 5.48 V 门限。[双舵机动作的电源波形与原始数据](verification/2026-12-04-dual-servo/README.md)
 
 [嘉立创专业版测试操作指南（PDF）](verification/2026-12-03-system/howto/嘉立创EDA主板测试操作指南.pdf) · [查看操作步骤和核对值](verification/2026-12-03-system/howto/README.md)

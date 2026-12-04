@@ -17,7 +17,7 @@ def stats(q):
     return bytes([200,12])+body+bytes([crc8(body)])
 
 
-def trial(fault,image_base=None,log_bytes=None,*,trace=None):
+def trial(fault,image_base=None,log_bytes=None,*,trace=None,rail_valid=None):
     cpu=Uc(UC_ARCH_ARM,UC_MODE_THUMB|UC_MODE_MCLASS)
     for start,size in [(0x08000000,0x80000),(0x20000000,0x20000),(0x40000000,0x30000),(0xe000e000,0x1000)]: cpu.mem_map(start,size)
     image_base=image_base or HERE/'mb05-scope'
@@ -53,6 +53,8 @@ def trial(fault,image_base=None,log_bytes=None,*,trace=None):
     for time in range(3400 if long_hold else 355):
         voltage_ok=not (fault=='usb' and 70<=time<90)
         rail=latch and out&(1<<12) and not(fault=='dip' and 72<=time<75)
+        if rail_valid is not None:
+            rail=rail and rail_valid(time)
         if not voltage_ok:latch=0
         if not rail or not voltage_ok:permit=0
         put(0x40020410,(1<<14)|((1<<1) if voltage_ok else 0))

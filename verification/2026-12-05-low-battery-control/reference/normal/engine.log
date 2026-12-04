@@ -1,0 +1,66 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-47 shared library
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: mb05 reference
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stderr Warning: singular matrix:  check node rail5
+stderr Note: Starting dynamic gmin stepping
+stderr Warning: singular matrix:  check node rail5
+stderr Warning: Dynamic gmin stepping failed
+stderr Note: Starting true gmin stepping
+stderr Warning: singular matrix:  check node rail5
+stderr Warning: singular matrix:  check node rail5
+stderr Warning: singular matrix:  check node rail5
+stderr Warning: singular matrix:  check node rail5
+stderr Warning: True gmin stepping failed
+stderr Note: Starting source stepping
+stderr Note: Source stepping completed
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout x1.pack                                    6.6
+stdout bat_raw                                6.26989
+stdout x1.act_sw                              6.26109
+stdout act_v                                  6.26029
+stdout x1.c23p                                6.26029
+stdout x1.act_mon                            0.456955
+stdout x1.buck_out                            4.97988
+stdout rail5                                  4.97988
+stdout rail3                                   3.2958
+stdout x1.brown                             -0.415799
+stdout nrst                                    3.2958
+stdout x1.logic                                   3.3
+stdout x1.comp                                3.29967
+stdout x1.filt                                3.29967
+stdout rail_ok                                 3.2958
+stdout x1.clr                                       0
+stdout x1.setup                                   3.3
+stdout x1.mem                                  3.2958
+stdout gate                                    3.2958
+stdout x1.vio                                     4.5
+stdout pwm_in                                       0
+stdout pwm_in_r                                     0
+stdout x1.ldrv                                      0
+stdout x1.rdrv                                      0
+stdout x1.lbuf                                      0
+stdout x1.rbuf                                      0
+stdout pwm_l                                        0
+stdout pwm_r                                        0
+stdout b.x1.bdriver#branch                          0
+stdout b.x1.bdrivel#branch                          0
+stdout b.x1.bvio#branch                             0
+stdout b.x1.bgate#branch                            0
+stdout b.x1.bclear#branch                           0
+stdout b.x1.bok#branch                              0
+stdout b.x1.bbor#branch                             0
+stdout v.x1.vs5#branch                       0.502999
+stdout v.x1.vcmdr#branch                            0
+stdout v.x1.vcmdl#branch                            0
+stdout v.x1.vstart#branch                           0
+stdout v.x1.vhigh#branch                 -0.000329967
+stdout v.x1.vpack#branch                     -0.55018
+stdout No. of Data Rows : 9782

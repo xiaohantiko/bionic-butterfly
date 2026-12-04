@@ -1,0 +1,34 @@
+{
+  "normal": {
+    "DC_analytic": {
+      "bat_raw": 5.057281236251455,
+      "rail5": 4.881231841472904,
+      "rail3": 3.294812387582894,
+      "act_v": 4.817277016738739
+    },
+    "largest_abs_spice_residual_V": 1.8527095413389816e-08
+  },
+  "below_trip_control": {
+    "DC_analytic": {
+      "bat_raw": 6.005555671059529,
+      "rail5": 4.979880056015245,
+      "rail3": 3.2957988565753977,
+      "act_v": 5.945550463278101
+    },
+    "largest_abs_spice_residual_V": 3.984754748387331e-09
+  },
+  "time_step": {
+    "normal_us": 5,
+    "fine_us": 1,
+    "gate_time_difference_us": 2.537138116146309,
+    "TP3_minimum_difference_V": 0.0
+  },
+  "conditions": {
+    "threshold_typical_V": {
+      "rising": 5.48,
+      "falling": 5.40465
+    },
+    "highest_BOR_falling_bound_V": 2.88,
+    "BOR_margin_at_TP3_min_V": 0.41481239000000025
+  }
+}

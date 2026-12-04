@@ -1,0 +1,90 @@
+{
+  "method": "Final epro2 reconstructed from wire endpoint and symbol pin documents. Executed the installed EDA 3.2.186 NGspice netlist serializer in a headless harness with native project/library data. Submitted its exact netlist and ordered probes to a separate instance of the Mac-compatible LCEDA engine. No GUI actions in this check.",
+  "projectSha256": "111a30a5902d9e5b8700f1f32f4bbe476abb0f1253f8b8cb6d9f2e20fc2dd2d4",
+  "modelLibrarySha256": "2d9d409ac6d062b6df94b64fe70a21511cd29e388174b9685f511a54df152ff3",
+  "projectFile": "MB05-MCU-PWM-Verify.epro2",
+  "modelLibraryFile": "MB05-MCU-PWM-Models.elib",
+  "serializerFile": "sch-main.js",
+  "editorSourceSha256": "86082cf35a815b7cd20ed7aff2151a3ce227683b62f282df1616666b77dbf638",
+  "serializedFunctionSha256": "b92b11600e8cb0fd6c4095be204b071e34240b0206cb81b901634fb909ed559f",
+  "engineSha256": "425660e6824d60da07307c7dad41cba1d879c24678323668080172d1cd878b2e",
+  "port": 51121,
+  "pages": {
+    "page1": {
+      "name": "01 低电双舵机 主控供电与复位",
+      "channels": [
+        [
+          "bor_ref",
+          9782
+        ],
+        [
+          "rail5",
+          9782
+        ],
+        [
+          "rail3",
+          9782
+        ],
+        [
+          "nrst",
+          9782
+        ],
+        [
+          "act_v",
+          9782
+        ]
+      ],
+      "warnings": [
+        "singular matrix:  check node rail5",
+        "singular matrix:  check node rail5",
+        "Dynamic gmin stepping failed",
+        "singular matrix:  check node rail5",
+        "singular matrix:  check node rail5",
+        "singular matrix:  check node rail5",
+        "singular matrix:  check node rail5",
+        "True gmin stepping failed"
+      ],
+      "errors": []
+    },
+    "page2": {
+      "name": "02 低电双舵机 使能与左右控制脉冲",
+      "channels": [
+        [
+          "gate",
+          9782
+        ],
+        [
+          "pwm_in",
+          9782
+        ],
+        [
+          "pwm_l",
+          9782
+        ],
+        [
+          "pwm_r",
+          9782
+        ],
+        [
+          "rail_ok",
+          9782
+        ],
+        [
+          "pwm_in_r",
+          9782
+        ]
+      ],
+      "warnings": [
+        "singular matrix:  check node rail5",
+        "singular matrix:  check node rail5",
+        "Dynamic gmin stepping failed",
+        "singular matrix:  check node rail5",
+        "singular matrix:  check node rail5",
+        "singular matrix:  check node rail5",
+        "singular matrix:  check node rail5",
+        "True gmin stepping failed"
+      ],
+      "errors": []
+    }
+  }
+}

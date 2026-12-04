@@ -1,0 +1,62 @@
+{
+  "rail5": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 1.4480221466328658e-09,
+    "maxInterpolatedVoltageDelta_V": 2.5736493824979334e-08
+  },
+  "rail3": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 2.4173316681697088e-09,
+    "maxInterpolatedVoltageDelta_V": 5.010388104409458e-09
+  },
+  "nrst": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 1.2219101286348177e-09,
+    "maxInterpolatedVoltageDelta_V": 4.999479941147911e-09
+  },
+  "act_v": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 3.2862930154919923e-09,
+    "maxInterpolatedVoltageDelta_V": 3.262786094637704e-07
+  },
+  "gate": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 0.0,
+    "maxInterpolatedVoltageDelta_V": 3.428609840483432e-09
+  },
+  "pwm_in": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 0.0,
+    "maxInterpolatedVoltageDelta_V": 0.0001506656023086972
+  },
+  "pwm_l": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 2.1010850779989933e-18,
+    "maxInterpolatedVoltageDelta_V": 0.0002041942118709006
+  },
+  "pwm_r": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 2.71400109648241e-18,
+    "maxInterpolatedVoltageDelta_V": 0.0002041942118709006
+  },
+  "rail_ok": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 0.0,
+    "maxInterpolatedVoltageDelta_V": 4.999430647245617e-09
+  },
+  "pwm_in_r": {
+    "samples": 9782,
+    "maxTimeDeltaSameIndex_s": 4.78743225618139e-11,
+    "minVoltageDelta_V": 0.0,
+    "maxInterpolatedVoltageDelta_V": 0.0001506656023086972
+  }
+}

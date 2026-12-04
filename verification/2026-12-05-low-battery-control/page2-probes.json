@@ -1,0 +1,48 @@
+{
+  "probes": [
+    {
+      "ProbeNode": "gate",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "pwm_in",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "pwm_l",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "pwm_r",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "rail_ok",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    },
+    {
+      "ProbeNode": "pwm_in_r",
+      "ProbeType": 0,
+      "HighLevel": 0,
+      "LowLevel": 0
+    }
+  ],
+  "mapping": {
+    "gate-voltData": "PRV1",
+    "pwm_in-voltData": "PRV2",
+    "pwm_l-voltData": "PRV4",
+    "pwm_r-voltData": "PRV5",
+    "rail_ok-voltData": "PRV6",
+    "pwm_in_r-voltData": "PRV3"
+  }
+}
