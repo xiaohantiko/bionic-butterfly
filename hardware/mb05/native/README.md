@@ -1,6 +1,6 @@
 # 嘉立创 EDA 专业版：原理图、封装和 PCB 对应工程
 
-**双 KST A06 的当前整板为 A06-R1。** 下载并导入[修订版六层 EDA 工程](../a06-r1/Butterfly-MB05-PCB-Bench-A06-R1.epro2)，或查看[完整 BOM 和门限计算](../a06-r1/README.md)。本目录保留原台架数据供对照。
+**双 KST A06 的当前六层台架板为 A06-R2。** 可在嘉立创专业版导入整板或下载经过核验的制造包。[修订版六层 EDA 工程](../a06-r2/Butterfly-MB05-PCB-Bench-A06-R2.epro2) · [制板与复测结果](../a06-r2/README.md) · [R1 的门限计算与沿用的 BOM](../a06-r1/README.md)
 
 赵栩晗 · 2026-12-03。本目录从 [MB0.5 主电路](../power-review.md)与实际 KiCad PCB 的焊盘、放置、走线和过孔生成独立 EDA 工程。**用于审图，不用这两个文件直接制板**。
 

@@ -1,0 +1,162 @@
+{
+  "author": "赵栩晗",
+  "date": "2026-12-06",
+  "time_zone": "Asia/Shanghai",
+  "target": "A06-R2 six-layer bench PCB",
+  "tool": "嘉立创EDA 专业版 4.1.126",
+  "desktop_mode": "半离线",
+  "gui_runs": [
+    {
+      "phase": "r1_first_run",
+      "project": "Butterfly-MB05-A06-R1-DRC",
+      "findings": 229,
+      "by_category": {
+        "via_size": 196,
+        "intra_footprint_smd_clearance": 32,
+        "netlist_sync": 1
+      },
+      "screenshot": "gui/r1-before.jpg",
+      "panel_text": "gui/r1-before.txt"
+    },
+    {
+      "phase": "r1_after_full_repour",
+      "project": "MB05-A06-R1-Reference",
+      "findings": 229,
+      "by_category": {
+        "via_size": 196,
+        "intra_footprint_smd_clearance": 32,
+        "netlist_sync": 1
+      },
+      "screenshot": "gui/r1-after-repour.jpg",
+      "panel_text": "gui/r1-after-repour.txt",
+      "board_tab": "MB05 PCB"
+    },
+    {
+      "phase": "r2_geometry_only_intermediate",
+      "project": "Butterfly-MB05-A06-R2-DRC",
+      "findings": 1,
+      "by_category": {
+        "via_size": 0,
+        "intra_footprint_smd_clearance": 0,
+        "netlist_sync": 1
+      },
+      "screenshot": "gui/r2-first.jpg",
+      "panel_text": "gui/r2-first.txt"
+    },
+    {
+      "phase": "release_after_fresh_import",
+      "project": "MB05-A06-R2-Release",
+      "findings": 0,
+      "by_category": {
+        "via_size": 0,
+        "intra_footprint_smd_clearance": 0,
+        "netlist_sync": 0
+      },
+      "screenshot": "gui/release-import.jpg",
+      "panel_text": "gui/release-import.txt",
+      "checks": 126,
+      "elapsed_display": "00:01",
+      "local_time": "2026-12-06 11:39:32",
+      "status": "DRC检查完成，未发现问题"
+    },
+    {
+      "phase": "release_after_full_repour",
+      "project": "MB05-A06-R2-Release",
+      "findings": 0,
+      "by_category": {
+        "via_size": 0,
+        "intra_footprint_smd_clearance": 0,
+        "netlist_sync": 0
+      },
+      "screenshot": "gui/release-repour.jpg",
+      "panel_text": "gui/release-repour.txt",
+      "checks": 126,
+      "elapsed_display": "00:01",
+      "local_time": "2026-12-06 11:39:55",
+      "status": "DRC检查完成，未发现问题"
+    }
+  ],
+  "original_clearance_findings_by_ref": {
+    "U10": 4,
+    "U15": 5,
+    "U16": 6,
+    "U19": 5,
+    "U2": 6,
+    "U7": 6
+  },
+  "pcb_zones_top_to_bottom": [
+    "GND",
+    "GND",
+    "3V3",
+    "5V",
+    "GND",
+    "GND"
+  ],
+  "zone_evidence": "gui/release-pours.txt",
+  "eco_previews": {
+    "r1-schematic-changes.csv": {
+      "encoding": "UTF-16, tab-delimited",
+      "source": "desktop schematic-to-PCB change preview",
+      "actions": {
+        "新增属性": 146,
+        "修改属性": 147,
+        "删除设计规则": 1,
+        "新增设计规则": 2
+      },
+      "sha256": "6813af81f7430a9154ef967f6a70a6cb0ecfc8b12dfbbe2350243adaf7daec23"
+    },
+    "r2-first-schematic-changes.csv": {
+      "encoding": "UTF-16, tab-delimited",
+      "source": "desktop schematic-to-PCB change preview",
+      "actions": {
+        "修改属性": 147,
+        "删除设计规则": 1,
+        "新增设计规则": 2
+      },
+      "sha256": "a1710677216ee4072136fefeeadf26c9c1d65811a2f05debe4cc4ffb8b30a85f"
+    }
+  },
+  "source_artifacts_sha256": {
+    "Butterfly-MB05-PCB-Bench-A06-R1.epro2": "d4668e22c56f06ad518de47b8f58fe9cd4dbc7b492b5b26d09716f9208e2d560",
+    "Butterfly-MB05-PCB-Bench-A06-R2.epro2": "4c0df4151a266d41f9257835d504340d8e0f7a015781c68bcd51edc5c299e2a9",
+    "Butterfly-MB05-A06-R2-Bare-PCB-CAM.zip": "c538b459d3fa73b9f42544c76fe614d603c2b4d73bbc15bbcc62a62984e1b9c4",
+    "Butterfly-MB05-PCB-Bench-A06-R2-KiCad.zip": "1de23094ed416a6b9b59a67523d09343151193776a4db7c08334203ca87b945f"
+  },
+  "r2_source_board_sha256": "707fa0be8cf0299ff4b33e00a5759e5d7a76ea44f82c6338c2c00e0df250adb1",
+  "independent_kicad": {
+    "version": "10.0.8",
+    "violations": 0,
+    "unconnected": 0,
+    "schematic_parity_differences": 0
+  },
+  "independent_gerber": {
+    "sample_um": 10,
+    "pad_contacts": 462,
+    "named_nets": 86,
+    "individual_nc_contacts": 22,
+    "open_nets": 0,
+    "shorted_groups": 0
+  },
+  "disposition": "可提交六层台架裸板小批打样，由板厂 DFM 和成品电测确认。贴片、上电及飞行验证另行进行。",
+  "gui_file_sha256": {
+    "r1-after-repour.jpg": "c28a1861b03f801e29a8561b7f0934807e5f7988e51142e253d9da8766278a6e",
+    "r1-after-repour.txt": "cdb99fd27e607b74cfdc6bca46a9bc785cd8a74193cea0726dcdd8d8d10df2ec",
+    "r1-before.jpg": "9d4c06e93b371fae71439b2a268b1bb44b82178a0c92ae7448618854a51e9d69",
+    "r1-before.txt": "6d5132c7bdb22cd1924f26caf5158b3cd1581fd02a816db766a674e5c2917abd",
+    "r1-pad-rows.jpg": "79e85e16552576f6982d69e8674aeeb453a9776ad2cea7df213f8c400b38e3ad",
+    "r1-pad-rows.txt": "c3604053451a32bb3431d2a29f2c1c56380d85c118b8a9aa77ba0ffdeee2d84f",
+    "r1-schematic-changes.csv": "6813af81f7430a9154ef967f6a70a6cb0ecfc8b12dfbbe2350243adaf7daec23",
+    "r1-sync-row.jpg": "1827cd15154e9307fb43a22bb0961916e20e2285bd0c15c7379d03ef882b457e",
+    "r1-sync-row.txt": "5ec89cf2cb1a28d2f31a955652f8a547e661389b0c0c55cf9ef4edac6d071e75",
+    "r1-via-rows.jpg": "05b37cccdd7b637ea2902a56051e41315d4f445dc53b890276953669839258be",
+    "r1-via-rows.txt": "fc2af1744197f450b52a5f744ddbe5d75b946c2a761b3248a8db99235a418aab",
+    "r2-first-schematic-changes.csv": "a1710677216ee4072136fefeeadf26c9c1d65811a2f05debe4cc4ffb8b30a85f",
+    "r2-first.jpg": "f36b9781240718a680fce5318522344557170efdf62e3eb0838a0d84ac0df5a9",
+    "r2-first.txt": "f0a67da9c6865e52f279c5365f448b43ac71aebf204e3ff0ea4019cbd067872a",
+    "release-import.jpg": "012889fd2c39d54e9c161784cae4484db32339621db9a433341928d2414e45b4",
+    "release-import.txt": "8632674377c4206f88bf1ad4f6a93ceb564792968678d0c1f100ceac4dd1ce48",
+    "release-pours.txt": "497eb456a051bf3020f84bb47ad0198b1043954389415578fbfbfa07250d9397",
+    "release-repour.jpg": "662812fdadcaa28492eac079a67c142183e7af94a0f289d6ea7e31d86d1a82d4",
+    "release-repour.txt": "9890f46b6093fbcc42c7316ee9c78b3c8e7d879ee75ae23de310bc52f4f2682e"
+  }
+}

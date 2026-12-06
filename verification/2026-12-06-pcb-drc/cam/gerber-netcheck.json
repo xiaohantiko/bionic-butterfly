@@ -1,0 +1,56 @@
+{
+  "method": "Gerbonara + librsvg, 50% copper threshold; label 4-connected pixel islands on each physical layer; join islands only at plated holes and slots verified by audit_cam.py. The source supplies expected terminal nets. Gerber net labels are not used to infer conductivity.",
+  "pixel_grid": {
+    "width": 7000,
+    "height": 5600,
+    "nominal_um": 10
+  },
+  "scope": "finished artwork sampled on a finite grid; no subpixel defect, plating quality or impedance guarantee",
+  "pcb_sha256": "707fa0be8cf0299ff4b33e00a5759e5d7a76ea44f82c6338c2c00e0df250adb1",
+  "cam_zip_sha256": "c538b459d3fa73b9f42544c76fe614d603c2b4d73bbc15bbcc62a62984e1b9c4",
+  "layers": [
+    {
+      "layer": 1,
+      "file": "Butterfly-MB05-F_Cu.gbr",
+      "positive_pixel_fraction": 0.8813575510204081,
+      "regions_on_layer": 246
+    },
+    {
+      "layer": 2,
+      "file": "Butterfly-MB05-In1_Cu.gbr",
+      "positive_pixel_fraction": 0.9078136224489796,
+      "regions_on_layer": 176
+    },
+    {
+      "layer": 3,
+      "file": "Butterfly-MB05-In2_Cu.gbr",
+      "positive_pixel_fraction": 0.9163609693877551,
+      "regions_on_layer": 194
+    },
+    {
+      "layer": 4,
+      "file": "Butterfly-MB05-In3_Cu.gbr",
+      "positive_pixel_fraction": 0.907498112244898,
+      "regions_on_layer": 200
+    },
+    {
+      "layer": 5,
+      "file": "Butterfly-MB05-In4_Cu.gbr",
+      "positive_pixel_fraction": 0.9178074744897959,
+      "regions_on_layer": 188
+    },
+    {
+      "layer": 6,
+      "file": "Butterfly-MB05-B_Cu.gbr",
+      "positive_pixel_fraction": 0.9605753316326531,
+      "regions_on_layer": 216
+    }
+  ],
+  "pad_contacts": 462,
+  "named_nets": 86,
+  "individual_nc_contacts": 22,
+  "plated_via_sites": 237,
+  "plated_slot_sites": 4,
+  "opens": {},
+  "shorts": []
+}

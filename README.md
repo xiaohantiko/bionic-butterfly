@@ -2,7 +2,7 @@
 
 赵栩晗 · 自研遥控扑翼玩具。左前、左后、右前、右后各有一片翼，每侧一只舵机带动同侧两片。现阶段使用 MB0.5 六层台架板验证供电和控制。35 g、双 A06 方案未通过持续平飞计算筛查，实物飞行仍待验证。
 
-**当前停止投板与试飞。** 嘉立创 EDA 专业版复测六层台架板，修正焊盘圆角后，默认规则报告从 290 项降到 229 项。其中 196 项是过孔尺寸，32 项是同封装焊盘间距，1 项是图板信息同步提示。用已发布的主控程序驱动四翼模型时，平均竖直力只有 35 g 预算重力的 44.4%。[整项目复测报告与原始数据](verification/2026-12-03-system/README.md) · [下载复测报告 PDF](verification/2026-12-03-system/report.pdf)
+**A06-R2 六层台架裸板可以送厂小批打样。** 嘉立创 EDA 专业版 4.1.126 用相同默认规则复查，原板 229 项，修订板在六个铜区全部重铺后为 0 项。裸板制造包另通过铜图与钻孔核查。整机仍在研发，35 g 工况下四翼模型的平均竖直力为所需重力的 44.4%，尚未达到持续平飞要求。[下载裸板制造 ZIP](hardware/mb05/a06-r2/Butterfly-MB05-A06-R2-Bare-PCB-CAM.zip) · [打样参数与工程](hardware/mb05/a06-r2/README.md) · [DRC 对比 PDF](verification/2026-12-06-pcb-drc/drc-comparison.pdf) · [复测截图与数据](verification/2026-12-06-pcb-drc/README.md) · [飞行筛查](verification/2026-12-03-system/README.md)
 
 **双舵机同时启动的最新仿真工程是 MB05-PWM-R49-105K。** 换用 105 kΩ 的 R49 后，同一低电工况下主控电源最低 3.2948 V，模拟复位脚保持高电平，左右各三帧完整输出。更深欠压仍会锁断。[修改前后波形 PDF](verification/2026-12-06-a06-pwm/comparison.pdf) · [原始数据及嘉立创复现](verification/2026-12-06-a06-pwm/README.md) · [A06-R1 六层整板与完整 BOM](hardware/mb05/a06-r1/README.md)
 
@@ -25,7 +25,7 @@
 | 想了解什么 | 从这里看 |
 |---|---|
 | 板上每个零件、每条线做什么 | [147 个器件逐号说明](hardware/mb05/guide/components.md) · [86 条电气网络与对应针脚](hardware/mb05/guide/nets.md) |
-| 如何看板和电路 | [主板说明与规则检查](hardware/mb05/README.md) · [当前 A06-R1 六层台架工程](hardware/mb05/a06-r1/Butterfly-MB05-PCB-Bench-A06-R1.epro2) · [127 kΩ 原版原理图 PDF](hardware/mb05/kicad/MB05-schematic.pdf) |
+| 如何看板和电路 | [主板说明与规则检查](hardware/mb05/README.md) · [当前 A06-R2 六层台架工程](hardware/mb05/a06-r2/Butterfly-MB05-PCB-Bench-A06-R2.epro2) · [127 kΩ 原版原理图 PDF](hardware/mb05/kicad/MB05-schematic.pdf) |
 | 蓝牙、Wi-Fi、红外怎样接 | [使用模式与接线](hardware/mb05/extensions/README.md) · [手机状态与扩展原理图](hardware/mb05/extensions/comms/README.md) · [红外舵机试动及 11 项测试](hardware/mb05/extensions/ir-motion/README.md) |
 | 电池装在哪里 | [J1 正极、温感、负极以及板外托盘](hardware/mb05/extensions/battery/README.md) · [Type-C 充电与首板上电步骤](hardware/mb05/power-review.md) |
 | 板的信号和动作验证到了哪一步 | [主控指令回放](hardware/mb05/control/README.md) · [串口遥测样本](hardware/mb05/extensions/telemetry/results.json) · [红外动作数据](hardware/mb05/extensions/ir-motion/result.json) · [飞行与驱动验证 PDF](hardware/mb05/飞行验证.pdf) |
@@ -36,6 +36,8 @@
 ## 更新记录
 
 ### 2026-12-06
+
+- 发布 A06-R2 六层台架板。修正 196 项过孔孔径、32 项同封装焊盘间距和 1 项图板同步提示。正式工程在嘉立创导入后、全板重铺后两次 DRC 均为零；六层制造铜图独立核验为零开路、零异网短接。[前后对照与实际制造包](verification/2026-12-06-pcb-drc/README.md)
 
 - 修正双 KST A06 同时启动时的欠压误触发。两张嘉立创图页复测，加入电压、左右插座和固件许可的前后对照。[A06-R1 验证数据和工程](verification/2026-12-06-a06-pwm/README.md)
 

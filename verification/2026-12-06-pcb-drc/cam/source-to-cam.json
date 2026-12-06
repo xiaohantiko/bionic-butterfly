@@ -1,0 +1,114 @@
+{
+  "audit": "source->X2->Excellon; board-specific geometric cross-check, CAD-independent output reader",
+  "source_pcb_sha256": "707fa0be8cf0299ff4b33e00a5759e5d7a76ea44f82c6338c2c00e0df250adb1",
+  "cam_zip_sha256": "c538b459d3fa73b9f42544c76fe614d603c2b4d73bbc15bbcc62a62984e1b9c4",
+  "source_to_cam_verified": true,
+  "units": "mm",
+  "closed_profile_centerline": [
+    70.0,
+    56.0
+  ],
+  "job_thickness": 1.2,
+  "physical_copper_stack": [
+    {
+      "layer": "Copper,L1,Top",
+      "file": "Butterfly-MB05-F_Cu.gbr",
+      "via_flashes_checked": 237,
+      "has_fills": true
+    },
+    {
+      "layer": "Copper,L2,Inr",
+      "file": "Butterfly-MB05-In1_Cu.gbr",
+      "via_flashes_checked": 237,
+      "has_fills": true
+    },
+    {
+      "layer": "Copper,L3,Inr",
+      "file": "Butterfly-MB05-In2_Cu.gbr",
+      "via_flashes_checked": 237,
+      "has_fills": true
+    },
+    {
+      "layer": "Copper,L4,Inr",
+      "file": "Butterfly-MB05-In3_Cu.gbr",
+      "via_flashes_checked": 237,
+      "has_fills": true
+    },
+    {
+      "layer": "Copper,L5,Inr",
+      "file": "Butterfly-MB05-In4_Cu.gbr",
+      "via_flashes_checked": 237,
+      "has_fills": true
+    },
+    {
+      "layer": "Copper,L6,Bot",
+      "file": "Butterfly-MB05-B_Cu.gbr",
+      "via_flashes_checked": 237,
+      "has_fills": true
+    }
+  ],
+  "matched_top_pad_instances_and_nets": 462,
+  "with_top_mask_openings": 462,
+  "usb_shield_plated_slot_centers_widths_overall_lengths_mm": [
+    [
+      109.68,
+      -153.4,
+      0.6,
+      1.4
+    ],
+    [
+      109.68,
+      -149.22,
+      0.6,
+      1.7
+    ],
+    [
+      118.32,
+      -153.4,
+      0.6,
+      1.4
+    ],
+    [
+      118.32,
+      -149.22,
+      0.6,
+      1.7
+    ]
+  ],
+  "usb_nonplated_locator_centers_diameters_mm": [
+    [
+      111.11,
+      -149.72,
+      0.65
+    ],
+    [
+      116.89,
+      -149.72,
+      0.65
+    ]
+  ],
+  "via_count": 237,
+  "via_OD_ID_counts": {
+    "0.55/0.30": 197,
+    "0.65/0.30": 40
+  },
+  "minimum_nominal_via_annular_ring_mm": 0.125,
+  "min_via_hole_to_hole_mm": 0.401931,
+  "max_via_drill_coordinate_roundoff_mm": 0.0007071,
+  "file_sha256": {
+    "Butterfly-MB05-B_Cu.gbr": "ac8a0f1a0decc4a34515310c11207004014dcc7e453d015e35922593816283f5",
+    "Butterfly-MB05-B_Mask.gbr": "10d41308b9062627b65159d6605350d1d461bb3debdc658d1d8497c64e5cfe1b",
+    "Butterfly-MB05-B_Silkscreen.gbr": "03edadc08c9c59b1f1057e3a41dcca64e50743168f9e0542761477ac4b452e25",
+    "Butterfly-MB05-Edge_Cuts.gbr": "b60d7a2f1489e976afac256c1c99d1b94e378e06dca936dc79f8df6baa9c7708",
+    "Butterfly-MB05-F_Cu.gbr": "2052b9b248d920ab9468865eabdc3eb1355276c13a3259e301cac352471e221b",
+    "Butterfly-MB05-F_Mask.gbr": "5dcf9f7db21b5987470995f0b24199b766b933703daacaf3e5750a6cf27ba382",
+    "Butterfly-MB05-F_Silkscreen.gbr": "ae6ddb3cfecb219af1d39fbde75386ba1d07b351a1a44cdc56584db7cf141e62",
+    "Butterfly-MB05-In1_Cu.gbr": "ea793cdfc563576e407889925490a9191d1e9848f933006ec22c6592fa548105",
+    "Butterfly-MB05-In2_Cu.gbr": "28b0c38a68897be83cdd3c75e4a68240d5d42db03705c4bd0c5af0ef26aed30d",
+    "Butterfly-MB05-In3_Cu.gbr": "de6f20ee8a6468dfb1b16e28958621209646644b2a79b887c6ba0a9d3c0e0488",
+    "Butterfly-MB05-In4_Cu.gbr": "4a39529e28d21279f77562bc281678cd2f33a5d5faf77fd4fbb6e5743fc6abc2",
+    "Butterfly-MB05-NPTH.drl": "12a9789a11a91ace357e7f826136f6c87ccf8921bdcf51cc0f1b5e55bd0bdfe4",
+    "Butterfly-MB05-PTH.drl": "7b4223dd119466eeb25df0edf2c784337447ad30b4c6ee70ad2404261ca25940",
+    "Butterfly-MB05-job.gbrjob": "e819d03302b508ce4a65c56d4a317f6b4210f95976b63bc64c69f9f91e92f42f"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source_board_sha256": "707fa0be8cf0299ff4b33e00a5759e5d7a76ea44f82c6338c2c00e0df250adb1",
+  "baseline_native_sha256": "d4668e22c56f06ad518de47b8f58fe9cd4dbc7b492b5b26d09716f9208e2d560",
+  "native_sha256": "4c0df4151a266d41f9257835d504340d8e0f7a015781c68bcd51edc5c299e2a9",
+  "copper": {
+    "LINE": {
+      "old": 1445,
+      "final": 1445,
+      "changed": 5,
+      "added": 0,
+      "removed": 0
+    },
+    "VIA": {
+      "old": 237,
+      "final": 237,
+      "changed": 196,
+      "added": 0,
+      "removed": 0
+    }
+  },
+  "via_sizes_mm": {
+    "0.55/0.3": 197,
+    "0.65/0.3": 40
+  },
+  "footprint_families_changed": 4,
+  "library_pads_changed": 34,
+  "r1_v4_eco_sha256": "6813af81f7430a9154ef967f6a70a6cb0ecfc8b12dfbbe2350243adaf7daec23",
+  "instances_value_and_channel": 147,
+  "layout_layers": 6,
+  "r49_ohm": 105000,
+  "signals": "Inherit R1 map; connected netlist checked independently in companion report."
+}

@@ -1,10 +1,10 @@
 # MB0.5 蝴蝶电路板 · 看图与验证
 
-**双 KST A06 请使用 2026-12-06 的 A06-R1 六层台架修订版。** 最新整板将 R49 调整为 105 kΩ，原始 MB0.5 资料保留下方供对照。[修订说明和完整 BOM](a06-r1/README.md) · [嘉立创整板工程](a06-r1/Butterfly-MB05-PCB-Bench-A06-R1.epro2)
+**双 KST A06 的当前六层台架整板为 A06-R2。** 该版沿用 R49 的 105 kΩ 门限修订，并修正实物板的过孔、焊盘、局部走线和原理图与 PCB 的元件对应关系。[工程与裸板打样文件](a06-r2/README.md) · [嘉立创六层工程](a06-r2/Butterfly-MB05-PCB-Bench-A06-R2.epro2) · [完整 BOM](a06-r1/bom.csv)
 
 赵栩晗 · 2026-12-03。优先查看 **70 × 56 mm、六层台架版**，用于检查控制、充电及双舵机接口。它不是机载飞行板，未打样、未接电池、未做射频或真机测试。
 
-**当前六层嘉立创工程暂停打样。** 在嘉立创 EDA 专业版 3.2.186 的 PCB 界面，原版导入后默认规则首检共 290 项；修正圆角后，新工程实测 229 项，仍未达到制造放行条件。KiCad 对同一六层源板按工程规则复查为 0 违规、0 未连。请从[本次复测](../../verification/2026-12-03-system/README.md)查看两个工具各自检查了什么。
+**A06-R2 已通过裸板打样前的设计检查。** 嘉立创专业版 4.1.126 在原板和修订板重铺后按相同默认规则检查，229 项降至 0 项。原始 3.2.186 的 290 项首检记录保留作历史对照。贴片装配、带载上电和飞行分别需要后续验证。[软件实测、生产铜图和 PDF](../../verification/2026-12-06-pcb-drc/README.md) · [早期检查记录](../../verification/2026-12-03-system/README.md)
 
 第一次看这块板，先看[中文实位导览图](guide/board-guide.png)或[逐件说明 PDF](guide/主板逐件说明与扩展.pdf)。[147 个器件](guide/components.md)和[86 条电气网络](guide/nets.md)分别列出用途，可在[器件坐标表](guide/components.csv)和[网络引脚表](guide/nets.csv)查找焊接位置与连接关系。[扩展接线](extensions/README.md)说明如何接手机状态显示、红外试动，以及[怎样放置电池](extensions/battery/README.md)。
 
@@ -14,7 +14,7 @@
 
 | 想看什么 | 文件与证据 |
 |---|---|
-| 在自己的嘉立创 EDA 里看布线 | 开始页选择**导入专业版**，选[A06-R1 六层工程](a06-r1/Butterfly-MB05-PCB-Bench-A06-R1.epro2)，选新建工程，展开工程树、双击 PCB。打开原理图可查看 8 张电路页。不要选第一轮仅含原理图的 review 包。 |
+| 在自己的嘉立创 EDA 里看布线 | 开始页选择**导入专业版**，选[A06-R2 六层工程](a06-r2/Butterfly-MB05-PCB-Bench-A06-R2.epro2)，选新建工程，展开工程树、双击 PCB。打开原理图可查看 8 张电路页。不要选第一轮仅含原理图的 review 包。 |
 | 阅读全部图纸 | [旧版九页原理图 PDF，R49 为 127 kΩ](kicad/MB05-schematic.pdf) · [A06-R1 整板 BOM](a06-r1/bom.csv) · [电源设计与上电步骤](power-review.md) |
 | 检查是否连对 | [嘉立创初查](review/first-native-drc.txt)有 147 个缺失封装；修正后[软件原生报告](review/corrected-native-sch-drc.txt)为 0 致命、0 错误、0 警告，有一条 J11 无编号焊盘信息。USB 封装含无电气引脚的定位孔；[原生导出网表](review/lceda-export.tel)与定义逐点对比 [86 个网络、437 个已接端点完全匹配](review/app-netlist-check.json)，另有 22 个明确 NC。 |
 | 检查是否布通 | [六层 KiCad 完整 ZIP](kicad/Butterfly-MB05-Bench-KiCad.zip) 在独立目录打开，通过 [ERC、原理图与板一致性、PCB DRC](kicad/native-report-bench.json)；[实际铜层检查](layout-bench/native-drc.json)在已启用规则下 0 违规、0 未连。文件内列出默认未启用规则。[嘉立创转换说明与限制](native/README.md)独立列出。 |
