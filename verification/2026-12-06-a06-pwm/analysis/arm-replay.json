@@ -1,0 +1,22 @@
+{
+  "image_sha256": "9f732df1a561d8e12fd0576b15dd8fac10724a16b903a8e817a93a78edbdb91f",
+  "engine": "Unicorn ARM Thumb; actual bench binary; fixture supplies CRSF, millisecond ticks, GPIO rail-good and latch feedback. Timer registers only; no CPU reset caused by analog voltage is emulated.",
+  "before": {
+    "ticks": 49,
+    "first_permit_or_timer_loss_ms": 23,
+    "all_ticks_enabled": false,
+    "timer_compare_us_range": [
+      0,
+      1524
+    ]
+  },
+  "after": {
+    "ticks": 49,
+    "first_permit_or_timer_loss_ms": null,
+    "all_ticks_enabled": true,
+    "timer_compare_us_range": [
+      1516,
+      1524
+    ]
+  }
+}

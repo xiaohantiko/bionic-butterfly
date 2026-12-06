@@ -1,5 +1,7 @@
 # MB0.5 蝴蝶电路板 · 看图与验证
 
+**双 KST A06 请使用 2026-12-06 的 A06-R1 六层台架修订版。** 最新整板将 R49 调整为 105 kΩ，原始 MB0.5 资料保留下方供对照。[修订说明和完整 BOM](a06-r1/README.md) · [嘉立创整板工程](a06-r1/Butterfly-MB05-PCB-Bench-A06-R1.epro2)
+
 赵栩晗 · 2026-12-03。优先查看 **70 × 56 mm、六层台架版**，用于检查控制、充电及双舵机接口。它不是机载飞行板，未打样、未接电池、未做射频或真机测试。
 
 **当前六层嘉立创工程暂停打样。** 在嘉立创 EDA 专业版 3.2.186 的 PCB 界面，原版导入后默认规则首检共 290 项；修正圆角后，新工程实测 229 项，仍未达到制造放行条件。KiCad 对同一六层源板按工程规则复查为 0 违规、0 未连。请从[本次复测](../../verification/2026-12-03-system/README.md)查看两个工具各自检查了什么。
@@ -12,8 +14,8 @@
 
 | 想看什么 | 文件与证据 |
 |---|---|
-| 在自己的嘉立创 EDA 里看布线 | 开始页选择**导入专业版**，选[六层主工程](native/Butterfly-MB05-PCB-Bench.epro2)，选新建工程，展开工程树、双击 PCB。打开原理图可查看 8 张电路页。不要选第一轮仅含原理图的 review 包。 |
-| 阅读全部图纸 | [九页原理图 PDF，含总览](kicad/MB05-schematic.pdf) · [整板 BOM](power-bom.csv) · [电源设计与上电步骤](power-review.md) |
+| 在自己的嘉立创 EDA 里看布线 | 开始页选择**导入专业版**，选[A06-R1 六层工程](a06-r1/Butterfly-MB05-PCB-Bench-A06-R1.epro2)，选新建工程，展开工程树、双击 PCB。打开原理图可查看 8 张电路页。不要选第一轮仅含原理图的 review 包。 |
+| 阅读全部图纸 | [旧版九页原理图 PDF，R49 为 127 kΩ](kicad/MB05-schematic.pdf) · [A06-R1 整板 BOM](a06-r1/bom.csv) · [电源设计与上电步骤](power-review.md) |
 | 检查是否连对 | [嘉立创初查](review/first-native-drc.txt)有 147 个缺失封装；修正后[软件原生报告](review/corrected-native-sch-drc.txt)为 0 致命、0 错误、0 警告，有一条 J11 无编号焊盘信息。USB 封装含无电气引脚的定位孔；[原生导出网表](review/lceda-export.tel)与定义逐点对比 [86 个网络、437 个已接端点完全匹配](review/app-netlist-check.json)，另有 22 个明确 NC。 |
 | 检查是否布通 | [六层 KiCad 完整 ZIP](kicad/Butterfly-MB05-Bench-KiCad.zip) 在独立目录打开，通过 [ERC、原理图与板一致性、PCB DRC](kicad/native-report-bench.json)；[实际铜层检查](layout-bench/native-drc.json)在已启用规则下 0 违规、0 未连。文件内列出默认未启用规则。[嘉立创转换说明与限制](native/README.md)独立列出。 |
 | 测试逻辑和电源 | [编译出的 ARM 指令回放](control/README.md)涵盖七种用例；[ngspice 独立负载测试](analog/README.md)覆盖三种供电条件；[升压开关与充电边界](power-checks.json)以及[首板示波器检查](power-review.md)另列。 |

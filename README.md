@@ -4,11 +4,13 @@
 
 **当前停止投板与试飞。** 嘉立创 EDA 专业版复测六层台架板，修正焊盘圆角后，默认规则报告从 290 项降到 229 项。其中 196 项是过孔尺寸，32 项是同封装焊盘间距，1 项是图板信息同步提示。用已发布的主控程序驱动四翼模型时，平均竖直力只有 35 g 预算重力的 44.4%。[整项目复测报告与原始数据](verification/2026-12-03-system/README.md) · [下载复测报告 PDF](verification/2026-12-03-system/report.pdf)
 
-**嘉立创 EDA 4.1.126 请打开 MB05-MCU-PWM-Run。** 这一版修复了仿真图页的信号源与接地回路，并设置双舵机从已解锁状态启动。[下载修订工程及查看两页桌面复测](verification/2026-12-06-erc4/README.md) · [波形与操作指引 PDF](verification/2026-12-06-erc4/gui-waveforms.pdf)
+**双舵机同时启动的最新仿真工程是 MB05-PWM-R49-105K。** 换用 105 kΩ 的 R49 后，同一低电工况下主控电源最低 3.2948 V，模拟复位脚保持高电平，左右各三帧完整输出。更深欠压仍会锁断。[修改前后波形 PDF](verification/2026-12-06-a06-pwm/comparison.pdf) · [原始数据及嘉立创复现](verification/2026-12-06-a06-pwm/README.md) · [A06-R1 六层整板与完整 BOM](hardware/mb05/a06-r1/README.md)
 
-低电量下两只舵机按每只 1 A 同时启动，嘉立创本地引擎算得主控电源最低 3.295 V，模型未触发欠压复位。两路舵机控制脉冲被截短，下一帧未输出。[查看电源、复位和脉冲波形及 PDF](verification/2026-12-05-low-battery-control/README.md)
+**127 kΩ 对照工程为 MB05-MCU-PWM-Run。** 这一版修复了仿真图页的信号源与接地回路，并设置双舵机从已解锁状态启动。[下载修订工程及查看两页桌面复测](verification/2026-12-06-erc4/README.md) · [波形与操作指引 PDF](verification/2026-12-06-erc4/gui-waveforms.pdf)
 
-两只舵机同时取电、按每只 1 A 建模时，标称供电工况降到 6.460 V，低电高阻工况降到 5.160 V，跌破主板 5.48 V 门限。[双舵机动作的电源波形与原始数据](verification/2026-12-04-dual-servo/README.md)
+原版低电量下两只舵机按每只 1 A 同时启动，嘉立创本地引擎算得主控电源最低 3.295 V，模型未触发欠压复位。两路舵机控制脉冲被截短，下一帧未输出。[查看电源、复位和脉冲波形及 PDF](verification/2026-12-05-low-battery-control/README.md)
+
+旧版的双舵机单独负载模型中，按每只 1 A 建模时，标称供电工况降到 6.460 V，低电高阻工况降到 5.160 V，跌破主板 5.48 V 门限。[双舵机动作的电源波形与原始数据](verification/2026-12-04-dual-servo/README.md)
 
 [嘉立创专业版测试操作指南（PDF）](verification/2026-12-03-system/howto/嘉立创EDA主板测试操作指南.pdf) · [查看操作步骤和核对值](verification/2026-12-03-system/howto/README.md)
 
@@ -23,7 +25,7 @@
 | 想了解什么 | 从这里看 |
 |---|---|
 | 板上每个零件、每条线做什么 | [147 个器件逐号说明](hardware/mb05/guide/components.md) · [86 条电气网络与对应针脚](hardware/mb05/guide/nets.md) |
-| 如何看板和电路 | [主板说明与规则检查](hardware/mb05/README.md) · [嘉立创专业版六层台架工程](hardware/mb05/native/Butterfly-MB05-PCB-Bench.epro2) · [完整原理图 PDF](hardware/mb05/kicad/MB05-schematic.pdf) |
+| 如何看板和电路 | [主板说明与规则检查](hardware/mb05/README.md) · [当前 A06-R1 六层台架工程](hardware/mb05/a06-r1/Butterfly-MB05-PCB-Bench-A06-R1.epro2) · [127 kΩ 原版原理图 PDF](hardware/mb05/kicad/MB05-schematic.pdf) |
 | 蓝牙、Wi-Fi、红外怎样接 | [使用模式与接线](hardware/mb05/extensions/README.md) · [手机状态与扩展原理图](hardware/mb05/extensions/comms/README.md) · [红外舵机试动及 11 项测试](hardware/mb05/extensions/ir-motion/README.md) |
 | 电池装在哪里 | [J1 正极、温感、负极以及板外托盘](hardware/mb05/extensions/battery/README.md) · [Type-C 充电与首板上电步骤](hardware/mb05/power-review.md) |
 | 板的信号和动作验证到了哪一步 | [主控指令回放](hardware/mb05/control/README.md) · [串口遥测样本](hardware/mb05/extensions/telemetry/results.json) · [红外动作数据](hardware/mb05/extensions/ir-motion/result.json) · [飞行与驱动验证 PDF](hardware/mb05/飞行验证.pdf) |
@@ -34,6 +36,8 @@
 ## 更新记录
 
 ### 2026-12-06
+
+- 修正双 KST A06 同时启动时的欠压误触发。两张嘉立创图页复测，加入电压、左右插座和固件许可的前后对照。[A06-R1 验证数据和工程](verification/2026-12-06-a06-pwm/README.md)
 
 - 修复低电双舵机仿真在专业版 4.1.126 中的两项致命错误，补充初始工作点设置和波形读数。[修订工程与复测记录](verification/2026-12-06-erc4/README.md)
 

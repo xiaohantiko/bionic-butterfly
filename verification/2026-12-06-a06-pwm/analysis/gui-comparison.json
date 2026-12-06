@@ -1,0 +1,301 @@
+{
+  "method": "1.65 V interpolated pulse edges; +/-2 us edge/width tolerance. High/low platform samples exclude 5 us switching margins; up to 1 microvolt of numerical zero error is accepted on the low plateau. No extrapolation to real MCU execution.",
+  "before": {
+    "samples_per_trace": 9782,
+    "duration_ms": 48.0,
+    "rails": {
+      "act_v": {
+        "pre_V": 6.260364900508738,
+        "event_min_V": 4.81727701671371,
+        "drop_V": 1.4430878837950276,
+        "record_min_V": 4.81727701671371
+      },
+      "rail5": {
+        "pre_V": 4.979880056014632,
+        "event_min_V": 4.881231841448023,
+        "drop_V": 0.09864821456660877,
+        "record_min_V": 4.881231841448023
+      },
+      "rail3": {
+        "pre_V": 3.2957988565749976,
+        "event_min_V": 3.2948123875826685,
+        "drop_V": 0.0009864689923291259,
+        "record_min_V": 3.2948123875826685
+      },
+      "nrst": {
+        "pre_V": 3.2957987906592443,
+        "event_min_V": 3.294812458778083,
+        "drop_V": 0.000986331881161373,
+        "record_min_V": 3.294812458778083
+      },
+      "bat_raw": {
+        "pre_V": 6.269970384042208,
+        "event_min_V": 5.057281236228073,
+        "drop_V": 1.2126891478141344,
+        "record_min_V": 5.057281236228073
+      }
+    },
+    "minimum_gate_V": 0.0,
+    "minimum_rail_ok_V": 0.0,
+    "bor_asserted": false,
+    "nrst_asserted": false,
+    "channels": {
+      "left": {
+        "commands": 3,
+        "outputs": 2,
+        "valid_all": false,
+        "frames": [
+          {
+            "start_ms": 1.0005000000000006,
+            "input_width_us": 1500.9999999999989,
+            "present": true,
+            "rise_ms": 1.0004154382230874,
+            "fall_ms": 2.5016765988691723,
+            "width_us": 1501.2611606460848,
+            "width_error_us": 0.2611606460859416,
+            "rise_error_us": -0.08456177691320427,
+            "high_min_V": 4.478100790927392,
+            "high_max_V": 4.4788904844195425,
+            "min_supply_minus_high_V": 1.7814744160899236,
+            "low_min_V": -1.3994795100282241e-09,
+            "low_max_V": 1.4540046857170436e-09
+          },
+          {
+            "start_ms": 21.000500000000002,
+            "input_width_us": 1500.9999999999989,
+            "present": true,
+            "rise_ms": 21.000416143520095,
+            "fall_ms": 22.1197430029661,
+            "width_us": 1119.3268594460044,
+            "width_error_us": -381.6731405539946,
+            "rise_error_us": -0.08385647990577505,
+            "high_min_V": 2.715548017371762,
+            "high_max_V": 4.478779567999784,
+            "min_supply_minus_high_V": 0.6942820615870771,
+            "low_min_V": -5.95352683e-315,
+            "low_max_V": 2.750798950409892e-07
+          },
+          {
+            "start_ms": 41.0005,
+            "input_width_us": 1501.0000000000023,
+            "present": false,
+            "low_min_V": 8.45995845522021e-251,
+            "low_max_V": 2.730984223215703e-07
+          }
+        ]
+      },
+      "right": {
+        "commands": 3,
+        "outputs": 2,
+        "valid_all": false,
+        "frames": [
+          {
+            "start_ms": 1.0005000000000006,
+            "input_width_us": 1540.9999999999989,
+            "present": true,
+            "rise_ms": 1.0004154382230874,
+            "fall_ms": 2.541676598869116,
+            "width_us": 1541.2611606460284,
+            "width_error_us": 0.261160646029563,
+            "rise_error_us": -0.08456177691320427,
+            "high_min_V": 4.478100790927392,
+            "high_max_V": 4.4788904844195425,
+            "min_supply_minus_high_V": 1.7814744160899236,
+            "low_min_V": -1.399479464079315e-09,
+            "low_max_V": 1.4540046379779174e-09
+          },
+          {
+            "start_ms": 21.000500000000002,
+            "input_width_us": 1541.0000000000007,
+            "present": true,
+            "rise_ms": 21.000416143520095,
+            "fall_ms": 22.1197430029661,
+            "width_us": 1119.3268594460044,
+            "width_error_us": -421.6731405539964,
+            "rise_error_us": -0.08385647990577505,
+            "high_min_V": 2.715548017371762,
+            "high_max_V": 4.478779567999784,
+            "min_supply_minus_high_V": 0.6942820615870771,
+            "low_min_V": 3.50639904e-314,
+            "low_max_V": 2.7309842232173125e-07
+          },
+          {
+            "start_ms": 41.0005,
+            "input_width_us": 1541.0000000000007,
+            "present": false,
+            "low_min_V": 4.932516380242837e-249,
+            "low_max_V": 2.7309842232155475e-07
+          }
+        ]
+      }
+    },
+    "gui_page_agreement": "All 12 voltage vectors and times identical across both pages.",
+    "csv_sha256": {
+      "power": "0ca53fc24dbb11d6333945f8e0f6bfc2c5ef70a6578a6486cc744ba2adc1170f",
+      "pwm": "8a887a3b8bd16db1e8b3c137b12597bbc2fd468dab7e195f5dd764b71654ce0a"
+    }
+  },
+  "after": {
+    "samples_per_trace": 9833,
+    "duration_ms": 48.0,
+    "rails": {
+      "act_v": {
+        "pre_V": 6.2603583593930425,
+        "event_min_V": 4.817272183328112,
+        "drop_V": 1.4430861760649307,
+        "record_min_V": 4.817272183328112
+      },
+      "rail5": {
+        "pre_V": 4.979880056014632,
+        "event_min_V": 4.881227815274371,
+        "drop_V": 0.09865224074026102,
+        "record_min_V": 4.881227815274371
+      },
+      "rail3": {
+        "pre_V": 3.2957988565749976,
+        "event_min_V": 3.294812347321601,
+        "drop_V": 0.0009865092533964948,
+        "record_min_V": 3.294812347321601
+      },
+      "nrst": {
+        "pre_V": 3.2957987906592443,
+        "event_min_V": 3.2948124185316794,
+        "drop_V": 0.0009863721275649162,
+        "record_min_V": 3.2948124185316794
+      },
+      "bat_raw": {
+        "pre_V": 6.269964891943066,
+        "event_min_V": 5.057277210048567,
+        "drop_V": 1.212687681894499,
+        "record_min_V": 5.057277210048567
+      }
+    },
+    "minimum_gate_V": 3.294812347318306,
+    "minimum_rail_ok_V": 3.294812347318306,
+    "bor_asserted": false,
+    "nrst_asserted": false,
+    "channels": {
+      "left": {
+        "commands": 3,
+        "outputs": 3,
+        "valid_all": true,
+        "frames": [
+          {
+            "start_ms": 1.0005000000000006,
+            "input_width_us": 1500.9999999999989,
+            "present": true,
+            "rise_ms": 1.0004154382230874,
+            "fall_ms": 2.5016765988691723,
+            "width_us": 1501.2611606460848,
+            "width_error_us": 0.2611606460859416,
+            "rise_error_us": -0.08456177691320427,
+            "high_min_V": 4.478100790927392,
+            "high_max_V": 4.4788904844195425,
+            "min_supply_minus_high_V": 1.7814678749742034,
+            "low_min_V": -1.3994795100282241e-09,
+            "low_max_V": 1.4540046857170436e-09
+          },
+          {
+            "start_ms": 21.000500000000002,
+            "input_width_us": 1500.9999999999989,
+            "present": true,
+            "rise_ms": 21.000416143520095,
+            "fall_ms": 22.501676598869114,
+            "width_us": 1501.2604553490196,
+            "width_error_us": 0.2604553490208328,
+            "rise_error_us": -0.08385647990577505,
+            "high_min_V": 4.478237161487354,
+            "high_max_V": 4.478779567999784,
+            "min_supply_minus_high_V": 0.33911158058794294,
+            "low_min_V": -1.3994794638582205e-09,
+            "low_max_V": 1.4540046377482085e-09
+          },
+          {
+            "start_ms": 41.0005,
+            "input_width_us": 1501.0000000000023,
+            "present": true,
+            "rise_ms": 41.00041579444041,
+            "fall_ms": 42.501676598869196,
+            "width_us": 1501.2608044287847,
+            "width_error_us": 0.26080442878245735,
+            "rise_error_us": -0.08420555959454123,
+            "high_min_V": 4.477956471379418,
+            "high_max_V": 4.479029391984472,
+            "min_supply_minus_high_V": 1.7813289674054946,
+            "low_min_V": -1.3994795265698751e-09,
+            "low_max_V": 1.4540047029031744e-09
+          }
+        ]
+      },
+      "right": {
+        "commands": 3,
+        "outputs": 3,
+        "valid_all": true,
+        "frames": [
+          {
+            "start_ms": 1.0005000000000006,
+            "input_width_us": 1540.9999999999989,
+            "present": true,
+            "rise_ms": 1.0004154382230874,
+            "fall_ms": 2.541676598869116,
+            "width_us": 1541.2611606460284,
+            "width_error_us": 0.261160646029563,
+            "rise_error_us": -0.08456177691320427,
+            "high_min_V": 4.478100790927392,
+            "high_max_V": 4.4788904844195425,
+            "min_supply_minus_high_V": 1.7814678749742034,
+            "low_min_V": -1.399479464079315e-09,
+            "low_max_V": 1.4540046379779174e-09
+          },
+          {
+            "start_ms": 21.000500000000002,
+            "input_width_us": 1541.0000000000007,
+            "present": true,
+            "rise_ms": 21.000416143520095,
+            "fall_ms": 22.541676598869117,
+            "width_us": 1541.2604553490216,
+            "width_error_us": 0.2604553490208328,
+            "rise_error_us": -0.08385647990577505,
+            "high_min_V": 4.478237161487354,
+            "high_max_V": 4.478779567999784,
+            "min_supply_minus_high_V": 0.338949343295771,
+            "low_min_V": -1.3994794640091874e-09,
+            "low_max_V": 1.454004637905057e-09
+          },
+          {
+            "start_ms": 41.0005,
+            "input_width_us": 1541.0000000000007,
+            "present": true,
+            "rise_ms": 41.00041579444041,
+            "fall_ms": 42.54167659886912,
+            "width_us": 1541.260804428707,
+            "width_error_us": 0.2608044287061295,
+            "rise_error_us": -0.08420555959454123,
+            "high_min_V": 4.477956471379418,
+            "high_max_V": 4.479029391984472,
+            "min_supply_minus_high_V": 1.7813289674054946,
+            "low_min_V": -1.3994794641213373e-09,
+            "low_max_V": 1.4540046380215768e-09
+          }
+        ]
+      }
+    },
+    "gui_page_agreement": "All 12 voltage vectors and times identical across both pages.",
+    "csv_sha256": {
+      "power": "ea16da39aaa14bbd3f44325d7c87fc7f0966b19cd87b498a588e2c1f1e776a0f",
+      "pwm": "10b741695c03a68a240e2246bf5bd06d4e412bc1378af6dbadf1a292053ba13a"
+    }
+  },
+  "netlist_comparison": {
+    "power": {
+      "old_sha256": "448a877e90a98c1f6983caeef3487d8e5dcbbc54dfbe0eadcd901accf0a9ac42",
+      "new_sha256": "66ecc4dc4f36800ca242139e1ffad5707a16d8a7880bb8db2a0243e0801d6507",
+      "verified": "Exactly one electrical change: R49 127k to 105k, plus subcircuit identifier."
+    },
+    "pwm": {
+      "old_sha256": "1a0b99fbe2743d353c2d7391f280a0a2e8bb689e7a4c01e822f2f7e85d79eda2",
+      "new_sha256": "88d6b8a3e86cc25aa3922206e5284baae8e5700e5dc5f0a2a0a5805cab18893a",
+      "verified": "Exactly one electrical change: R49 127k to 105k, plus subcircuit identifier."
+    }
+  }
+}

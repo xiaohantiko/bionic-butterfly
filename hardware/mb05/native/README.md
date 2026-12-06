@@ -1,12 +1,14 @@
 # 嘉立创 EDA 专业版：原理图、封装和 PCB 对应工程
 
+**双 KST A06 的当前整板为 A06-R1。** 下载并导入[修订版六层 EDA 工程](../a06-r1/Butterfly-MB05-PCB-Bench-A06-R1.epro2)，或查看[完整 BOM 和门限计算](../a06-r1/README.md)。本目录保留原台架数据供对照。
+
 赵栩晗 · 2026-12-03。本目录从 [MB0.5 主电路](../power-review.md)与实际 KiCad PCB 的焊盘、放置、走线和过孔生成独立 EDA 工程。**用于审图，不用这两个文件直接制板**。
 
 在专业版 3.2.186 中新建独立工程，实际导入上版六层文件并执行 PCB DRC。默认规则首检报告 290 项，分为过孔尺寸 196 项、焊盘至走线或过孔的间距 61 项、同封装焊盘间距 32 项及图板网表差异 1 项。修正圆角编码后的两个对照样例恢复源板几何；重新导入六层包，默认规则 DRC 降至 229 项。61 项焊盘至走线或过孔的间距报警全部消失。余下 1 条图板提示的更新预览列出属性与规则动作，437 个已接端点核对一致。[本次完整复测与原生检查记录](../../../verification/2026-12-03-system/README.md)
 
 | 文件 | 用途 | 原始 PCB 的检验 |
 |---|---|---|
-| [Butterfly-MB05-PCB-Bench.epro2](Butterfly-MB05-PCB-Bench.epro2) | 六层、70 × 56 mm 的台架电路；首选这个查看原理图与布线 | [KiCad 原始台架工程](../layout-bench/placement.kicad_pcb) · [原始台架 DRC](../layout-bench/native-drc.json) |
+| [Butterfly-MB05-PCB-Bench.epro2](Butterfly-MB05-PCB-Bench.epro2) | 六层、70 × 56 mm 的台架电路；R49 为 127 kΩ 的基线 | [KiCad 原始台架工程](../layout-bench/placement.kicad_pcb) · [原始台架 DRC](../layout-bench/native-drc.json) |
 | [Butterfly-MB05-PCB.epro2](Butterfly-MB05-PCB.epro2) | 四层、42 × 36 mm 的早期机载布局；仍有未通网络与间距错误 | [KiCad 原始机载工程](../layout/placement.kicad_pcb) · [原始机载 DRC](../layout/native-drc.json) |
 
 两个包均含 31 个封装文档，而非以封装名作为注释。器件和原理图实例都指向真实封装；设备的通用位号采用前缀加问号，原理图及 PCB 实例使用 U1、C1 等实际位号。以压缩内的记录重新解析，逐一核对了 147 个器件、459 个逻辑脚、462 个编号焊盘实例和 86 条命名网络。数量差来自 Type-C 壳体的四个同编号焊脚。查阅[台架转换读回](Butterfly-MB05-PCB-Bench-readback.json)与[早期机载转换读回](Butterfly-MB05-PCB-readback.json)中的源 PCB 哈希；成功读回不等于原生 ERC 或 DRC 通过。

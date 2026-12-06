@@ -1,0 +1,34 @@
+{
+  "baseline_native_sha256": "e98bfa0810080fb05d0c9281e8639353ae5c5ba5d5e3539485047feea646beec",
+  "native_sha256": "d4668e22c56f06ad518de47b8f58fe9cd4dbc7b492b5b26d09716f9208e2d560",
+  "kicad_zip_sha256": "3eb617e2b9acfb9965901d1574c68e1cca77ec12c66603bf90a254803dec0412",
+  "native_schematics": 8,
+  "parts": 147,
+  "R49_schematic_and_pcb_instance_and_bom": "105k 0.1%",
+  "R49_mpn": "YAGEO RT0603BRD07105KL",
+  "R49_pad_nets": {
+    "1": "ACT_V",
+    "2": "ACT_MON"
+  },
+  "same_footprint_definitions": 31,
+  "unchanged_pcb_records": {
+    "LAYER": 23,
+    "LINE": 1445,
+    "NET": 87,
+    "PAD_NET": 462,
+    "POLY": 1,
+    "POUR": 6,
+    "VIA": 237
+  },
+  "check": "Archive readback; no new board fabrication DRC or physical measurement.",
+  "falling_trip_V_typical": 4.53675,
+  "rising_trip_V_typical": 4.6,
+  "falling_trip_V_sensitivity": [
+    4.439759,
+    4.611036
+  ],
+  "rising_trip_V_sensitivity": [
+    4.54307,
+    4.65712
+  ]
+}
