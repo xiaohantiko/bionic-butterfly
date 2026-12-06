@@ -6,23 +6,32 @@
 
 工程共有 147 个位号。J1、J2、J3、J4、J5、J7、J8 是供板外线缆的裸焊盘，JP1、JP2 是服务或板外开关焊盘，TP1–TP5、TP41、TP42、TP60 是测试点。这 17 处保留铜和阻焊开窗，贴片数量为零；USB-C 插座 J11 计入 130 件。
 
-## 首批备料
+## 五块板的备料结论
 
-以下按 5 片计算净用量。投料总数由贴片厂按盘装、剪带、上机损耗及备损规则确定。2026-12-06 核对了 67 种型号的嘉立创国际站公开 SMT 料库库存字段，另读取到 59 种型号在立创商城的国内立即可发字段。采购审计表的空白项表示当次未取得该字段。两个数字来自不同库存池。可分配给成都收件的国内生产订单的数量、报价和交期以国内匹配页及工厂备料确认为准。[嘉立创标准贴片服务](https://www.jlc.com/portal/q7i53182.html)
+每板下列五种各贴 1 颗。2026-12-06 在嘉立创**大陆 SMT 元器件库**读取了对应商品行的含税小批量参考价与库存。其余 62 种也逐一核对了料号和五板净用量。采购审计长表中旧的国际站或商城库存列保留原渠道口径。国内贴片订单能否投料看自助匹配页的“使用”数量和实际已分配库存。[大陆库存及各料号截图](../../../../verification/2026-12-06-pcba-supply/README.md) · [其余 62 种库存](../../../../verification/2026-12-06-pcba-supply/other-bom-stock.json) · [嘉立创损耗与上机规则](https://www.jlc.com/portal/q7i42767.html)
 
-| 位号 | 确定型号和 C 编号 | 5 板净用量 | 公开 SMT / 商城国内立即可发 | 推荐备料路径 |
-|---|---|---:|---:|---|
-| U3 | TPS62163DSGR · C97534 | 5 | 0 / 0 | 让工厂按原型号代购，或就授权商的编带料确认客供。固定 5 V、8 引脚 WSON。 [TI 订购页](https://www.ti.com/product/TPS62163/part-details/TPS62163DSGR) · [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/TPS62163DSGR/2782704) |
-| U10 | LT3008ITS8#TRMPBF · C579988 | 5 | 0 / 0 | 按 I 温度等级、可调输出、TSOT-23-8 备料。 [ADI](https://www.analog.com/en/products/lt3008.html) · [DigiKey](https://www.digikey.com/en/products/detail/analog-devices-inc/LT3008ITS8-TRMPBF/2002269) |
-| L2 | XFL3012-103MEC · C3911417 | 5 | 0 / 0 | 按原型号向 Coilcraft 或贸泽询价备料。原厂区分 7 英寸与 13 英寸机贴盘，散样和剪带须先确认工厂收料形式。 [Coilcraft 订购页](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xfl/xfl3012/xfl3012-103/) · [贸泽](https://www.mouser.com/ProductDetail/Coilcraft/XFL3012-103MEC) |
-| U21 | LTC4079EDD#PBF · C580833 | 5 | 5 / 0 | 公开 SMT 数仅等于净用量；请工厂同时锁定备损。来料包装和贴片厂是否接受管装或需编带一并确认。 [ADI](https://www.analog.com/en/products/ltc4079.html) · [立创商城](https://www.lcsc.com/product-detail/C580833.html) |
-| Y1 | ECS-80-12-30-JGN-TR · C6548035 | 5 | 7 / 7 | 锁定 8 MHz、CL 12 pF、两焊端 5032 的原型号和所需损耗数。 [立创商城](https://www.lcsc.com/product-detail/C6548035.html) |
+| 位号 | 装配型号 | C 编号 | 大陆公共贴片库存 | 五板净用量＋预计损耗 | 备料操作 |
+|---|---|---|---:|---:|---|
+| U3 | TI TPS62163DSGR | C97534 | 0 | 5＋0 | 保留原型号。TI 官网库存接口返回 2,890，向嘉立创申请代采；客供时使用连续剪带。 |
+| U10 | ADI LT3008ITS8#TRMPBF | C579988 | 0 | 5＋0 | 保留可调、工业温度级、TS8 封装。ADI 对此完整型号显示在售有货，贸泽德国站该型号页面快照列出 285 颗，申请代采。 |
+| L2 | 益嘉源 YSMC0315H-100MB | C41405942 | 2,802 | 5＋2＝7 | BOM 自助匹配该 C 号。10 µH，按新顶层锡膏开口贴装。[工程核对](l2.md) |
+| U21 | ADI LTC4079EDD#PBF | C580833 | 5 | 5＋0＝5 | 申请分配 5 颗。DFN-10 管装，锁料后检查首脚方向。 |
+| Y1 | ECS ECS-80-12-30-JGN-TR | C6548035 | 7 | 5＋0＝5 | 申请分配 5 颗。8 MHz、12 pF、5032 双端晶体，对齐两电极长轴。 |
 
-已核对三个包装备选。TI 的 TPS62163DSGT（C201706）为小盘装，公开库存亦为 0；ADI 的同级可调 LT3008ITS8#TRPBF（C666140）公开 SMT 仅 1 只；Coilcraft 的 XFL3012-103MED 为 13 英寸盘，公开贴片库未查到可分配的同型号备料渠道。[TI 包装表](https://www.ti.com/ods/sysadd/pm/symlink/tps62162_pm.pdf) · [ADI 订货表，第 3 页](https://www.analog.com/media/en/technical-documentation/data-sheets/3008fc.pdf#page=3) · [Coilcraft 包装说明](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xfl/xfl3012/xfl3012-103/)
+**先看 U21 的“使用”一栏。** 若为 5 且订单可分配 5 颗，这批刚好够。Y1 的订单用量不超过 7 且完成分配也够。两者公开详情均未给出本单最小上机数。五板初算为零损耗，公共库存快照不占料。L2 单价 ¥0.882，对应双端扩展库 2 颗损耗。其余 62 种全部超过五块净用量，最少剩 14 颗；投料仍使用系统按各行包装与损耗计算的数量。[大陆库数据与各条件](../../../../verification/2026-12-06-pcba-supply/README.md)
 
-另在大陆嘉立创 SMT 公开选型页直接查到 U3（C97534）的“库存(PCS)”为 0，可购买的共享库存为 0 条。U10、L2、U21 和 Y1 在上表列示的是国际 SMT 和商城快照；大陆 SMT 工单的分配数量仍需在订单内核对。[大陆嘉立创 SMT 的 U3 查询入口](https://www.jlc-smt.com/lcsc/search?q=C97534)
+## U3、U10 的代采与寄料步骤
 
-不足行交由工厂确认指定型号的代购或客供周期、需送数量、可接受的包装和入库编码，再放行贴片。保留五块板的完整电源、保护、充电和晶振电路。
+1. 进入嘉立创大陆下单助手的 SMT **BOM 备料**，传完整 BOM，数量选 5。L2 选择 C41405942，U21、Y1 优先核对可分配数。系统显示 U3 或 U10 缺货时，分别选择代采并填写下表原厂型号、供应商链接。BOM 备料允许在 PCB 下单前进行。[大陆 BOM 备料说明](https://www.jlc.com/portal/server_guide_64583.html) · [代采和代购操作说明](https://www.jlc.com/portal/server_guide_64601.html)
+2. 若走客供，在缺料行申请邮寄，取得该工单的收料编号和所需上机量。两款元件均为 **8 mm 宽编带、4 mm 料穴节距**。每种可按**同一连续带 20 颗**询价，料穴段名义长度约 80 mm，要求保留头尾载带及上膜并标注型号、批次。实际最小邮寄数或接带需求按工单；如它要求更多，按较大数量备货。[TI 载带表](https://www.ti.com/lit/ds/symlink/tps62163.pdf) · [ADI TS8 编带表](https://www.analog.com/media/en/package-pcb-resources/package/tape-reel-rev-o.pdf) · [嘉立创寄料答疑](https://www.jlc.com/portal/server_guide_40825.html)
+3. 确认实物入库和工单分配，再核对 67 个型号、130 个单板位号。U3、U10 共需 10 个装机件，20 颗/型号是客供连续剪带的询价量。厂家交货期、剪带库存、跨境配送及最终报价以回单为准。[嘉立创寄料流程](https://www.jlc.com/portal/q7i38461.html)
+
+| 原型号 | 可交给嘉立创的料源 | 核对结论 |
+|---|---|---|
+| TPS62163DSGR | [TI 具体型号及购买入口](https://www.ti.com/product/TPS62163/part-details/TPS62163DSGR) · [TI 官方库存查询](https://www.ti.com/storeservices/cart/opninventory?opn=TPS62163DSGR&site=CN&locale=zh-CN) | 原厂库存读数 2,890。TI 固定 5 V / 1 A，2 × 2 mm WSON；DSGT 是另一整盘数量，国内 C201706 同样为零，本次 BOM 使用 DSGR。 |
+| LT3008ITS8#TRMPBF | [ADI 原厂选型](https://www.analog.com/en/products/lt3008.html) · [贸泽精确料号 584-LT3008ITS8TRMPBF](https://www.mouser.de/de/ProductDetail/Analog-Devices/LT3008ITS8TRMPBF?qs=ytflclh7QUVHxHd%2FkNfEug%3D%3D) · [得捷精确料号](https://www.digikey.com/en/products/detail/analog-devices-inc/LT3008ITS8-TRMPBF/2002269) | 原厂该 SKU 的商品信息为 InStock，未显示数量。285 为贸泽该地区页面快照。大陆另一工业级包装 C666140 仅 1 颗，E 级 C666115 仅 2 颗。使用同一原型号，保留 4.5 V 的 PWM 电平。 |
+
+[原厂库存取证及时间](../../../../verification/2026-12-06-pcba-supply/original-sources.json) · [实际焊盘、网络、首脚与坐标数据](../../../../verification/2026-12-06-pcba-supply/supply-pins.json)
 
 ## 相对原设计清单的定料说明
 

@@ -1,0 +1,123 @@
+{
+  "source": "Butterfly-MB05-PCB-Bench-A06-R2-KiCad.zip",
+  "result": "PASS",
+  "parts": {
+    "U3": {
+      "MPN": "TPS62163DSGR",
+      "code": "C97534",
+      "top_CPL_deg": 0,
+      "center_mm": [
+        109.96,
+        -118.6
+      ],
+      "pin1_mm": [
+        109.01,
+        -117.85
+      ],
+      "pad_nets": {
+        "1": "GND",
+        "2": "BAT_RAW",
+        "3": "BAT_RAW",
+        "4": "GND",
+        "5": "GND",
+        "6": "5V",
+        "7": "BUCK_SW",
+        "8": "5V_PG",
+        "EP": "GND"
+      }
+    },
+    "U10": {
+      "MPN": "LT3008ITS8#TRMPBF",
+      "code": "C579988",
+      "top_CPL_deg": 0,
+      "center_mm": [
+        164.74,
+        -129.45
+      ],
+      "pin1_mm": [
+        163.43,
+        -128.475
+      ],
+      "pad_nets": {
+        "1": "BAT_RAW",
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "5": "BAT_RAW",
+        "6": "VIO_PWM",
+        "7": "VIO_ADJ",
+        "8": "unconnected-(U10-NC-Pad8)"
+      }
+    },
+    "U21": {
+      "MPN": "LTC4079EDD#PBF",
+      "code": "C580833",
+      "top_CPL_deg": 270,
+      "center_mm": [
+        122.908,
+        -132.55
+      ],
+      "pin1_mm": [
+        121.458,
+        -131.55
+      ],
+      "pad_nets": {
+        "1": "BOOST_OUT",
+        "2": "CHG_EN",
+        "3": "CHG_PROG",
+        "4": "NTCBIAS",
+        "5": "CHG_NTC",
+        "6": "CHG_TIMER",
+        "7": "CHRG_N",
+        "8": "CHG_FBG",
+        "9": "CHG_FB",
+        "10": "PACK_P",
+        "11": "GND"
+      }
+    },
+    "L2": {
+      "MPN": "YSMC0315H-100MB",
+      "code": "C41405942",
+      "top_CPL_deg": 0,
+      "center_mm": [
+        108.3,
+        -124.025
+      ],
+      "pin1_mm": [
+        107.285,
+        -124.025
+      ],
+      "pad_nets": {
+        "1": "USB_PROTECTED",
+        "2": "CHG_SW"
+      }
+    },
+    "Y1": {
+      "MPN": "ECS-80-12-30-JGN-TR",
+      "code": "C6548035",
+      "top_CPL_deg": 0,
+      "center_mm": [
+        125.73,
+        -110.85
+      ],
+      "pin1_mm": [
+        123.88,
+        -110.85
+      ],
+      "pad_nets": {
+        "1": "HSE_IN",
+        "2": "HSE_XTAL_OUT"
+      }
+    }
+  },
+  "checked_divider_nets": {
+    "R26": {
+      "1": "VIO_PWM",
+      "2": "VIO_ADJ"
+    },
+    "R27": {
+      "1": "VIO_ADJ",
+      "2": "GND"
+    }
+  }
+}

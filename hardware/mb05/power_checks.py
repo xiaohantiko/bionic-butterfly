@@ -17,8 +17,10 @@ def ntc_temp(fraction, pull, series):
     return 1/(1/298.15+math.log(resistance/10000)/3950)-273.15
 
 
-def boost(vin, limit, load, dt=2e-8, save=False):
-    inductance, copper, cap, forward = 10e-6,.31,6e-6,.4
+def boost(vin, limit, load, dt=2e-8, save=False, *, inductance=10e-6, copper=.31,
+          trip_delay=0., measure_current=False, soft_start=False, off_time=.55e-6,
+          switch_resistance=1.0):
+    cap, forward = 6e-6,.4
     high, low, feedforward = 67300.,10000.,10e-12
     ratio = low/(high+low)
     decay = math.exp(-dt/((high*low/(high+low))*feedforward))
@@ -27,16 +29,24 @@ def boost(vin, limit, load, dt=2e-8, save=False):
     current = 0.
     on = False
     timer = 0.
+    above_limit = 0.
+    peak_current = 0.
+    cycles = 0
+    threshold = limit
     samples = []
     tail_voltage, tail_input = [],[]
     for idx in range(round(.0015/dt)):
         instant = idx*dt
-        if on and (current>=limit or timer>=4e-6):
+        if on and ((current>=threshold and above_limit>=trip_delay) or timer>=4e-6):
             on,timer = False,0.
-        elif not on and timer>=.55e-6 and feedback<1.233:
+        elif not on and timer>=off_time and feedback<1.233:
             on,timer = True,0.
+            if soft_start:
+                threshold = limit*(.25 if cycles<256 else .5 if cycles<512 else 1.)
+                cycles += 1
+        above_limit = above_limit+dt if on and current>=threshold else 0.
         if on:
-            new_current = max(0.,current+dt*(vin-current*(copper+1.0))/inductance)
+            new_current = max(0.,current+dt*(vin-current*(copper+switch_resistance))/inductance)
             diode_current = 0.
         else:
             new_current = max(0.,current+dt*(vin-forward-out-current*copper)/inductance)
@@ -45,14 +55,20 @@ def boost(vin, limit, load, dt=2e-8, save=False):
         tau = (high*low/(high+low))*feedforward
         feedback = ratio*(out+delta)+(feedback-ratio*out)*decay+(1-ratio)*delta*tau/dt*(1-decay)
         current,out,timer = new_current,out+delta,timer+dt
+        if measure_current:
+            peak_current = max(peak_current,current)
         if instant>=.001:
             tail_voltage.append(out)
             tail_input.append(current)
         if save and idx % round(2e-6/dt)==0:
             samples.append([instant,vin,out,current,int(on),feedback])
-    return dict(vin_V=vin, assumed_peak_limit_A=limit, fixed_load_A=load, dt_s=dt,
+    result = dict(vin_V=vin, assumed_peak_limit_A=limit, fixed_load_A=load, dt_s=dt,
                 steady_Vmin=min(tail_voltage),steady_Vmax=max(tail_voltage),
-                mean_input_A=sum(tail_input)/len(tail_input)),samples
+                mean_input_A=sum(tail_input)/len(tail_input))
+    if measure_current:
+        result.update(startup_and_steady_peak_A=peak_current,
+                      steady_rms_A=math.sqrt(sum(i*i for i in tail_input)/len(tail_input)))
+    return result,samples
 
 
 def main():

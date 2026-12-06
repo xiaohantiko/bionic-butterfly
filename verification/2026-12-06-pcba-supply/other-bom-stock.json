@@ -1,0 +1,622 @@
+[
+  {
+    "designators": "C5,C6,C7,C10,C12,C13,C16,C17,C24,C26,C27,C43,C44,C45,C46,C47,C48,C49,C50",
+    "code": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "qty_net_5_boards": 95,
+    "stock_pcs": 44317562,
+    "capture_time_china": "2026-12-06T12:52:11+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C1525",
+    "stock_minus_5board_net_pcs": 44317467
+  },
+  {
+    "designators": "C14,C15",
+    "code": "C1647",
+    "mpn": "CL10C180JB8NNNC",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 520471,
+    "capture_time_china": "2026-12-06T12:52:16+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C1647",
+    "stock_minus_5board_net_pcs": 520461
+  },
+  {
+    "designators": "R25",
+    "code": "C4211",
+    "mpn": "0603WAF3001T5E",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 5215260,
+    "capture_time_china": "2026-12-06T12:53:00+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C4211",
+    "stock_minus_5board_net_pcs": 5215255
+  },
+  {
+    "designators": "U17,U18",
+    "code": "C7666",
+    "mpn": "SN74LVC1G08DBVR",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 195092,
+    "capture_time_china": "2026-12-06T12:54:00+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C7666",
+    "stock_minus_5board_net_pcs": 195082
+  },
+  {
+    "designators": "U20",
+    "code": "C7722",
+    "mpn": "TPS61040DBVR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 69710,
+    "capture_time_china": "2026-12-06T12:54:00+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C7722",
+    "stock_minus_5board_net_pcs": 69705
+  },
+  {
+    "designators": "R15",
+    "code": "C11702",
+    "mpn": "0402WGF1001TCE",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 25281903,
+    "capture_time_china": "2026-12-06T12:52:54+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C11702",
+    "stock_minus_5board_net_pcs": 25281898
+  },
+  {
+    "designators": "R66",
+    "code": "C14891",
+    "mpn": "0603WAF6492T5E",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 151488,
+    "capture_time_china": "2026-12-06T12:53:27+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C14891",
+    "stock_minus_5board_net_pcs": 151483
+  },
+  {
+    "designators": "Q1",
+    "code": "C15127",
+    "mpn": "AO3401A",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 1320782,
+    "capture_time_china": "2026-12-06T12:52:37+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C15127",
+    "stock_minus_5board_net_pcs": 1320777
+  },
+  {
+    "designators": "C19,C20,C21,C25",
+    "code": "C15195",
+    "mpn": "CL05B103KB5NNNC",
+    "qty_net_5_boards": 20,
+    "stock_pcs": 6857988,
+    "capture_time_china": "2026-12-06T12:52:21+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C15195",
+    "stock_minus_5board_net_pcs": 6857968
+  },
+  {
+    "designators": "R2",
+    "code": "C17168",
+    "mpn": "0402WGF0000TCE",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 10254593,
+    "capture_time_china": "2026-12-06T12:52:43+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C17168",
+    "stock_minus_5board_net_pcs": 10254588
+  },
+  {
+    "designators": "R28",
+    "code": "C21189",
+    "mpn": "0603WAF0000T5E",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 12997395,
+    "capture_time_china": "2026-12-06T12:53:05+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C21189",
+    "stock_minus_5board_net_pcs": 12997390
+  },
+  {
+    "designators": "R43",
+    "code": "C22965",
+    "mpn": "0603WAF2703T5E",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 132690,
+    "capture_time_china": "2026-12-06T12:53:10+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C22965",
+    "stock_minus_5board_net_pcs": 132685
+  },
+  {
+    "designators": "R68",
+    "code": "C23125",
+    "mpn": "0603WAF9091T5E",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 40005,
+    "capture_time_china": "2026-12-06T12:53:27+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C23125",
+    "stock_minus_5board_net_pcs": 40000
+  },
+  {
+    "designators": "R18,R19",
+    "code": "C23179",
+    "mpn": "0603WAF4700T5E",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 4559907,
+    "capture_time_china": "2026-12-06T12:53:00+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C23179",
+    "stock_minus_5board_net_pcs": 4559897
+  },
+  {
+    "designators": "R41,R42",
+    "code": "C23186",
+    "mpn": "0603WAF5101T5E",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 15152135,
+    "capture_time_china": "2026-12-06T12:53:11+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C23186",
+    "stock_minus_5board_net_pcs": 15152125
+  },
+  {
+    "designators": "R6,R7",
+    "code": "C25076",
+    "mpn": "0402WGF1000TCE",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 8172332,
+    "capture_time_china": "2026-12-06T12:52:43+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C25076",
+    "stock_minus_5board_net_pcs": 8172322
+  },
+  {
+    "designators": "R20,R21,R22,R23",
+    "code": "C25741",
+    "mpn": "0402WGF1003TCE",
+    "qty_net_5_boards": 20,
+    "stock_pcs": 9753477,
+    "capture_time_china": "2026-12-06T12:53:00+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C25741",
+    "stock_minus_5board_net_pcs": 9753457
+  },
+  {
+    "designators": "R1,R3,R4,R5,R24",
+    "code": "C25744",
+    "mpn": "0402WGF1002TCE",
+    "qty_net_5_boards": 25,
+    "stock_pcs": 26029647,
+    "capture_time_china": "2026-12-06T12:52:37+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C25744",
+    "stock_minus_5board_net_pcs": 26029622
+  },
+  {
+    "designators": "R12,R17",
+    "code": "C25792",
+    "mpn": "0402WGF4702TCE",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 4581393,
+    "capture_time_china": "2026-12-06T12:52:49+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C25792",
+    "stock_minus_5board_net_pcs": 4581383
+  },
+  {
+    "designators": "R61,R63,R73",
+    "code": "C25803",
+    "mpn": "0603WAF1003T5E",
+    "qty_net_5_boards": 15,
+    "stock_pcs": 15416195,
+    "capture_time_china": "2026-12-06T12:53:22+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C25803",
+    "stock_minus_5board_net_pcs": 15416180
+  },
+  {
+    "designators": "R45,R51,R52,R53,R54,R55,R56,R57,R58,R59,R62,R67",
+    "code": "C25804",
+    "mpn": "0603WAF1002T5E",
+    "qty_net_5_boards": 60,
+    "stock_pcs": 49893420,
+    "capture_time_china": "2026-12-06T12:53:17+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C25804",
+    "stock_minus_5board_net_pcs": 49893360
+  },
+  {
+    "designators": "R46",
+    "code": "C25819",
+    "mpn": "0603WAF4702T5E",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 4887917,
+    "capture_time_china": "2026-12-06T12:53:17+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C25819",
+    "stock_minus_5board_net_pcs": 4887912
+  },
+  {
+    "designators": "C11,C41,C42",
+    "code": "C29936",
+    "mpn": "CL10B105KA8NNNC",
+    "qty_net_5_boards": 15,
+    "stock_pcs": 2642307,
+    "capture_time_china": "2026-12-06T12:52:16+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C29936",
+    "stock_minus_5board_net_pcs": 2642292
+  },
+  {
+    "designators": "R44,R60",
+    "code": "C31850",
+    "mpn": "0603WAF2202T5E",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 1854095,
+    "capture_time_china": "2026-12-06T12:53:11+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C31850",
+    "stock_minus_5board_net_pcs": 1854085
+  },
+  {
+    "designators": "U12",
+    "code": "C33002",
+    "mpn": "TPS3700DDCR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 11723,
+    "capture_time_china": "2026-12-06T12:53:50+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C33002",
+    "stock_minus_5board_net_pcs": 11718
+  },
+  {
+    "designators": "U13",
+    "code": "C43698",
+    "mpn": "TPS3808G33DBVR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 7367,
+    "capture_time_china": "2026-12-06T12:53:50+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C43698",
+    "stock_minus_5board_net_pcs": 7362
+  },
+  {
+    "designators": "U1",
+    "code": "C60420",
+    "mpn": "STM32F411CEU6",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 1160,
+    "capture_time_china": "2026-12-06T12:53:38+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C60420",
+    "stock_minus_5board_net_pcs": 1155
+  },
+  {
+    "designators": "U15,U19",
+    "code": "C70285",
+    "mpn": "SN74LVC1G74DCUR",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 9572,
+    "capture_time_china": "2026-12-06T12:53:55+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C70285",
+    "stock_minus_5board_net_pcs": 9562
+  },
+  {
+    "designators": "C1,C3,C4,C29,C30,C52",
+    "code": "C76661",
+    "mpn": "C3216X7R1E106KT000N",
+    "qty_net_5_boards": 30,
+    "stock_pcs": 13206,
+    "capture_time_china": "2026-12-06T12:52:10+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C76661",
+    "stock_minus_5board_net_pcs": 13176
+  },
+  {
+    "designators": "Q2,Q3",
+    "code": "C82045",
+    "mpn": "BSS138LT1G",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 21433,
+    "capture_time_china": "2026-12-06T12:52:37+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C82045",
+    "stock_minus_5board_net_pcs": 21423
+  },
+  {
+    "designators": "C53",
+    "code": "C84498",
+    "mpn": "GRM1885C1H100JA01D",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 122314,
+    "capture_time_china": "2026-12-06T12:52:27+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C84498",
+    "stock_minus_5board_net_pcs": 122309
+  },
+  {
+    "designators": "U16",
+    "code": "C91875",
+    "mpn": "SN74LVC2G08DCUR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 7435,
+    "capture_time_china": "2026-12-06T12:53:55+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C91875",
+    "stock_minus_5board_net_pcs": 7430
+  },
+  {
+    "designators": "R48,R50,R65,R69",
+    "code": "C95204",
+    "mpn": "RT0603BRD0710KL",
+    "qty_net_5_boards": 20,
+    "stock_pcs": 1969003,
+    "capture_time_china": "2026-12-06T12:53:22+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C95204",
+    "stock_minus_5board_net_pcs": 1968983
+  },
+  {
+    "designators": "C51",
+    "code": "C107365",
+    "mpn": "CL21B475KOFNNNE",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 91822,
+    "capture_time_china": "2026-12-06T12:52:27+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C107365",
+    "stock_minus_5board_net_pcs": 91817
+  },
+  {
+    "designators": "U4",
+    "code": "C107774",
+    "mpn": "LT1962EMS8-3.3#PBF",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 19,
+    "capture_time_china": "2026-12-06T12:53:38+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C107774",
+    "stock_minus_5board_net_pcs": 14
+  },
+  {
+    "designators": "R70",
+    "code": "C110776",
+    "mpn": "RT0603BRD071KL",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 742544,
+    "capture_time_china": "2026-12-06T12:53:33+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C110776",
+    "stock_minus_5board_net_pcs": 742539
+  },
+  {
+    "designators": "U11",
+    "code": "C128401",
+    "mpn": "TPS25200DRVR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 12486,
+    "capture_time_china": "2026-12-06T12:53:50+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C128401",
+    "stock_minus_5board_net_pcs": 12481
+  },
+  {
+    "designators": "D1",
+    "code": "C134423",
+    "mpn": "B130-13-F",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 47389,
+    "capture_time_china": "2026-12-06T12:52:32+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C134423",
+    "stock_minus_5board_net_pcs": 47384
+  },
+  {
+    "designators": "C22",
+    "code": "C162430",
+    "mpn": "GRM21BZ71C106KE15L",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 9671,
+    "capture_time_china": "2026-12-06T12:52:21+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C162430",
+    "stock_minus_5board_net_pcs": 9666
+  },
+  {
+    "designators": "U6",
+    "code": "C192764",
+    "mpn": "INA180A2IDBVR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 31087,
+    "capture_time_china": "2026-12-06T12:53:44+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C192764",
+    "stock_minus_5board_net_pcs": 31082
+  },
+  {
+    "designators": "C2",
+    "code": "C361176",
+    "mpn": "C3216X5R1E226MTJ00N",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 1203,
+    "capture_time_china": "2026-12-06T12:52:11+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C361176",
+    "stock_minus_5board_net_pcs": 1198
+  },
+  {
+    "designators": "C23",
+    "code": "C398815",
+    "mpn": "CL21A226MOCLRNC",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 51356,
+    "capture_time_china": "2026-12-06T12:52:21+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C398815",
+    "stock_minus_5board_net_pcs": 51351
+  },
+  {
+    "designators": "R13",
+    "code": "C427297",
+    "mpn": "ERJP03F1000V",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 12420,
+    "capture_time_china": "2026-12-06T12:52:54+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C427297",
+    "stock_minus_5board_net_pcs": 12415
+  },
+  {
+    "designators": "U14",
+    "code": "C485080",
+    "mpn": "SN74LVC1G57DBVR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 748,
+    "capture_time_china": "2026-12-06T12:53:55+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C485080",
+    "stock_minus_5board_net_pcs": 743
+  },
+  {
+    "designators": "U5",
+    "code": "C527679",
+    "mpn": "TPS22810DRVR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 37703,
+    "capture_time_china": "2026-12-06T12:53:44+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C527679",
+    "stock_minus_5board_net_pcs": 37698
+  },
+  {
+    "designators": "R72",
+    "code": "C705752",
+    "mpn": "RT0603BRD07249KL",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 9633,
+    "capture_time_china": "2026-12-06T12:53:33+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C705752",
+    "stock_minus_5board_net_pcs": 9628
+  },
+  {
+    "designators": "R27",
+    "code": "C723637",
+    "mpn": "RT0603BRD0720KL",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 255705,
+    "capture_time_china": "2026-12-06T12:53:05+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C723637",
+    "stock_minus_5board_net_pcs": 255700
+  },
+  {
+    "designators": "R9,R11",
+    "code": "C728559",
+    "mpn": "RT0402BRD0733KL",
+    "qty_net_5_boards": 10,
+    "stock_pcs": 12171,
+    "capture_time_china": "2026-12-06T12:52:49+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C728559",
+    "stock_minus_5board_net_pcs": 12161
+  },
+  {
+    "designators": "R14",
+    "code": "C844478",
+    "mpn": "WSL0805R0100FEA18",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 7705,
+    "capture_time_china": "2026-12-06T12:52:54+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C844478",
+    "stock_minus_5board_net_pcs": 7700
+  },
+  {
+    "designators": "R8",
+    "code": "C852472",
+    "mpn": "RT0402BRD07100KL",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 1343405,
+    "capture_time_china": "2026-12-06T12:52:43+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C852472",
+    "stock_minus_5board_net_pcs": 1343400
+  },
+  {
+    "designators": "R10",
+    "code": "C852889",
+    "mpn": "RT0402BRD0768KL",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 3308,
+    "capture_time_china": "2026-12-06T12:52:49+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C852889",
+    "stock_minus_5board_net_pcs": 3303
+  },
+  {
+    "designators": "R49",
+    "code": "C861072",
+    "mpn": "RT0603BRD07105KL",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 7141,
+    "capture_time_china": "2026-12-06T12:53:22+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C861072",
+    "stock_minus_5board_net_pcs": 7136
+  },
+  {
+    "designators": "R26",
+    "code": "C861109",
+    "mpn": "RT0603BRD07130KL",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 2483,
+    "capture_time_china": "2026-12-06T12:53:05+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C861109",
+    "stock_minus_5board_net_pcs": 2478
+  },
+  {
+    "designators": "R64",
+    "code": "C861518",
+    "mpn": "RT0603BRD0767K3L",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 5000,
+    "capture_time_china": "2026-12-06T12:53:27+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C861518",
+    "stock_minus_5board_net_pcs": 4995
+  },
+  {
+    "designators": "R47",
+    "code": "C861521",
+    "mpn": "RT0603BRD0768K1L",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 2572,
+    "capture_time_china": "2026-12-06T12:53:17+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C861521",
+    "stock_minus_5board_net_pcs": 2567
+  },
+  {
+    "designators": "C8,C9,C18",
+    "code": "C913474",
+    "mpn": "GRM188Z71A475KE15D",
+    "qty_net_5_boards": 15,
+    "stock_pcs": 3663,
+    "capture_time_china": "2026-12-06T12:52:16+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C913474",
+    "stock_minus_5board_net_pcs": 3648
+  },
+  {
+    "designators": "U2",
+    "code": "C2655100",
+    "mpn": "LSM6DSOTR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 21035,
+    "capture_time_china": "2026-12-06T12:53:38+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C2655100",
+    "stock_minus_5board_net_pcs": 21030
+  },
+  {
+    "designators": "J11",
+    "code": "C3020560",
+    "mpn": "USB4105-GF-A",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 1517,
+    "capture_time_china": "2026-12-06T12:52:32+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C3020560",
+    "stock_minus_5board_net_pcs": 1512
+  },
+  {
+    "designators": "C54",
+    "code": "C3852666",
+    "mpn": "C0805C104J4JACAUTO",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 94,
+    "capture_time_china": "2026-12-06T12:52:27+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C3852666",
+    "stock_minus_5board_net_pcs": 89
+  },
+  {
+    "designators": "R71",
+    "code": "C3965538",
+    "mpn": "MCT0603MD1504BP500",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 3503,
+    "capture_time_china": "2026-12-06T12:53:33+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C3965538",
+    "stock_minus_5board_net_pcs": 3498
+  },
+  {
+    "designators": "U7",
+    "code": "C5217871",
+    "mpn": "TXU0102DCUR",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 6977,
+    "capture_time_china": "2026-12-06T12:53:44+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C5217871",
+    "stock_minus_5board_net_pcs": 6972
+  },
+  {
+    "designators": "L1",
+    "code": "C6012410",
+    "mpn": "XGL4020-222MEC",
+    "qty_net_5_boards": 5,
+    "stock_pcs": 2246,
+    "capture_time_china": "2026-12-06T12:52:32+08:00",
+    "search_url": "https://www.jlc-smt.com/lcsc/search?q=C6012410",
+    "stock_minus_5board_net_pcs": 2241
+  }
+]

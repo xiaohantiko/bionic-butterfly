@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 REPO = PROJECT.parents[2]
 sys.path.insert(0, str(REPO / "hardware/mb05/layout"))
-from build_layout import entries, get, name, parse
+from build_layout import entries, get, name, serialize, uid
 
 sys.path.insert(0, str(REPO / "verification/2026-12-06-pcb-drc/cam"))
 from audit_cam import board_geometry, gerber
@@ -90,6 +90,37 @@ def read_paste(text):
 
 def label(fp, field):
     return next(name(s[2]) for s in entries(fp, "property") if name(s[1]) == field)
+
+
+def fit_l2_paste(tree):
+    """Derive the two paste-only apertures from the PCB copper and YJYCOIN lands."""
+    fp, = (f for f in entries(tree, "footprint") if label(f, "Reference") == "L2")
+    assert name(fp[1]) == "MB05:Coilcraft_XFL3012"
+    # YJYCOIN YSMC0315H: inner gap 1.00, each land 1.00 wide and 3.00 long.
+    opens = []
+    original_pads = entries(fp, "pad")
+    assert len(original_pads) == 2
+    copper = {"1": (-1.015, "USB_PROTECTED"), "2": (1.015, "CHG_SW")}
+    for pad in original_pads:
+        pin = name(pad[1])
+        x, net = copper[pin]
+        assert tuple(map(float, get(pad, "at")[1:])) == (x, 0)
+        assert tuple(map(float, get(pad, "size")[1:])) == (1, 2.9)
+        assert pad[3] == "rect" and name(get(pad, "net")[1]) == net
+        assert set(get(pad, "layers")[1:]) == {'"F.Cu"', '"F.Mask"', '"F.Paste"'}
+        inner = max(abs(x) - 0.5, 0.50)
+        outer = min(abs(x) + 0.5, 0.50 + 1.00)
+        center = round(math.copysign((inner + outer) / 2, x), 6)
+        width = round(outer - inner, 6)
+        get(pad, "layers").remove('"F.Paste"')
+        fp.append(["pad", '""', "smd", "rect", ["at", center, 0],
+                   ["size", width, 2.90], ["layers", '"F.Paste"'],
+                   ["uuid", uid("A06-R2-YSMC0315H-paste-" + pin)]])
+        opens.append(center)
+    assert sorted(opens) == [-1.0075, 1.0075]
+    # The 3.1 x 3.1 maximum body must fit in the routed footprint's courtyard.
+    a, b, c, d = bounds(fp, "F.CrtYd")
+    assert a < -1.55 and b < -1.55 and c > 1.55 and d > 1.55
 
 
 def bounds(fp, layer):
@@ -197,6 +228,20 @@ def main():
             (pin[0], pin[1], x, y) for x, y, form, net, pin in flashes if pin
         }
         assert all((r, n, x, y) in actual_copper for r, n, net, x, y in contacts)
+        l2_copper = {(pin[1], x, y, net, form[1], form[2]) for x, y, form, net, pin in flashes
+                     if pin and pin[0] == "L2"}
+        assert l2_copper == {("1", 107.285, -124.025, "USB_PROTECTED", "R", "1.000000X2.900000"),
+                             ("2", 109.315, -124.025, "CHG_SW", "R", "1.000000X2.900000")}
+        mask = original["Butterfly-MB05-F_Mask.gbr"].decode()
+        assert "G36*" not in mask and not re.search(r"D01\*$", mask, re.M)
+        _, mask_flashes, _ = gerber(mask)
+        under_body = set()
+        for x, y, (_, shape, dims), _, _ in mask_flashes:
+            w, h = (float(dims),)*2 if shape == "C" else aperture_metrics(shape, dims)[:2]
+            if abs(x-108.3) < 1.55+w/2 and abs(y+124.025) < 1.55+h/2:
+                under_body.add((x, y, shape, w, h))
+        assert under_body == {(107.285, -124.025, "R", 1, 2.9),
+                              (109.315, -124.025, "R", 1, 2.9)}
 
         def cli(*arguments):
             subprocess.run(
@@ -218,6 +263,8 @@ def main():
             "-o",
             str(positions_path),
         )
+        fit_l2_paste(tree)
+        pcb.write_text(serialize(tree) + "\n")
         cli(
             "gerbers",
             "-l",
@@ -301,6 +348,9 @@ def main():
                         "via_centers_in_ep": via_centers,
                     }
         assert set(apertures) == target, "missing/extraneous paste flashes"
+        l2_windows = {(x, y): a[:3] for (ref, x, y), a in apertures.items() if ref == "L2"}
+        assert l2_windows == {(107.2925, -124.025): (0.985, 2.9, 0),
+                              (109.3075, -124.025): (0.985, 2.9, 0)}
         assert set(ep) == {"U1", "U3", "U5", "U11", "U21"}
         assert len(apertures) == 443 and flash_count == 447
         assert all(
@@ -439,6 +489,11 @@ def main():
             "byte_identical_bare_films_and_drills": len(original) - 1,
             "bare_job_changes": "append Top paste to FilesAttributes only",
             "paste_sha256": sha(paste),
+            "L2_assembly_MPN": "YSMC0315H-100MB",
+            "L2_recommended_land_area_covered_by_copper_percent": 95.2167,
+            "L2_mask_openings_under_max_body": len(under_body),
+            "L2_nominal_mask_bridge_mm": 1.03,
+            "L2_paste_openings_mm": [[x, y, data[0], data[1]] for (x,y),data in sorted(l2_windows.items())],
             "installed_positions": len(placed),
             "front_footprints": len(fp),
             "bottom_footprints": 0,

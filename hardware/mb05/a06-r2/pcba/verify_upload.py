@@ -64,6 +64,10 @@ def check():
             assert rotation % 180 == float(axis[ref]["Rotation modulo 180 deg"]), ref
     assert refs["R13"]["Comment"] == "ERJP03F1000V" and refs["R13"]["LCSC Part #"] == "C427297"
     assert refs["C54"]["LCSC Part #"] == "C3852666"
+    assert refs["L2"]["Comment"] == source_report["L2_assembly_MPN"] == "YSMC0315H-100MB"
+    assert refs["L2"]["LCSC Part #"] == "C41405942"
+    assert source_report["L2_paste_openings_mm"] == [[107.2925, -124.025, .985, 2.9],
+                                                    [109.3075, -124.025, .985, 2.9]]
     assert refs["R49"]["LCSC Part #"] == audit["RT0603BRD07105KL"]["LCSC Part #"]
     job, = (n for n in bare if n.endswith(".gbrjob"))
     original, fitted = (json.loads(x[job]) for x in (bare, cam))

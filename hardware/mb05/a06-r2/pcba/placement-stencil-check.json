@@ -4,7 +4,25 @@
   "bare_cam_sha256": "c538b459d3fa73b9f42544c76fe614d603c2b4d73bbc15bbcc62a62984e1b9c4",
   "byte_identical_bare_films_and_drills": 13,
   "bare_job_changes": "append Top paste to FilesAttributes only",
-  "paste_sha256": "f20098e3b9a08919d842a8d9277039506c505eb1b573c4e0e2c545ac2924e9ee",
+  "paste_sha256": "98863dd3b6c61e35bc24c64fd8c314300495cf8b00aa044f0822a5c1e8362a08",
+  "L2_assembly_MPN": "YSMC0315H-100MB",
+  "L2_recommended_land_area_covered_by_copper_percent": 95.2167,
+  "L2_mask_openings_under_max_body": 2,
+  "L2_nominal_mask_bridge_mm": 1.03,
+  "L2_paste_openings_mm": [
+    [
+      107.2925,
+      -124.025,
+      0.985,
+      2.9
+    ],
+    [
+      109.3075,
+      -124.025,
+      0.985,
+      2.9
+    ]
+  ],
   "installed_positions": 130,
   "front_footprints": 147,
   "bottom_footprints": 0,

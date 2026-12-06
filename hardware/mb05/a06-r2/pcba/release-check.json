@@ -41,9 +41,9 @@
   "local_preflight": "passed",
   "factory_dfm_and_inventory_allocated": false,
   "sha256": {
-    "A06-R2-PCBA-CAM.zip": "807ea51f0b2e936266bf10adee95d6a65bd2bf0be4603d9861593185f280823b",
-    "A06-R2-BOM.csv": "e4a1f9096216194156c5d7ae9bb0ba8bb7500c74654f8d574fc687d69561dcef",
+    "A06-R2-PCBA-CAM.zip": "df475dca9fcb49653e0caaf1aa963a1b8ce24d7bc1a37c00b73aa9c8fa29a4bd",
+    "A06-R2-BOM.csv": "8c8cd40105159f87e966f2ddba2321e790548b5e4edc813362bc760a216fc2a0",
     "A06-R2-CPL.csv": "40ca21859dac120ee03cc32310331f313347debce05dc1ac332c03284a011432",
-    "A06-R2-Top-Stencil.zip": "ef959056342a879eb4ef8a0c6f046cf1c765791bc4062d6fa3802e6a1265d388"
+    "A06-R2-Top-Stencil.zip": "8b0d8619507d17bf91c25043c064f9c701e494932240e6be32cc885cf5186f3a"
   }
 }

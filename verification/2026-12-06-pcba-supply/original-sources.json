@@ -1,0 +1,36 @@
+{
+  "observed_beijing": "2026-12-06T12:55:55+08:00",
+  "U3": {
+    "source_type": "TI manufacturer public store response, not JLC SMT stock",
+    "url": "https://www.ti.com/storeservices/cart/opninventory?opn=TPS62163DSGR&site=CN&locale=zh-CN",
+    "response": {
+      "orderable_number": "TPS62163DSGR",
+      "inventory": 2890
+    }
+  },
+  "U10": {
+    "source_type": "Analog Devices manufacturer product-page structured Offer, exact SKU only; numeric quantity not published here",
+    "url": "https://www.analog.com/en/products/lt3008.html",
+    "response": {
+      "@type": "Offer",
+      "sku": "LT3008ITS8#TRMPBF",
+      "price": "2.17",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "operatingTempRange",
+        "value": "-40°C to 125°C"
+      }
+    },
+    "distributor_listing": {
+      "supplier": "Mouser Deutschland",
+      "supplier_Sku": "584-LT3008ITS8TRMPBF",
+      "matched_mpn": "LT3008ITS8#TRMPBF",
+      "listed_stock": 285,
+      "observed_through": "public search index, listing crawled the previous day; region-specific and not an order allocation",
+      "url": "https://www.mouser.de/de/ProductDetail/Analog-Devices/LT3008ITS8TRMPBF?qs=ytflclh7QUVHxHd%2FkNfEug%3D%3D"
+    }
+  }
+}

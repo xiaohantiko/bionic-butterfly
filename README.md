@@ -2,7 +2,7 @@
 
 赵栩晗 · 自研遥控扑翼玩具。左前、左后、右前、右后各有一片翼，每侧一只舵机带动同侧两片。现阶段使用 MB0.5 六层台架板验证供电和控制。35 g、双 A06 方案未通过持续平飞计算筛查，实物飞行仍待验证。
 
-**A06-R2 已发布嘉立创顶面贴片首件资料。** 67 个确定型号、130 个贴装位号，顶层钢网和带锡膏层的制造包均已核验。U3、U10、L2 先与工厂确认备料，U1、U4、U21 按实际托盘或管装确认上料方向。[贴片下单指引与上传文件](hardware/mb05/a06-r2/pcba/README.md) · [直接下载交厂资料包](hardware/mb05/a06-r2/pcba/A06-R2-SMT-handoff.zip) · [PDF](hardware/mb05/a06-r2/pcba/order-guide.pdf)
+**A06-R2 已发布嘉立创顶面贴片首件资料。** 67 个确定型号、130 个贴装位号，顶层钢网和带锡膏层的制造包均已核验。L2 已换成大陆有货的益嘉源 C41405942；U3、U10 已核到原型号货源，须代采或寄料。五板所需的 U21、Y1 待工单锁料。[贴片下单指引与上传文件](hardware/mb05/a06-r2/pcba/README.md) · [直接下载交厂资料包](hardware/mb05/a06-r2/pcba/A06-R2-SMT-handoff.zip) · [PDF](hardware/mb05/a06-r2/pcba/order-guide.pdf)
 
 **A06-R2 六层台架裸板可以送厂小批打样。** 嘉立创 EDA 专业版 4.1.126 用相同默认规则复查，原板 229 项，修订板在六个铜区全部重铺后为 0 项。裸板制造包另通过铜图与钻孔核查。整机仍在研发，35 g 工况下四翼模型的平均竖直力为所需重力的 44.4%，尚未达到持续平飞要求。[下载裸板制造 ZIP](hardware/mb05/a06-r2/Butterfly-MB05-A06-R2-Bare-PCB-CAM.zip) · [打样参数与工程](hardware/mb05/a06-r2/README.md) · [DRC 对比 PDF](verification/2026-12-06-pcb-drc/drc-comparison.pdf) · [复测截图与数据](verification/2026-12-06-pcb-drc/README.md) · [飞行筛查](verification/2026-12-03-system/README.md)
 
@@ -38,6 +38,8 @@
 ## 更新记录
 
 ### 2026-12-06
+
+- 复核五板在嘉立创大陆的 67 组用料。L2 更换为 10 µH 的益嘉源 YSMC0315H-100MB，并重出顶层锡膏和制造包。U3、U10 保留精确原型号。公布大陆库存截图、原厂供货信息、换料计算和 KiCad 原理图一致性复查。[五板备料与货源](hardware/mb05/a06-r2/pcba/sourcing.md) · [大陆库存数据](verification/2026-12-06-pcba-supply/README.md) · [电感复核](hardware/mb05/a06-r2/pcba/l2.md)
 
 - 发布 A06-R2 单板 SMT BOM、顶层坐标、钢网和装配图。确定 R13 的实际料号，并记录 C54 的装配规格、24 个有方向位号的核对证据与缺料处理。[贴片工程与数据](hardware/mb05/a06-r2/pcba/README.md)
 
