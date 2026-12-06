@@ -20,6 +20,8 @@
 
 已核对三个包装备选。TI 的 TPS62163DSGT（C201706）为小盘装，公开库存亦为 0；ADI 的同级可调 LT3008ITS8#TRPBF（C666140）公开 SMT 仅 1 只；Coilcraft 的 XFL3012-103MED 为 13 英寸盘，公开贴片库未查到可分配的同型号备料渠道。[TI 包装表](https://www.ti.com/ods/sysadd/pm/symlink/tps62162_pm.pdf) · [ADI 订货表，第 3 页](https://www.analog.com/media/en/technical-documentation/data-sheets/3008fc.pdf#page=3) · [Coilcraft 包装说明](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xfl/xfl3012/xfl3012-103/)
 
+另在大陆嘉立创 SMT 公开选型页直接查到 U3（C97534）的“库存(PCS)”为 0，可购买的共享库存为 0 条。U10、L2、U21 和 Y1 在上表列示的是国际 SMT 和商城快照；大陆 SMT 工单的分配数量仍需在订单内核对。[大陆嘉立创 SMT 的 U3 查询入口](https://www.jlc-smt.com/lcsc/search?q=C97534)
+
 不足行交由工厂确认指定型号的代购或客供周期、需送数量、可接受的包装和入库编码，再放行贴片。保留五块板的完整电源、保护、充电和晶振电路。
 
 ## 相对原设计清单的定料说明
