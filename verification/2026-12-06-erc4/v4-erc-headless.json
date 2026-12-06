@@ -1,0 +1,95 @@
+{
+  "source": "Installed native Mle with Fbt/Gbt/qbt/Hbt/Ubt. Net groups, wire endpoints, symbol pins and attributes resolved from portable records. Run outside GUI.",
+  "project": "MB05-MCU-PWM-Run.epro2",
+  "projectSha256": "2ace6769037154a49f137e374a47379a148790b3e433fcbff7923a1baf70f344",
+  "editorVersion": "4.1.126",
+  "schematicEngine": "4.1.109.bf66508e/js/sch-main.js",
+  "sourceSha256": "71e0c13ba0a8d6dfd6f3bb23e6f1773c2047402d1600e76418ef7c4eb2f106a6",
+  "pages": [
+    {
+      "page": "01 低电双舵机 主控供电与复位",
+      "objectCount": 109,
+      "issues": [],
+      "pinNets": {
+        "U1.bat_raw": "bat_raw",
+        "U1.rail5": "rail5",
+        "U1.rail3": "rail3",
+        "U1.nrst": "nrst",
+        "U1.act_v": "act_v",
+        "U1.gate": "gate",
+        "U1.pwm_in": "pwm_in",
+        "U1.pwm_l": "pwm_l",
+        "U1.pwm_r": "pwm_r",
+        "U1.rail_ok": "rail_ok",
+        "U1.pwm_in_r": "pwm_in_r",
+        "R1.IN": "bat_raw",
+        "R1.OUT": "GND",
+        "V1.VOUT": "bor_ref",
+        "V1.VIN": "GND",
+        "R2.IN": "bor_ref",
+        "R2.OUT": "GND",
+        "GND1.GND": "GND",
+        "PRV5.VIN": "bor_ref",
+        "PRV2.VIN": "rail5",
+        "PRV3.VIN": "rail3",
+        "PRV4.VIN": "nrst",
+        "PRV1.VIN": "act_v"
+      },
+      "negativeControls": {
+        "remove_V1": [
+          "MISSSOURCE"
+        ],
+        "remove_ground": [
+          "NEEDLOOPS"
+        ],
+        "remove_both": [
+          "MISSSOURCE",
+          "NEEDLOOPS"
+        ]
+      }
+    },
+    {
+      "page": "02 低电双舵机 使能与左右控制脉冲",
+      "objectCount": 113,
+      "issues": [],
+      "pinNets": {
+        "U1.bat_raw": "bat_raw",
+        "U1.rail5": "rail5",
+        "U1.rail3": "rail3",
+        "U1.nrst": "nrst",
+        "U1.act_v": "act_v",
+        "U1.gate": "gate",
+        "U1.pwm_in": "pwm_in",
+        "U1.pwm_l": "pwm_l",
+        "U1.pwm_r": "pwm_r",
+        "U1.rail_ok": "rail_ok",
+        "U1.pwm_in_r": "pwm_in_r",
+        "R1.IN": "bat_raw",
+        "R1.OUT": "GND",
+        "V1.VOUT": "bor_ref",
+        "V1.VIN": "GND",
+        "R2.IN": "bor_ref",
+        "R2.OUT": "GND",
+        "GND1.GND": "GND",
+        "PRV1.VIN": "gate",
+        "PRV2.VIN": "pwm_in",
+        "PRV4.VIN": "pwm_l",
+        "PRV5.VIN": "pwm_r",
+        "PRV6.VIN": "rail_ok",
+        "PRV3.VIN": "pwm_in_r"
+      },
+      "negativeControls": {
+        "remove_V1": [
+          "MISSSOURCE"
+        ],
+        "remove_ground": [
+          "NEEDLOOPS"
+        ],
+        "remove_both": [
+          "MISSSOURCE",
+          "NEEDLOOPS"
+        ]
+      }
+    }
+  ]
+}

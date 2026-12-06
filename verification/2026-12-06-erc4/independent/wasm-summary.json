@@ -1,0 +1,112 @@
+{
+  "simulator": "Official EasyEDA NGspice extension 1.11.2 ngspice46 WASM outside editor; native library and project pin graph used to construct independent netlist",
+  "physical_samples": 0,
+  "launch_condition": "DC bias operating point active on both pages",
+  "project_sha256": "2ace6769037154a49f137e374a47379a148790b3e433fcbff7923a1baf70f344",
+  "wasm_sha256": "819ee1abb0b33763380b44f74ae0cfd7e0bd0d256b7390b43f83bbfa85d3aea5",
+  "pages": {
+    "page01": {
+      "analysis": ".tran 5u 48m 0",
+      "samples": 9782,
+      "time_end_s": 0.048,
+      "diagnostics": {
+        "errors": [],
+        "warnings": [
+          "Warning: singular matrix:  check node rail5",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: Dynamic gmin stepping failed",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: True gmin stepping failed"
+        ]
+      },
+      "min_V": {
+        "act_v": 4.81727701671371,
+        "nrst": 3.294812458778083,
+        "rail3": 3.2948123875826685,
+        "rail5": 4.881231841448023,
+        "bor_ref": 2.8799999999971195
+      },
+      "initial_V": {
+        "act_v": 6.26028641144605,
+        "nrst": 3.2957988236170115,
+        "rail3": 3.2957988565749994,
+        "rail5": 4.979880056014849,
+        "bor_ref": 2.88
+      }
+    },
+    "page02": {
+      "analysis": ".tran 5u 48m 0",
+      "samples": 9782,
+      "time_end_s": 0.048,
+      "diagnostics": {
+        "errors": [],
+        "warnings": [
+          "Warning: singular matrix:  check node rail5",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: Dynamic gmin stepping failed",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: singular matrix:  check node rail5",
+          "Warning: True gmin stepping failed"
+        ]
+      },
+      "min_V": {
+        "pwm_in_r": 0,
+        "rail_ok": 0,
+        "pwm_r": -7.877688587286387e-09,
+        "pwm_l": -7.87768897210093e-09,
+        "pwm_in": 0,
+        "gate": 0
+      },
+      "initial_V": {
+        "pwm_in_r": 0,
+        "rail_ok": 3.2957988565749994,
+        "pwm_r": 0,
+        "pwm_l": 0,
+        "pwm_in": 0,
+        "gate": 3.2957988565749994
+      },
+      "crossings_1p65_V_ms": {
+        "pwm_in_r": [
+          1.0005000000000006,
+          2.5414999999999996,
+          21.000500000000002,
+          22.541500000000003,
+          41.0005,
+          42.541500000000006
+        ],
+        "rail_ok": [
+          22.10953651898341,
+          31.205502549395195
+        ],
+        "pwm_r": [
+          1.0004154382230874,
+          2.541676598869116,
+          21.000416143520095,
+          22.1197430029661
+        ],
+        "pwm_l": [
+          1.0004154382230874,
+          2.5016765988691723,
+          21.000416143520095,
+          22.1197430029661
+        ],
+        "pwm_in": [
+          1.0005000000000006,
+          2.501499999999999,
+          21.000500000000002,
+          22.5015,
+          41.0005,
+          42.50150000000001
+        ],
+        "gate": [
+          22.10953651898341
+        ]
+      }
+    }
+  }
+}

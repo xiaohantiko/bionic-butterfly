@@ -1,0 +1,82 @@
+* LCEDA NGSPICE CIRCUIT: 01 低电双舵机 主控供电与复位
+XU1 bat_raw rail5 rail3 nrst act_v gate pwm_in pwm_l pwm_r rail_ok pwm_in_r MB05
+RR1 bat_raw 0 1T
+RR2 bor_ref 0 1G
+VV1 bor_ref 0 2.88V AC 1 0
+* MB0.5 board-level averaged transient; measurements are model predictions.
+* No USB, already armed; U5 held ON as a power-rail stress test.
+* Port order is shared with the native JLCEDA symbol. Node 0 is common ground.
+.subckt MB05 bat_raw rail5 rail3 nrst act_v gate pwm_in pwm_l pwm_r rail_ok pwm_in_r
+Vpack pack 0 6.6
+Rfeed pack bat_raw 0.60
+* Rfeed includes pack protection, Q1, switch and harness; U3/U5/U10 share BAT_RAW.
+* Nominal C1/C22/C29 on this node; no ESL or ceramic dc bias.
+Cbat bat_raw 0 30u
+Ru5 bat_raw act_sw 0.11
+R14 act_sw act_v 0.01
+R23esr act_v c23p 0.035
+C23 c23p 0 22u
+Ileft act_v 0 PULSE(0.04 1 22m 100u 100u 9m 1)
+Iright act_v 0 PULSE(0.04 1 22m 100u 100u 9m 1)
+R49 act_v act_mon 127k
+R50 act_mon 0 10k
+* U3 averaged current-limited buck, nominal gain 25 S, assumed fully-on
+* switch+inductor path 0.35 ohm, 85% fixed efficiency. No switch ripple.
+Bu3 0 buck_out I=max(0,min(1,min((5-v(rail5))/0.04,(v(bat_raw)-v(rail5))/0.35)))
+Vs5 buck_out rail5 0
+Bbat bat_raw 0 I=max(0,i(Vs5))*max(0,v(rail5))/(0.85*max(1,v(bat_raw)))
+C5v rail5 0 36.7u
+* 400 mA receiver budget + 3 mA U4 ground-current at 100 mA; not measured.
+Irx rail5 0 0.403
+* U4 average model. Finite 40dB line rejection is an explicit sensitivity
+* assumption, not validated for this board. 3.3 ohm dropout path = 0.33V/0.1A.
+Bu4 rail5 rail3 I=max(0,min(0.3,min((3.3+0.01*(v(rail5)-5)-v(rail3))/0.04,(v(rail5)-v(rail3))/3.3)))
+C3v rail3 0 15u
+Icore rail3 0 0.0989
+R25 rail3 0 3k
+* U1 BOR falling screen at worst-case upper edge of the highest BOR setting.
+* Models assertion only, not MCU execution/reset dwell or option bytes.
+Bbor brown 0 V=2.88-v(rail3)
+Snrst nrst 0 brown 0 reset_sw
+.model reset_sw sw(ron=10 Roff=1e12 Vt=0 Vh=0.001)
+R3 rail3 nrst 10k
+C13 nrst 0 100n
+* U12 INA+ Schmitt: 0.400 V rise, 0.3945 V fall, nominal data sheet.
+Vhigh logic 0 3.3
+Scomp logic comp act_mon 0 comp_sw
+.model comp_sw sw(ron=1 Roff=1e12 Vt=0.39725 Vh=0.00275)
+Rcomp comp 0 10k
+* Approximate 18us falling / 29us rising to midrail for the 5V/10mV test
+* condition; here these are assumed representative, not delay guarantees.
+Bfilter 0 filt I=(v(comp)-v(filt)) / (v(comp)>v(filt) ? 41838 : 25969)
+Cfilter filt 0 1n
+Bok rail_ok 0 V=v(rail3)*(v(filt)>1.65)
+* U18/U19 asynchronously clear a previously armed latch. No re-arm clock.
+* U13 nominal 3.07V ready threshold is separate from U1 NRST.
+Bclear clr 0 V=3.3*((v(rail_ok)<1.5)||(v(rail3)<3.07))
+Vstart setup 0 PULSE(3.3 0 0.4m 100n 100n 1 2)
+Sset rail3 mem setup 0 logic_sw
+Sclr mem 0 clr 0 logic_sw
+.model logic_sw sw(ron=10 Roff=1e12 Vt=1.5 Vh=0.05)
+Cmemory mem 0 1n
+Rmemory mem 0 1e12
+Bgate gate 0 V=v(rail3)*(v(mem)>1.5)
+* U10 supplies VIO from BAT_RAW, assumed 0.3V headroom; U7 high-Z on disable.
+* PWM sources are test stimuli for the hardware gate, not executed MCU code.
+Bvio vio 0 V=max(0,min(4.5,v(bat_raw)-0.30))
+VcmdL pwm_in 0 PULSE(0 3.3 1m 1u 1u 1.50m 20m)
+VcmdR pwm_in_r 0 PULSE(0 3.3 1m 1u 1u 1.54m 20m)
+BdriveL ldrv 0 V=v(vio)*max(0,min(1,v(pwm_in)/3.3))
+BdriveR rdrv 0 V=v(vio)*max(0,min(1,v(pwm_in_r)/3.3))
+SenL ldrv lbuf gate 0 logic_sw
+SenR rdrv rbuf gate 0 logic_sw
+R18 lbuf pwm_l 470
+R19 rbuf pwm_r 470
+R20 pwm_l 0 100k
+R21 pwm_r 0 100k
+CloadL pwm_l 0 100p
+CloadR pwm_r 0 100p
+.ends MB05
+
+.tran 5u 48m 0
+.end

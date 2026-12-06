@@ -1,0 +1,32 @@
+{
+  "editor": "嘉立创EDA专业版 4.1.126",
+  "method": "Run the installed native transient-command formatter on both portable records and independently decrypted local project history, before GUI execution.",
+  "project": "MB05-MCU-PWM-Run.epro2",
+  "local": "MB05-MCU-PWM-Run.eprj2",
+  "projectSHA256": "2ace6769037154a49f137e374a47379a148790b3e433fcbff7923a1baf70f344",
+  "editorSourceSHA256": "71e0c13ba0a8d6dfd6f3bb23e6f1773c2047402d1600e76418ef7c4eb2f106a6",
+  "transientFunctionSHA256": "8dd927fdeb55e722f82bae8b677720f348f75b8b81d0fbbc4ba5b50984a3c3f7",
+  "matchesNativeDatabase": true,
+  "pages": {
+    "b84811e93d224efc": {
+      "trSetting": {
+        "timeStep": "5u",
+        "stopTime": "48m",
+        "startTime": "0",
+        "maxTimeStep": "",
+        "calcDcBiasPoint": true
+      },
+      "actualNativeTransientLine": ".tran 5u 48m 0"
+    },
+    "b057bef6b71f2504": {
+      "trSetting": {
+        "timeStep": "5u",
+        "stopTime": "48m",
+        "startTime": "0",
+        "maxTimeStep": "",
+        "calcDcBiasPoint": true
+      },
+      "actualNativeTransientLine": ".tran 5u 48m 0"
+    }
+  }
+}

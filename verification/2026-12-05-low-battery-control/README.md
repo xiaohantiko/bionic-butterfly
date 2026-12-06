@@ -2,6 +2,8 @@
 
 赵栩晗 · MB0.5 四翼仿生蝴蝶 · 2026-12-05
 
+**使用嘉立创 EDA 4.1.126 时，请打开 12 月 6 日的修订工程 MB05-MCU-PWM-Run。** 本页记录 3.2.186 的历史数据。新版本的图页修复、打开步骤与复测数据见[4.1.126 修订说明](../2026-12-06-erc4/README.md)。
+
 在下面的 6.60 V 工况中，主控电源从 **3.2958 V 降到 3.2948 V**，模型未触发主控欠压复位。舵机电源降到 **4.8173 V**，触发了另一条硬件保护链。左右舵机当时正在接收的脉冲都被截短，下一帧也被挡住。
 
 在本机嘉立创 EDA 专业版 3.2.186 中，从最终工程的两页分别生成原生网表，并通过同款本地仿真服务求解。两页共有 11 条曲线，每条 9,782 个点，覆盖 0 至 48 ms。每页初始工作点求解产生 8 条警告，随后采用电源步进收敛。两页均无终止错误。独立 ngspice 核算的最低电压和脉冲边沿与引擎回传一致。最终版采用无界面方式运行；锁屏前编辑器只完成了前一版的预检。[原生引擎记录](assembly-check.json) · [逐点比较](pointwise-reference-check.json) · [完整工作点日志](reference/normal/engine.log)
@@ -10,7 +12,7 @@
 
 [下载中文 PDF](低电量主控与舵机波形指引.pdf) · [电源与复位 CSV](page-1-waveforms.csv) · [左右脉冲 CSV](page-2-waveforms.csv) · [电源页原始响应](page-1-response.json) · [脉冲页原始响应](page-2-response.json) · [电源页网表](page-1-submitted.cir) · [脉冲页网表](page-2-submitted.cir)
 
-## 在嘉立创重跑
+## 在嘉立创 3.2.186 重跑
 
 1. 在同一台已装好模型的电脑打开工程 **MB05-MCU-PWM-Verify**。换一台 Mac 时，将 [配套模型库](MB05-MCU-PWM-Models.elib) 放到嘉立创专业版本地库目录（默认 `~/Documents/LCEDA-Pro/libraries/`），保留文件名。保存当前工作，重启编辑器，用「文件 → 导入 → 嘉立创 EDA（专业版）」选择[仿真工程](MB05-MCU-PWM-Verify.epro2)，确认本地 NGspice 服务已启动。[嘉立创官方仿真入门](https://prodocs.lceda.cn/cn/simulation/quick-start/)
 2. 在左侧「工程设计」双击 **01 低电双舵机 主控供电与复位**，点顶部「仿真 → 运行」。在 Waveform 页找到 `rail3` 和 `nrst`，与 `bor_ref` 横线比较。两条高电平线在这个纵轴下几乎重叠。

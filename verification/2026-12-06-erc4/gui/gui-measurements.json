@@ -1,0 +1,564 @@
+{
+  "method": "Linear interpolation of threshold crossings on GUI-exported transient samples; no ideal-waveform substitution. Cold start and loaded event are distinct.",
+  "files": [
+    {
+      "file": "power-gui.csv",
+      "sha256": "0ca53fc24dbb11d6333945f8e0f6bfc2c5ef70a6578a6486cc744ba2adc1170f",
+      "column_to_net": {
+        "V(PRV5) (V)": "bor_ref",
+        "v(pwm_in_r) (V)": "pwm_in_r",
+        "v(rail_ok) (V)": "rail_ok",
+        "v(pwm_r) (V)": "pwm_r",
+        "v(pwm_l) (V)": "pwm_l",
+        "v(pwm_in) (V)": "pwm_in",
+        "v(gate) (V)": "gate",
+        "V(PRV1) (V)": "act_v",
+        "V(PRV4) (V)": "nrst",
+        "V(PRV3) (V)": "rail3",
+        "V(PRV2) (V)": "rail5",
+        "v(bat_raw) (V)": "bat_raw"
+      },
+      "samples_per_column": 9782,
+      "first_time_ms": 0.0,
+      "last_time_ms": 48.0,
+      "start_state_note": "The rails begin in an already settled state.",
+      "window_definitions_ms": {
+        "pre_fault_steady": [
+          20.0,
+          21.999
+        ],
+        "fault_including_both_slopes": [
+          22,
+          31.2
+        ],
+        "post_fault": [
+          32,
+          48
+        ]
+      },
+      "rail_metrics": {
+        "rail3": {
+          "full_record_min_V": 3.2948123875826685,
+          "pre_fault_min_max_V": [
+            3.2957988565749887,
+            3.2957988565749976
+          ],
+          "at_21p9_ms_V": 3.2957988565749976,
+          "during_event_min_max_V": [
+            3.2948123875826685,
+            3.295816000216117
+          ],
+          "end_of_load_plateau_30ms_V": 3.2948123875840634,
+          "event_drop_from_21p9ms_V": 0.0009864689923291259,
+          "after_32ms_min_max_V": [
+            3.295798854902539,
+            3.295798856574864
+          ]
+        },
+        "rail5": {
+          "full_record_min_V": 4.881231841448023,
+          "pre_fault_min_max_V": [
+            4.979880056014629,
+            4.979880056014634
+          ],
+          "at_21p9_ms_V": 4.979880056014632,
+          "during_event_min_max_V": [
+            4.881231841448023,
+            4.98155100044861
+          ],
+          "end_of_load_plateau_30ms_V": 4.881231841477378,
+          "event_drop_from_21p9ms_V": 0.09864821456660877,
+          "after_32ms_min_max_V": [
+            4.979880054356323,
+            4.979880056014499
+          ]
+        },
+        "nrst": {
+          "full_record_min_V": 3.294812458778083,
+          "pre_fault_min_max_V": [
+            3.295798790659243,
+            3.295798790659254
+          ],
+          "at_21p9_ms_V": 3.2957987906592443,
+          "during_event_min_max_V": [
+            3.294812458778083,
+            3.2957987906592425
+          ],
+          "end_of_load_plateau_30ms_V": 3.294812734035009,
+          "event_drop_from_21p9ms_V": 0.000986331881161373,
+          "after_32ms_min_max_V": [
+            3.295385098566676,
+            3.295798790612313
+          ]
+        },
+        "act_v": {
+          "full_record_min_V": 4.81727701671371,
+          "pre_fault_min_max_V": [
+            6.260364900508701,
+            6.260364900508738
+          ],
+          "at_21p9_ms_V": 6.260364900508738,
+          "during_event_min_max_V": [
+            4.81727701671371,
+            6.260364900508725
+          ],
+          "end_of_load_plateau_30ms_V": 4.8172770167331045,
+          "event_drop_from_21p9ms_V": 1.4430878837950276,
+          "after_32ms_min_max_V": [
+            6.2603648753531225,
+            6.260364900506793
+          ]
+        },
+        "bat_raw": {
+          "full_record_min_V": 5.057281236228073,
+          "pre_fault_min_max_V": [
+            6.26997038404218,
+            6.2699703840422085
+          ],
+          "at_21p9_ms_V": 6.269970384042208,
+          "during_event_min_max_V": [
+            5.057281236228073,
+            6.269970384042203
+          ],
+          "end_of_load_plateau_30ms_V": 5.057281236247415,
+          "event_drop_from_21p9ms_V": 1.2126891478141344,
+          "after_32ms_min_max_V": [
+            6.269970358955344,
+            6.269970384040263
+          ]
+        }
+      },
+      "threshold_crossings_ms": {
+        "rail3@2.88V": [],
+        "nrst@1.65V": [],
+        "gate@1.65V": [
+          {
+            "edge": "falling",
+            "t_ms": 22.10953651898341
+          }
+        ],
+        "rail_ok@1.65V": [
+          {
+            "edge": "falling",
+            "t_ms": 22.10953651898341
+          },
+          {
+            "edge": "rising",
+            "t_ms": 31.205502549395195
+          }
+        ],
+        "act_v@5.40465V": [
+          {
+            "edge": "falling",
+            "t_ms": 22.089385504293876
+          },
+          {
+            "edge": "rising",
+            "t_ms": 31.170887030100598
+          }
+        ],
+        "act_v@5.48V": [
+          {
+            "edge": "falling",
+            "t_ms": 22.08374224825488
+          },
+          {
+            "edge": "rising",
+            "t_ms": 31.176457594611414
+          }
+        ],
+        "pwm_in@1.65V": [
+          {
+            "edge": "rising",
+            "t_ms": 1.0005000000000004
+          },
+          {
+            "edge": "falling",
+            "t_ms": 2.501499999999999
+          },
+          {
+            "edge": "rising",
+            "t_ms": 21.000500000000002
+          },
+          {
+            "edge": "falling",
+            "t_ms": 22.5015
+          },
+          {
+            "edge": "rising",
+            "t_ms": 41.0005
+          },
+          {
+            "edge": "falling",
+            "t_ms": 42.50150000000001
+          }
+        ],
+        "pwm_in_r@1.65V": [
+          {
+            "edge": "rising",
+            "t_ms": 1.0005000000000004
+          },
+          {
+            "edge": "falling",
+            "t_ms": 2.541499999999999
+          },
+          {
+            "edge": "rising",
+            "t_ms": 21.000500000000002
+          },
+          {
+            "edge": "falling",
+            "t_ms": 22.541500000000003
+          },
+          {
+            "edge": "rising",
+            "t_ms": 41.0005
+          },
+          {
+            "edge": "falling",
+            "t_ms": 42.5415
+          }
+        ],
+        "pwm_l@1.65V": [
+          {
+            "edge": "rising",
+            "t_ms": 1.0004154382230874
+          },
+          {
+            "edge": "falling",
+            "t_ms": 2.5016765988691723
+          },
+          {
+            "edge": "rising",
+            "t_ms": 21.0004161435201
+          },
+          {
+            "edge": "falling",
+            "t_ms": 22.119743002966104
+          }
+        ],
+        "pwm_r@1.65V": [
+          {
+            "edge": "rising",
+            "t_ms": 1.0004154382230874
+          },
+          {
+            "edge": "falling",
+            "t_ms": 2.541676598869116
+          },
+          {
+            "edge": "rising",
+            "t_ms": 21.0004161435201
+          },
+          {
+            "edge": "falling",
+            "t_ms": 22.119743002966104
+          }
+        ]
+      },
+      "pulse_width_ms_at_1p65V": {
+        "pwm_in": [
+          1.5009999999999988,
+          1.5009999999999977,
+          1.5010000000000048
+        ],
+        "pwm_in_r": [
+          1.5409999999999988,
+          1.5410000000000004,
+          1.5409999999999968
+        ],
+        "pwm_l": [
+          1.5012611606460848,
+          1.119326859446005
+        ],
+        "pwm_r": [
+          1.5412611606460285,
+          1.119326859446005
+        ]
+      },
+      "trace_only_reboot_conclusion": "Only model-indicated supply brownout or external reset can be assessed; no CPU execution or watchdog measured."
+    },
+    {
+      "file": "pwm-gui.csv",
+      "sha256": "8a887a3b8bd16db1e8b3c137b12597bbc2fd468dab7e195f5dd764b71654ce0a",
+      "column_to_net": {
+        "v(bor_ref) (V)": "bor_ref",
+        "V(PRV3) (V)": "pwm_in_r",
+        "V(PRV6) (V)": "rail_ok",
+        "V(PRV5) (V)": "pwm_r",
+        "V(PRV4) (V)": "pwm_l",
+        "V(PRV2) (V)": "pwm_in",
+        "V(PRV1) (V)": "gate",
+        "v(act_v) (V)": "act_v",
+        "v(nrst) (V)": "nrst",
+        "v(rail3) (V)": "rail3",
+        "v(rail5) (V)": "rail5",
+        "v(bat_raw) (V)": "bat_raw"
+      },
+      "samples_per_column": 9782,
+      "first_time_ms": 0.0,
+      "last_time_ms": 48.0,
+      "start_state_note": "The rails begin in an already settled state.",
+      "window_definitions_ms": {
+        "pre_fault_steady": [
+          20.0,
+          21.999
+        ],
+        "fault_including_both_slopes": [
+          22,
+          31.2
+        ],
+        "post_fault": [
+          32,
+          48
+        ]
+      },
+      "rail_metrics": {
+        "rail3": {
+          "full_record_min_V": 3.2948123875826685,
+          "pre_fault_min_max_V": [
+            3.2957988565749887,
+            3.2957988565749976
+          ],
+          "at_21p9_ms_V": 3.2957988565749976,
+          "during_event_min_max_V": [
+            3.2948123875826685,
+            3.295816000216117
+          ],
+          "end_of_load_plateau_30ms_V": 3.2948123875840634,
+          "event_drop_from_21p9ms_V": 0.0009864689923291259,
+          "after_32ms_min_max_V": [
+            3.295798854902539,
+            3.295798856574864
+          ]
+        },
+        "rail5": {
+          "full_record_min_V": 4.881231841448023,
+          "pre_fault_min_max_V": [
+            4.979880056014629,
+            4.979880056014634
+          ],
+          "at_21p9_ms_V": 4.979880056014632,
+          "during_event_min_max_V": [
+            4.881231841448023,
+            4.98155100044861
+          ],
+          "end_of_load_plateau_30ms_V": 4.881231841477378,
+          "event_drop_from_21p9ms_V": 0.09864821456660877,
+          "after_32ms_min_max_V": [
+            4.979880054356323,
+            4.979880056014499
+          ]
+        },
+        "nrst": {
+          "full_record_min_V": 3.294812458778083,
+          "pre_fault_min_max_V": [
+            3.295798790659243,
+            3.295798790659254
+          ],
+          "at_21p9_ms_V": 3.2957987906592443,
+          "during_event_min_max_V": [
+            3.294812458778083,
+            3.2957987906592425
+          ],
+          "end_of_load_plateau_30ms_V": 3.294812734035009,
+          "event_drop_from_21p9ms_V": 0.000986331881161373,
+          "after_32ms_min_max_V": [
+            3.295385098566676,
+            3.295798790612313
+          ]
+        },
+        "act_v": {
+          "full_record_min_V": 4.81727701671371,
+          "pre_fault_min_max_V": [
+            6.260364900508701,
+            6.260364900508738
+          ],
+          "at_21p9_ms_V": 6.260364900508738,
+          "during_event_min_max_V": [
+            4.81727701671371,
+            6.260364900508725
+          ],
+          "end_of_load_plateau_30ms_V": 4.8172770167331045,
+          "event_drop_from_21p9ms_V": 1.4430878837950276,
+          "after_32ms_min_max_V": [
+            6.2603648753531225,
+            6.260364900506793
+          ]
+        },
+        "bat_raw": {
+          "full_record_min_V": 5.057281236228073,
+          "pre_fault_min_max_V": [
+            6.26997038404218,
+            6.2699703840422085
+          ],
+          "at_21p9_ms_V": 6.269970384042208,
+          "during_event_min_max_V": [
+            5.057281236228073,
+            6.269970384042203
+          ],
+          "end_of_load_plateau_30ms_V": 5.057281236247415,
+          "event_drop_from_21p9ms_V": 1.2126891478141344,
+          "after_32ms_min_max_V": [
+            6.269970358955344,
+            6.269970384040263
+          ]
+        }
+      },
+      "threshold_crossings_ms": {
+        "rail3@2.88V": [],
+        "nrst@1.65V": [],
+        "gate@1.65V": [
+          {
+            "edge": "falling",
+            "t_ms": 22.10953651898341
+          }
+        ],
+        "rail_ok@1.65V": [
+          {
+            "edge": "falling",
+            "t_ms": 22.10953651898341
+          },
+          {
+            "edge": "rising",
+            "t_ms": 31.205502549395195
+          }
+        ],
+        "act_v@5.40465V": [
+          {
+            "edge": "falling",
+            "t_ms": 22.089385504293876
+          },
+          {
+            "edge": "rising",
+            "t_ms": 31.170887030100598
+          }
+        ],
+        "act_v@5.48V": [
+          {
+            "edge": "falling",
+            "t_ms": 22.08374224825488
+          },
+          {
+            "edge": "rising",
+            "t_ms": 31.176457594611414
+          }
+        ],
+        "pwm_in@1.65V": [
+          {
+            "edge": "rising",
+            "t_ms": 1.0005000000000004
+          },
+          {
+            "edge": "falling",
+            "t_ms": 2.501499999999999
+          },
+          {
+            "edge": "rising",
+            "t_ms": 21.000500000000002
+          },
+          {
+            "edge": "falling",
+            "t_ms": 22.5015
+          },
+          {
+            "edge": "rising",
+            "t_ms": 41.0005
+          },
+          {
+            "edge": "falling",
+            "t_ms": 42.50150000000001
+          }
+        ],
+        "pwm_in_r@1.65V": [
+          {
+            "edge": "rising",
+            "t_ms": 1.0005000000000004
+          },
+          {
+            "edge": "falling",
+            "t_ms": 2.541499999999999
+          },
+          {
+            "edge": "rising",
+            "t_ms": 21.000500000000002
+          },
+          {
+            "edge": "falling",
+            "t_ms": 22.541500000000003
+          },
+          {
+            "edge": "rising",
+            "t_ms": 41.0005
+          },
+          {
+            "edge": "falling",
+            "t_ms": 42.5415
+          }
+        ],
+        "pwm_l@1.65V": [
+          {
+            "edge": "rising",
+            "t_ms": 1.0004154382230874
+          },
+          {
+            "edge": "falling",
+            "t_ms": 2.5016765988691723
+          },
+          {
+            "edge": "rising",
+            "t_ms": 21.0004161435201
+          },
+          {
+            "edge": "falling",
+            "t_ms": 22.119743002966104
+          }
+        ],
+        "pwm_r@1.65V": [
+          {
+            "edge": "rising",
+            "t_ms": 1.0004154382230874
+          },
+          {
+            "edge": "falling",
+            "t_ms": 2.541676598869116
+          },
+          {
+            "edge": "rising",
+            "t_ms": 21.0004161435201
+          },
+          {
+            "edge": "falling",
+            "t_ms": 22.119743002966104
+          }
+        ]
+      },
+      "pulse_width_ms_at_1p65V": {
+        "pwm_in": [
+          1.5009999999999988,
+          1.5009999999999977,
+          1.5010000000000048
+        ],
+        "pwm_in_r": [
+          1.5409999999999988,
+          1.5410000000000004,
+          1.5409999999999968
+        ],
+        "pwm_l": [
+          1.5012611606460848,
+          1.119326859446005
+        ],
+        "pwm_r": [
+          1.5412611606460285,
+          1.119326859446005
+        ]
+      },
+      "trace_only_reboot_conclusion": "Only model-indicated supply brownout or external reset can be assessed; no CPU execution or watchdog measured."
+    }
+  ],
+  "two_page_csv_cross_check": {
+    "same_timestamps": true,
+    "maximum_corresponding_waveform_difference_V": 0.0,
+    "method": "Compared all twelve exported electrical channels row-by-row after resolving page-specific probe labels."
+  }
+}
