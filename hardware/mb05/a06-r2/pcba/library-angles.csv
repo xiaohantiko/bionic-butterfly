@@ -1,0 +1,25 @@
+Designator,C code,Catalog title,Matched terminals,KiCad rotation deg,Library to board CCW deg,RMS pad-centre delta mm,Max delta mm,Next orientation RMS mm,Library URL
+U1,C60420,STM32F411CEU6,49,0,270,0.012,0.012,5.391,https://easyeda.com/api/products/C60420/components?version=6.4.19.5
+U2,C2655100,LSM6DSOTR,14,0,0,0.1,0.1,1.726,https://easyeda.com/api/products/C2655100/components?version=6.4.19.5
+U3,C97534,TPS62163DSGR,9,0,0,0.0,0.0,1.47,https://easyeda.com/api/products/C97534/components?version=6.4.19.5
+U4,C107774,LT1962EMS8-3.3#PBF,8,0,270,0.187,0.187,3.288,https://easyeda.com/api/products/C107774/components?version=6.4.19.5
+U5,C527679,TPS22810DRVR,7,0,0,0.13,0.141,1.437,https://easyeda.com/api/products/C527679/components?version=6.4.19.5
+U6,C192764,INA180A2IDBVR,5,0,270,0.016,0.019,1.991,https://easyeda.com/api/products/C192764/components?version=6.4.19.5
+U7,C5217871,TXU0102DCUR,8,0,180,0.147,0.147,2.235,https://easyeda.com/api/products/C5217871/components?version=6.4.19.5
+U10,C579988,LT3008ITS8#TRMPBF,8,0,180,0.099,0.099,2.059,https://easyeda.com/api/products/C579988/components?version=6.4.19.5
+U11,C128401,TPS25200DRVR,7,0,0,0.13,0.141,1.437,https://easyeda.com/api/products/C128401/components?version=6.4.19.5
+U12,C33002,TPS3700DDCR,6,0,270,0.012,0.012,1.954,https://easyeda.com/api/products/C33002/components?version=6.4.19.5
+U13,C43698,TPS3808G33DBVR,6,0,180,0.213,0.213,2.078,https://easyeda.com/api/products/C43698/components?version=6.4.19.5
+U14,C485080,SN74LVC1G57DBVR,6,0,270,0.012,0.012,1.954,https://easyeda.com/api/products/C485080/components?version=6.4.19.5
+U15,C70285,SN74LVC1G74DCUR_C70285,8,0,180,0.2,0.2,2.202,https://easyeda.com/api/products/C70285/components?version=6.4.19.5
+U16,C91875,SN74LVC2G08DCUR,8,0,180,0.0,0.0,2.33,https://easyeda.com/api/products/C91875/components?version=6.4.19.5
+U17,C7666,SN74LVC1G08DBVR,5,0,180,0.159,0.195,2.076,https://easyeda.com/api/products/C7666/components?version=6.4.19.5
+U18,C7666,SN74LVC1G08DBVR,5,0,180,0.159,0.195,2.076,https://easyeda.com/api/products/C7666/components?version=6.4.19.5
+U19,C70285,SN74LVC1G74DCUR_C70285,8,0,180,0.2,0.2,2.202,https://easyeda.com/api/products/C70285/components?version=6.4.19.5
+U20,C7722,TPS61040DBVR,5,0,270,0.016,0.019,1.991,https://easyeda.com/api/products/C7722/components?version=6.4.19.5
+U21,C580833,LTC4079EDD#PBF,11,0,270,0.037,0.039,2.152,https://easyeda.com/api/products/C580833/components?version=6.4.19.5
+D1,C134423,B130-13-F,2,0,0,0.2,0.2,2.973,https://easyeda.com/api/products/C134423/components?version=6.4.19.5
+Q1,C15127,AO3401A,3,0,180,0.2,0.283,1.778,https://easyeda.com/api/products/C15127/components?version=6.4.19.5
+Q2,C82045,BSS138LT1G,3,0,180,0.281,0.397,1.828,https://easyeda.com/api/products/C82045/components?version=6.4.19.5
+Q3,C82045,BSS138LT1G,3,0,180,0.281,0.397,1.828,https://easyeda.com/api/products/C82045/components?version=6.4.19.5
+J11,C3020560,USB4105-GF-A,16,0,0,0.106,0.15,3.053,https://easyeda.com/api/products/C3020560/components?version=6.4.19.5

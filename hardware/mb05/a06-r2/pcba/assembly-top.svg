@@ -1,0 +1,948 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 870">
+<title>A06-R2 top assembly and pin orientation</title>
+<rect width="1000" height="870" fill="white"/>
+<g font-family="sans-serif" fill="#15342e"><text x="47" y="39" font-size="25">A06-R2 六层台架板 · 顶面装配方向</text>
+<text x="47" y="66" font-size="16">从元件面看。橙色点标出 IC / MOSFET 的 1 脚、D1 阴极及 J11 的 A1。</text></g>
+<g transform="translate(47 84) scale(12.9) translate(-100 -100)">
+<rect x="100" y="100" width="70" height="56" fill="#f4f9f6" stroke="#1c5f51" stroke-width=".18"/>
+<g transform="translate(111.5 133.5)"><title>C52</title>
+<rect x="-2.05" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="0.9000000000000001" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.6" y="-0.8" width="3.2" height="1.6" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(113.5 119.5)"><title>TP2</title>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(133.5 129.0)"><title>R63</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(134.5 110.5)"><title>C13</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(128.0 132.5)"><title>Q3</title>
+<rect x="-1.675" y="-1.25" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.675" y="0.6499999999999999" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.3" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.65" y="-1.45" width="1.3" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">Q3</text>
+<circle cx="-0.9375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(156.5 120.0)"><title>C22</title>
+<rect x="-1.45" y="-0.725" width="1.0" height="1.45" rx=".05" fill="#a9c7b8"/>
+<rect x="0.44999999999999996" y="-0.725" width="1.0" height="1.45" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.0" y="-0.625" width="2.0" height="1.25" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(116.5 111.5)"><title>TP4</title>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(141.5 109.0)"><title>C20</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(125.5 114.5)"><title>C14</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(120.0 138.5)"><title>R43</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(156.5 126.5)"><title>C23</title>
+<rect x="-1.45" y="-0.725" width="1.0" height="1.45" rx=".05" fill="#a9c7b8"/>
+<rect x="0.44999999999999996" y="-0.725" width="1.0" height="1.45" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.0" y="-0.625" width="2.0" height="1.25" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(165.5 117.0)"><title>R17</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(114.0 116.5)"><title>R25</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(114.0 145.5)"><title>C41</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(132.5 132.0)"><title>R62</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(144.5 124.5)"><title>R11</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(165.5 115.0)"><title>R23</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(136.5 125.0)"><title>J3</title>
+<rect x="-1.725" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.875" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(144.5 110.5)"><title>C19</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(129.0 114.5)"><title>C6</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(153.5 153.0)"><title>C49</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(130.5 126.0)"><title>R59</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(152.5 125.5)"><title>R12</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(108.3 124.025)"><title>L2</title>
+<rect x="-1.515" y="-1.45" width="1.0" height="2.9" rx=".05" fill="#a9c7b8"/>
+<rect x="0.5149999999999999" y="-1.45" width="1.0" height="2.9" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.735" y="-1.67" width="3.47" height="3.34" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="#234239" style="font:bold .82px sans-serif">L2</text>
+</g>
+<g transform="translate(138.18 118.6)"><title>U1</title>
+<rect x="-3.875" y="-2.875" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="-2.375" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="-1.875" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="-1.375" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="-0.875" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="-0.375" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="0.125" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="0.625" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="1.125" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="1.625" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="2.125" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.875" y="2.625" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.875" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.375" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.875" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.375" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.875" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.375" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="0.125" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="0.625" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="1.625" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="2.125" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="2.625" y="3.0" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="2.625" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="2.125" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="1.625" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="1.125" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="0.625" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="0.125" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="-0.375" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="-0.875" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="-1.375" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="-1.875" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="-2.375" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="3.0" y="-2.875" width="0.875" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="2.625" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="2.125" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="1.625" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="0.625" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="0.125" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.375" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.875" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.375" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.875" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.375" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.875" y="-3.875" width="0.25" height="0.875" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.8" y="-2.8" width="5.6" height="5.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.5" y="-3.5" width="7.0" height="7.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U1</text>
+<circle cx="-3.4375" cy="-2.75" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(119.5 111.5)"><title>R1</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(147.5 112.5)"><title>C16</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(125.73 110.85)"><title>Y1</title>
+<rect x="-2.85" y="-1.2" width="2.0" height="2.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.8500000000000001" y="-1.2" width="2.0" height="2.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.5" y="-1.6" width="5.0" height="3.2" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="#234239" style="font:bold .82px sans-serif">Y1</text>
+</g>
+<g transform="translate(161.088 140.3)"><title>U17</title>
+<rect x="-1.7999999999999998" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-1.45" width="1.6" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U17</text>
+<circle cx="-1.1375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(148.0 148.0)"><title>R53</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(120.0 141.0)"><title>R45</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(167.5 122.0)"><title>C25</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(148.0 137.0)"><title>R49</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(139.84 103.1)"><title>J4</title>
+<rect x="-2.375" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.075" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.22500000000000003" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="1.525" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(119.0 114.5)"><title>C4</title>
+<rect x="-2.05" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="0.9000000000000001" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.6" y="-0.8" width="3.2" height="1.6" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(144.0 148.0)"><title>R57</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(111.5 137.0)"><title>C51</title>
+<rect x="-1.45" y="-0.725" width="1.0" height="1.45" rx=".05" fill="#a9c7b8"/>
+<rect x="0.44999999999999996" y="-0.725" width="1.0" height="1.45" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.0" y="-0.625" width="2.0" height="1.25" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(153.12 103.1)"><title>J7</title>
+<rect x="-2.425" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.625" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+<rect x="1.175" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(154.0 112.5)"><title>R20</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(136.0 134.0)"><title>C44</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(147.31 144.95)"><title>U15</title>
+<rect x="-1.975" y="-0.9" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="-0.4" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="0.1" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="0.6" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="0.6" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="0.1" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-0.4" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-0.9" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.15" y="-1.0" width="2.3" height="2.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U15</text>
+<circle cx="-1.55" cy="-0.75" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(164.5 125.5)"><title>C29</title>
+<rect x="-2.05" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="0.9000000000000001" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.6" y="-0.8" width="3.2" height="1.6" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(160.5 128.5)"><title>R21</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(140.5 135.5)"><title>C45</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(112.0 140.0)"><title>R41</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(102.5 133.0)"><title>R67</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(152.5 127.5)"><title>C21</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(142.5 142.5)"><title>R52</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(108.3 129.45)"><title>U20</title>
+<rect x="-1.7999999999999998" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-1.45" width="1.6" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U20</text>
+<circle cx="-1.1375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(105.0 118.5)"><title>C1</title>
+<rect x="-2.05" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="0.9000000000000001" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.6" y="-0.8" width="3.2" height="1.6" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(121.0 144.0)"><title>TP42</title>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(156.44 123.25)"><title>U5</title>
+<rect x="-1.075" y="-0.8500000000000001" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.075" y="-0.2" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.075" y="0.45" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="0.45" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="-0.2" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="-0.8500000000000001" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.8" width="1.0" height="1.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.0" y="-1.0" width="2.0" height="2.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U5</text>
+<circle cx="-0.8875" cy="-0.65" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(163.91 103.1)"><title>J8</title>
+<rect x="-2.425" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.625" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+<rect x="1.175" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(107.0 143.0)"><title>R73</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(156.5 110.0)"><title>C26</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(103.0 138.0)"><title>R71</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(163.412 120.15)"><title>U6</title>
+<rect x="-1.7999999999999998" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-1.45" width="1.6" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U6</text>
+<circle cx="-1.1375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(153.452 149.6)"><title>U18</title>
+<rect x="-1.7999999999999998" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-1.45" width="1.6" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U18</text>
+<circle cx="-1.1375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(103.5 128.0)"><title>R69</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(164.74 129.45)"><title>U10</title>
+<rect x="-1.92" y="-1.175" width="1.22" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.92" y="-0.525" width="1.22" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.92" y="0.125" width="1.22" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.92" y="0.7749999999999999" width="1.22" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7000000000000001" y="0.7749999999999999" width="1.22" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7000000000000001" y="0.125" width="1.22" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7000000000000001" y="-0.525" width="1.22" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7000000000000001" y="-1.175" width="1.22" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-1.45" width="1.6" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U10</text>
+<circle cx="-1.31" cy="-0.975" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(151.5 117.5)"><title>R19</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(115.77 137.2)"><title>U11</title>
+<rect x="-1.075" y="-0.8500000000000001" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.075" y="-0.2" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.075" y="0.45" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="0.45" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="-0.2" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="-0.8500000000000001" width="0.375" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.8" width="1.0" height="1.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.0" y="-1.0" width="2.0" height="2.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U11</text>
+<circle cx="-0.8875" cy="-0.65" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(159.5 123.0)"><title>TP5</title>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(144.5 112.5)"><title>R5</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(125.0 136.0)"><title>R60</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(112.0 130.5)"><title>TP60</title>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(107.0 138.0)"><title>R65</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(131.5 120.0)"><title>JP1</title>
+<rect x="-1.075" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.22500000000000003" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(148.0 139.5)"><title>R48</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(116.102 126.815)"><title>D1</title>
+<rect x="-3.25" y="-0.9" width="2.5" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="0.75" y="-0.9" width="2.5" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.3" y="-1.5" width="4.6" height="3.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">D1</text>
+<circle cx="-2.0" cy="0.0" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(109.96 112.09)"><title>L1</title>
+<rect x="-1.675" y="-1.7" width="0.98" height="3.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.6950000000000001" y="-1.7" width="0.98" height="3.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.15" y="-2.15" width="4.3" height="4.3" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="#234239" style="font:bold .82px sans-serif">L1</text>
+</g>
+<g transform="translate(138.0 110.0)"><title>C10</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(131.5 117.0)"><title>R28</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(109.96 118.6)"><title>U3</title>
+<rect x="-1.2" y="-0.875" width="0.5" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.2" y="-0.375" width="0.5" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.2" y="0.125" width="0.5" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.2" y="0.625" width="0.5" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="0.625" width="0.5" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="0.125" width="0.5" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="-0.375" width="0.5" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.7" y="-0.875" width="0.5" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.45" y="-0.8" width="0.9" height="1.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.0" y="-1.0" width="2.0" height="2.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U3</text>
+<circle cx="-0.95" cy="-0.75" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(141.5 111.0)"><title>R7</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(157.5 129.0)"><title>R22</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(113.5 122.5)"><title>C2</title>
+<rect x="-2.05" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="0.9000000000000001" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.6" y="-0.8" width="3.2" height="1.6" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(119.92 118.6)"><title>U4</title>
+<rect x="-2.925" y="-1.175" width="1.625" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.925" y="-0.525" width="1.625" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.925" y="0.125" width="1.625" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.925" y="0.7749999999999999" width="1.625" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="1.2999999999999998" y="0.7749999999999999" width="1.625" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="1.2999999999999998" y="0.125" width="1.625" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="1.2999999999999998" y="-0.525" width="1.625" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="1.2999999999999998" y="-1.175" width="1.625" height="0.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.5" y="-1.5" width="3.0" height="3.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U4</text>
+<circle cx="-2.1125" cy="-0.975" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(128.0 120.0)"><title>C12</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(107.0 140.5)"><title>R68</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(148.0 142.0)"><title>R47</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(152.0 136.0)"><title>R55</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(125.73 123.25)"><title>Q1</title>
+<rect x="-1.675" y="-1.25" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.675" y="0.6499999999999999" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.3" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.65" y="-1.45" width="1.3" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">Q1</text>
+<circle cx="-0.9375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(136.188 137.2)"><title>U13</title>
+<rect x="-1.7999999999999998" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-1.45" width="1.6" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U13</text>
+<circle cx="-1.1375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(148.0 134.5)"><title>R56</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(103.5 130.5)"><title>R66</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(141.0 124.5)"><title>C9</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(152.5 145.0)"><title>R51</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(129.5 129.0)"><title>JP2</title>
+<rect x="-1.075" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.22500000000000003" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(111.0 142.5)"><title>R44</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(132.0 114.5)"><title>R2</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(113.28 103.41)"><title>J1</title>
+<rect x="-2.425" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.625" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+<rect x="1.175" y="-0.95" width="1.25" height="1.9" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(161.5 113.5)"><title>R26</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(131.5 112.5)"><title>C5</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(116.5 132.5)"><title>C54</title>
+<rect x="-1.45" y="-0.725" width="1.0" height="1.45" rx=".05" fill="#a9c7b8"/>
+<rect x="0.44999999999999996" y="-0.725" width="1.0" height="1.45" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.0" y="-0.625" width="2.0" height="1.25" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(148.5 121.5)"><title>R6</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(106.5 135.5)"><title>R64</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(134.5 112.5)"><title>R3</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(164.5 133.5)"><title>C30</title>
+<rect x="-2.05" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="0.9000000000000001" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.6" y="-0.8" width="3.2" height="1.6" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(125.0 128.0)"><title>Q2</title>
+<rect x="-1.675" y="-1.25" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.675" y="0.6499999999999999" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.3" width="1.475" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.65" y="-1.45" width="1.3" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">Q2</text>
+<circle cx="-0.9375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(161.5 151.0)"><title>C50</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(128.0 118.0)"><title>C7</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(152.0 115.0)"><title>R15</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(129.88 140.3)"><title>U12</title>
+<rect x="-1.7999999999999998" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-1.45" width="1.6" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U12</text>
+<circle cx="-1.1375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(129.0 136.0)"><title>R61</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(144.0 135.0)"><title>R58</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(138.0 112.5)"><title>C8</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(155.5 139.0)"><title>C47</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(104.0 125.5)"><title>R72</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(153.95 141.85)"><title>U16</title>
+<rect x="-1.975" y="-0.9" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="-0.4" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="0.1" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="0.6" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="0.6" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="0.1" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-0.4" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-0.9" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.15" y="-1.0" width="2.3" height="2.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U16</text>
+<circle cx="-1.55" cy="-0.75" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(106.5 133.0)"><title>C53</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(167.5 120.0)"><title>C24</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(147.5 124.5)"><title>R8</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(115.0 143.0)"><title>R42</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(140.5 127.0)"><title>R4</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(147.31 115.5)"><title>U2</title>
+<rect x="-1.475" y="-0.92" width="0.625" height="0.34" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.475" y="-0.42000000000000004" width="0.625" height="0.34" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.475" y="0.07999999999999999" width="0.625" height="0.34" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.475" y="0.58" width="0.625" height="0.34" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.67" y="0.6" width="0.34" height="0.625" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.17" y="0.6" width="0.34" height="0.625" rx=".05" fill="#a9c7b8"/>
+<rect x="0.32999999999999996" y="0.6" width="0.34" height="0.625" rx=".05" fill="#a9c7b8"/>
+<rect x="0.8500000000000001" y="0.58" width="0.625" height="0.34" rx=".05" fill="#a9c7b8"/>
+<rect x="0.8500000000000001" y="0.07999999999999999" width="0.625" height="0.34" rx=".05" fill="#a9c7b8"/>
+<rect x="0.8500000000000001" y="-0.42000000000000004" width="0.625" height="0.34" rx=".05" fill="#a9c7b8"/>
+<rect x="0.8500000000000001" y="-0.92" width="0.625" height="0.34" rx=".05" fill="#a9c7b8"/>
+<rect x="0.32999999999999996" y="-1.225" width="0.34" height="0.625" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.17" y="-1.225" width="0.34" height="0.625" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.67" y="-1.225" width="0.34" height="0.625" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.5" y="-1.25" width="3.0" height="2.5" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U2</text>
+<circle cx="-1.1625" cy="-0.75" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(147.5 150.5)"><title>C46</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(153.5 110.5)"><title>C27</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(142.33 138.75)"><title>U14</title>
+<rect x="-1.7999999999999998" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.7999999999999998" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="0.6499999999999999" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-0.3" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="0.475" y="-1.25" width="1.325" height="0.6" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-1.45" width="1.6" height="2.9" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U14</text>
+<circle cx="-1.1375" cy="-0.95" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(120.0 122.5)"><title>C3</title>
+<rect x="-2.05" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="0.9000000000000001" y="-0.9" width="1.15" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.6" y="-0.8" width="3.2" height="1.6" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(114.0 110.5)"><title>TP3</title>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(118.5 144.0)"><title>TP41</title>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(145.5 119.0)"><title>J5</title>
+<rect x="-1.725" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.875" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(152.0 138.5)"><title>R50</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(114.0 113.5)"><title>TP1</title>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(141.5 113.0)"><title>R10</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(120.0 136.0)"><title>R46</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(150.5 112.5)"><title>C17</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(152.5 123.0)"><title>R18</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(161.42 148.05)"><title>U19</title>
+<rect x="-1.975" y="-0.9" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="-0.4" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="0.1" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="0.6" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="0.6" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="0.1" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-0.4" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-0.9" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.15" y="-1.0" width="2.3" height="2.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U19</text>
+<circle cx="-1.55" cy="-0.75" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(128.22 103.875)"><title>J2</title>
+<rect x="-3.025" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.725" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.425" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="0.875" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+<rect x="2.1750000000000003" y="-0.625" width="0.85" height="1.25" rx=".05" fill="#a9c7b8"/>
+</g>
+<g transform="translate(161.0 143.5)"><title>C48</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(114.0 152.325)"><title>J11</title>
+<rect x="-3.5" y="-4.24" width="0.6" height="1.12" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.6999999999999997" y="-4.255" width="0.6" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.4" y="-4.255" width="0.3" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.4" y="-4.255" width="0.3" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="0.1" y="-4.255" width="0.3" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="1.1" y="-4.255" width="0.3" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="2.1" y="-4.255" width="0.6" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="2.9000000000000004" y="-4.24" width="0.6" height="1.12" rx=".05" fill="#a9c7b8"/>
+<rect x="2.9000000000000004" y="-4.24" width="0.6" height="1.12" rx=".05" fill="#a9c7b8"/>
+<rect x="2.1" y="-4.255" width="0.6" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="1.6" y="-4.255" width="0.3" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="0.6" y="-4.255" width="0.3" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.9" y="-4.255" width="0.3" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.9" y="-4.255" width="0.3" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="-2.6999999999999997" y="-4.255" width="0.6" height="1.15" rx=".05" fill="#a9c7b8"/>
+<rect x="-3.5" y="-4.24" width="0.6" height="1.12" rx=".05" fill="#a9c7b8"/>
+<rect x="-4.82" y="-4.155" width="1.0" height="2.1" rx=".05" fill="#a9c7b8"/>
+<rect x="-4.82" y="0.17499999999999993" width="1.0" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="3.8200000000000003" y="-4.155" width="1.0" height="2.1" rx=".05" fill="#a9c7b8"/>
+<rect x="3.8200000000000003" y="0.17499999999999993" width="1.0" height="1.8" rx=".05" fill="#a9c7b8"/>
+<rect x="-4.47" y="-3.675" width="8.94" height="7.35" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">J11</text>
+<circle cx="-3.2" cy="-3.68" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(122.908 132.55)"><title>U21</title>
+<rect x="-1.875" y="-1.125" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.875" y="-0.625" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.875" y="-0.125" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.875" y="0.375" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.875" y="0.875" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="1.025" y="0.875" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="1.025" y="0.375" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="1.025" y="-0.125" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="1.025" y="-0.625" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="1.025" y="-1.125" width="0.85" height="0.25" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.825" y="-1.19" width="1.65" height="2.38" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.5" y="-1.5" width="3.0" height="3.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U21</text>
+<circle cx="-1.45" cy="-1.0" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(145.0 122.0)"><title>C18</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(137.0 127.5)"><title>R24</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(157.5 112.5)"><title>R27</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(161.5 116.5)"><title>R14</title>
+<rect x="-1.4249999999999998" y="-0.7" width="1.025" height="1.4" rx=".05" fill="#a9c7b8"/>
+<rect x="0.4" y="-0.7" width="1.025" height="1.4" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.0" y="-0.625" width="2.0" height="1.25" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(152.0 120.0)"><title>R13</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="#234239" style="font:bold .82px sans-serif">R13</text>
+</g>
+<g transform="translate(102.5 135.5)"><title>R70</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(144.5 126.5)"><title>R9</title>
+<rect x="-0.78" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="0.24" y="-0.32" width="0.54" height="0.64" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(156.44 115.5)"><title>U7</title>
+<rect x="-1.975" y="-0.9" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="-0.4" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="0.1" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.975" y="0.6" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="0.6" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="0.1" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-0.4" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="1.125" y="-0.9" width="0.85" height="0.3" rx=".05" fill="#a9c7b8"/>
+<rect x="-1.15" y="-1.0" width="2.3" height="2.0" rx=".1" fill="#314942" stroke="#738b80" stroke-width=".06"/>
+<text x="0" y=".26" text-anchor="middle" fill="white" style="font:bold .82px sans-serif">U7</text>
+<circle cx="-1.55" cy="-0.75" r=".23" fill="#d14e16" stroke="white" stroke-width=".075"/>
+</g>
+<g transform="translate(130.0 143.5)"><title>C43</title>
+<rect x="-0.76" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="0.19999999999999996" y="-0.31" width="0.56" height="0.62" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.5" y="-0.25" width="1.0" height="0.5" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(142.5 145.0)"><title>R54</title>
+<rect x="-1.225" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.42499999999999993" y="-0.475" width="0.8" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4125" width="1.6" height="0.825" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(131.5 123.0)"><title>C11</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(125.5 107.0)"><title>C15</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+<g transform="translate(116.0 140.5)"><title>C42</title>
+<rect x="-1.225" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="0.325" y="-0.475" width="0.9" height="0.95" rx=".05" fill="#a9c7b8"/>
+<rect x="-0.8" y="-0.4" width="1.6" height="0.8" rx=".1" fill="#dce8e1" stroke="#738b80" stroke-width=".06"/>
+</g>
+</g>
+<text x="47" y="841" fill="#314942" font-family="sans-serif" font-size="15">板宽 70 mm × 高 56 mm。J11 插口向下板边。赵栩晗 · 2026-12-06</text>
+</svg>

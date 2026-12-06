@@ -1,0 +1,22 @@
+Designator,MPN,Source pin 1,Pin 1 at JLC zero,CPL rotation deg,EDA fit deg,Packing source
+U3,TPS62163DSGR,Q2,upper left,0,0,https://www.ti.com/lit/ds/symlink/tps62163.pdf
+U5,TPS22810DRVR,Q2,upper left,0,0,https://www.ti.com/lit/ds/symlink/tps22810.pdf
+U6,INA180A2IDBVR,Q3,lower right,180,270,https://www.ti.com/lit/ds/symlink/ina180.pdf
+U7,TXU0102DCUR,Q3,lower right,180,180,https://www.ti.com/lit/ds/symlink/txu0102.pdf
+U11,TPS25200DRVR,Q2,upper left,0,0,https://www.ti.com/lit/ds/symlink/tps25200.pdf
+U12,TPS3700DDCR,Q3,lower right,180,270,https://www.ti.com/lit/ds/symlink/tps3700.pdf
+U13,TPS3808G33DBVR,Q3,lower right,180,180,https://www.ti.com/lit/ds/symlink/tps3808.pdf
+U14,SN74LVC1G57DBVR,Q3,lower right,180,270,https://www.ti.com/lit/ds/symlink/sn74lvc1g57.pdf
+U15,SN74LVC1G74DCUR,Q3,lower right,180,180,https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf
+U16,SN74LVC2G08DCUR,Q3,lower right,180,180,https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf
+U17,SN74LVC1G08DBVR,Q3,lower right,180,180,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+U18,SN74LVC1G08DBVR,Q3,lower right,180,180,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+U19,SN74LVC1G74DCUR,Q3,lower right,180,180,https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf
+U20,TPS61040DBVR,Q3,lower right,180,270,https://www.ti.com/lit/ds/symlink/tps61040.pdf
+U10,LT3008ITS8#TRMPBF,top right (tape holes above; TS8),upper left,0,180,https://www.analog.com/media/en/package-pcb-resources/package/tape-reel-rev-o.pdf
+U2,LSM6DSOTR,upper right in ST tape drawing,upper left,0,0,https://www.st.com/resource/en/datasheet/lsm6dso.pdf#page=143
+J11,USB4105-GF-A,opening faces right with holes above (Rev B),opening up,180,0,https://gct.co/files/pcns/gct%20usb4105%20b%20pcn%2020210607.pdf#page=3
+D1,B130-13-F,cathode toward tape holes,cathode left,0,0,https://www.diodes.com/assets/Packaging-Support-Docs/AP02007.pdf#page=15
+Q1,AO3401A,single lead faces tape holes,lower right,180,180,https://www.aosmd.com/sites/default/files/res/tape_reel/SOT23_0.pdf
+Q2,BSS138LT1G,"single lead faces tape holes, case 318 T1",lower right,180,180,https://www.onsemi.com/download/reference-manuals/pdf/brd8011-d.pdf#page=84
+Q3,BSS138LT1G,"single lead faces tape holes, case 318 T1",lower right,180,180,https://www.onsemi.com/download/reference-manuals/pdf/brd8011-d.pdf#page=84

@@ -1,0 +1,49 @@
+{
+  "board": "A06-R2",
+  "author": "赵栩晗",
+  "date": "2026-12-06",
+  "bom_groups": 67,
+  "placed": 130,
+  "unpopulated_land_groups": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J7",
+    "J8",
+    "JP1",
+    "JP2",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP41",
+    "TP42",
+    "TP5",
+    "TP60"
+  ],
+  "side_counts": {
+    "Top": 130
+  },
+  "orientation_review": {
+    "directional_locations": 24,
+    "supplier_packaging_checked": 21,
+    "original_tray_or_tube_review_at_factory": [
+      "U1",
+      "U21",
+      "U4"
+    ],
+    "two_terminal_locations": 106
+  },
+  "source_cam_films_and_drills_byte_identical": 13,
+  "paste_openings": 443,
+  "local_preflight": "passed",
+  "factory_dfm_and_inventory_allocated": false,
+  "sha256": {
+    "A06-R2-PCBA-CAM.zip": "807ea51f0b2e936266bf10adee95d6a65bd2bf0be4603d9861593185f280823b",
+    "A06-R2-BOM.csv": "e4a1f9096216194156c5d7ae9bb0ba8bb7500c74654f8d574fc687d69561dcef",
+    "A06-R2-CPL.csv": "40ca21859dac120ee03cc32310331f313347debce05dc1ac332c03284a011432",
+    "A06-R2-Top-Stencil.zip": "ef959056342a879eb4ef8a0c6f046cf1c765791bc4062d6fa3802e6a1265d388"
+  }
+}

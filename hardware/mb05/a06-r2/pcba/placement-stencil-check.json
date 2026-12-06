@@ -1,0 +1,113 @@
+{
+  "kicad": "10.0.8",
+  "routed_board_sha256": "707fa0be8cf0299ff4b33e00a5759e5d7a76ea44f82c6338c2c00e0df250adb1",
+  "bare_cam_sha256": "c538b459d3fa73b9f42544c76fe614d603c2b4d73bbc15bbcc62a62984e1b9c4",
+  "byte_identical_bare_films_and_drills": 13,
+  "bare_job_changes": "append Top paste to FilesAttributes only",
+  "paste_sha256": "f20098e3b9a08919d842a8d9277039506c505eb1b573c4e0e2c545ac2924e9ee",
+  "installed_positions": 130,
+  "front_footprints": 147,
+  "bottom_footprints": 0,
+  "excluded_bare_pads": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J7",
+    "J8",
+    "JP1",
+    "JP2",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP41",
+    "TP42",
+    "TP60"
+  ],
+  "matched_numbered_pad_contacts": 462,
+  "unique_stencil_openings": 443,
+  "gerber_flash_records": 447,
+  "duplicate_J11_signal_flashes": 4,
+  "stencil_thickness_mm": 0.1,
+  "minimum_area_ratio": 0.8735,
+  "minimum_ratio_component": "U3",
+  "minimum_ratio_aperture_mm": [
+    0.5,
+    0.25
+  ],
+  "minimum_stencil_web_bounding_boxes_mm": 0.15,
+  "limiting_refs": [
+    "U21",
+    "U21"
+  ],
+  "U2_paste_coverage_percent": 83.313,
+  "ground_exposed_pads": {
+    "U1": {
+      "ground_pin": "EP",
+      "pad_mm": [
+        5.6,
+        5.6
+      ],
+      "windows": 16,
+      "coverage_percent": 62.411,
+      "via_centers_in_ep": []
+    },
+    "U5": {
+      "ground_pin": "7",
+      "pad_mm": [
+        1.0,
+        1.6
+      ],
+      "windows": 2,
+      "coverage_percent": 62.053,
+      "via_centers_in_ep": []
+    },
+    "U11": {
+      "ground_pin": "EP",
+      "pad_mm": [
+        1.0,
+        1.6
+      ],
+      "windows": 2,
+      "coverage_percent": 62.053,
+      "via_centers_in_ep": []
+    },
+    "U3": {
+      "ground_pin": "EP",
+      "pad_mm": [
+        0.9,
+        1.6
+      ],
+      "windows": 2,
+      "coverage_percent": 67.708,
+      "via_centers_in_ep": []
+    },
+    "U21": {
+      "ground_pin": "11",
+      "pad_mm": [
+        1.65,
+        2.38
+      ],
+      "windows": 4,
+      "coverage_percent": 63.063,
+      "via_centers_in_ep": []
+    }
+  },
+  "overlapping_populated_courtyard_boxes": 0,
+  "physical_courtyards_checked": 130,
+  "J11_paste_shell_slots": 4,
+  "J11_npth_locations": 2,
+  "eda_library_angle_entries": 24,
+  "tape_angle_entries": 21,
+  "tape_overrides_changing_eda_angle": [
+    "J11",
+    "U6",
+    "U10",
+    "U12",
+    "U14",
+    "U20"
+  ]
+}
