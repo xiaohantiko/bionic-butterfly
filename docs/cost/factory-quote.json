@@ -1,0 +1,129 @@
+{
+  "observed_at": "2026-12-06T13:30:26+08:00",
+  "source": "https://pcb.jlc.com/newOrder/",
+  "scope": "guest instant estimate; no files uploaded; no account, order or inventory allocation",
+  "unit_xy_mm": [
+    70,
+    56
+  ],
+  "panel_XY_mm": [
+    86,
+    72
+  ],
+  "layout": "1×1、四边8 mm",
+  "pcb_pieces": 5,
+  "chosen_options": [
+    "FR-4",
+    "6",
+    "工业/消费/其他类电子产品",
+    "需要(确认2次，收费3元)",
+    "拼板",
+    "嘉立创帮拼",
+    "按大板数量",
+    "1.2",
+    "1盎司",
+    "1盎司",
+    "JLC061211-7628（免费）",
+    "绿色",
+    "白色",
+    "过孔塞树脂+过孔电镀盖帽",
+    "沉金（收费）",
+    "1u\"",
+    "0.3mm(免费)(外径0.4/0.45)",
+    "AOI全测+飞针全测",
+    "按标准合同常规处理【仅赔偿PCB，但不负责PCBA移植及元器件赔偿】",
+    "接受打叉板",
+    "普锣±0.2mm",
+    "字符打印或网版印刷(免费)",
+    "不隔纸",
+    "按IPC二级标准",
+    "嘉立创标识盒子",
+    "需要标签",
+    "PCBA明细（多项）",
+    "电子收据/送货单"
+  ],
+  "form_summary": [
+    {
+      "name": "长",
+      "value": "8.6"
+    },
+    {
+      "name": "宽",
+      "value": "7.2"
+    },
+    {
+      "name": "数量",
+      "value": "5"
+    },
+    {
+      "name": "请选择省份",
+      "value": "四川省"
+    },
+    {
+      "name": "请选择城市",
+      "value": "成都市"
+    }
+  ],
+  "public_quote_breakdown": "价格明细\n\n工程费\n\n￥200.00\n\n板费\n\n￥23.22\n\n喷镀费\n\n￥104.33\n\n内层铜厚费用\n\n￥101.55\n\n确认生产稿费\n\n￥3.00\n\n快递费",
+  "total_CNY_before_shipping": 432.1,
+  "shipping_choices": "快递选择\n运费（估）\n时效\n\n京东特惠快递\n\n￥5\n2-4天左右\n\nEMS标准快递(一天收件2次)\n\n￥5\n2-3天左右\n\n顺丰电商标快\n\n￥5.5\n2-4天左右\n\n跨越经济快递\n\n￥9.5\n2-3天左右\n\n德邦货运寄付（走陆运快车预付）\n\n￥10\n3-4天左右\n\n跨越标准速运\n\n￥15\n1-2天左右\n\n顺丰特快快递（除样板收费加急外均不包邮）\n\n￥23\n1-2天左右",
+  "via_control_note": "*如果是gerber文件，此选项中选项无效，一律按文件过孔属性生产，【过孔盖油】存在孔口发黄及喷锡板过孔孔内藏锡珠问题（过孔塞油会大大减少），如不接受请用过孔塞油! 【过孔塞油】对于 “单面开窗的过孔” 设计无法保证塞孔效果（出现此过孔开窗面冒油及过孔透光，漏锡），不接受任何投诉！如不接受，请选【过孔塞树脂+过孔电镀盖帽】 ",
+  "controlled_buttons": [
+    [
+      "需要(确认2次，收费3元)",
+      "w130 h32 line32 radius2 checked w200",
+      false
+    ],
+    [
+      "1盎司",
+      "pull-left mw60 h32 line32 radius2 mb10 checked",
+      false
+    ],
+    [
+      "1盎司",
+      "pull-left mw60 h32 line32 radius2 mb10 checked",
+      false
+    ],
+    [
+      "JLC061211-7628（免费）",
+      "pull-left mw130 h32 line32 radius2 mb10 checked",
+      false
+    ],
+    [
+      "过孔塞树脂+过孔电镀盖帽",
+      "pull-left mw130 h32 line32 radius2 plr10 mb10 checked mw200",
+      false
+    ],
+    [
+      "过孔塞树脂+过孔开窗",
+      "pull-left mw130 h32 line32 radius2 plr10 mb10",
+      false
+    ],
+    [
+      "过孔盖油",
+      "pull-left mw130 h32 line32 radius2 plr10 mb10",
+      true
+    ],
+    [
+      "1u\"",
+      "el-tooltip pull-left mw60 h32 line32 radius2 mb10 checked",
+      false
+    ],
+    [
+      "2u\"",
+      "el-tooltip pull-left mw60 h32 line32 radius2 mb10",
+      false
+    ]
+  ],
+  "panel_helper_notice": "样板页面提示嘉立创帮拼收费30元；下单前生成的价格明细没有单列，若工单另收才计入。",
+  "labor_example_CNY_before_tax": {
+    "smt_setup_per_side": 150,
+    "stencil_per_side": 50,
+    "feeder_per_unique_mpn": 8,
+    "mpns": 67,
+    "estimated_pads_per_board": 426,
+    "pad_assumed_each": 0.01,
+    "two_units_SMT_subtotal": 744.52,
+    "five_units_SMT_subtotal": 757.3
+  }
+}

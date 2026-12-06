@@ -1,0 +1,28 @@
+category,item,qty,unit,unit_cny_low,unit_cny_high,line_cny_low,line_cny_high,basis,source
+single_side,"12 µm 无背胶、无涂层透明 BOPET，500 × 1,000 mm，1 张",1,张,15,40,15,40,项目既有小单预算，需确认实厚及裁片尺寸。供应商公布的基膜平方米价适用于批量，零裁要计分切和包装。,https://item.taobao.com/item.htm?id=539891949199 | https://www.zjyifa.com/news/acrylic/1045.html
+single_side,拉挤实心碳杆 1 m，Ø0.5、0.8、1.0 mm 依次 2、2、1 根,5,根,2,5,10,25,国内同类商品多规格标示 2–2.5 元起。按三个直径分别询价，每根暂留 2–5 元。请卖家同包发成都，如长件费高可预切半米。,https://tao.hooos.com/goods_J57wZO0AhRtqr84mbrBIXXVfvta-Mw0WW4F42ZNVavwuW.html | https://item.taobao.com/item.htm?id=947319942693
+single_side,LOCTITE 406 低黏度瞬干胶 20 g，1 瓶,1,瓶,28,40,28,40,20 g 国内关联报价约 38 元；核对品牌、容量、保质期。先用边角料做膜和碳杆剥离试样。有在有效期内的同款可省整瓶。,https://tao.hooos.com/tag_loctite%20406_1.html
+single_side,H2C 打印夹座与夹具，1.75 mm 普通 PLA 或 PETG,1,份,0,20,0,20,有料则增量采购为零，预留材料可按打印切片克数记使用成本。PLA 200 g 体验装公开价约 16.9–19.9 元，先用单色。,https://www.taouq.com/w-pla/p-11/
+single_side,翼根夹座、共轴摇臂、销轴、机身试配紧固件及夹具底板，1 份,1,份,10,35,10,35,工程暂估。打印料已在上行，使用随 A06 配套的舵盘和垫片，利用现有平板做底座。试配后买零散轴件。,
+single_side,A3 模板、裁切垫片、胶带、替换刀片，1 份,1,份,5,15,5,15,工程暂估。用实际尺寸打印，打印已有时只补缺件。,
+single_side,KST A06 V6.0 标准安装耳 BR0023.0262，1 只,1,只,275,330,275,330,国内整机配置页的 A06 加价 275 元/只，单买需询货。原厂具体料号标价 44.99 美元。区间为国内采购目标，包含议价余量。确认舵盘及螺钉。,https://f3kf3k.com/studio/js/models-configs.bundle.js?v=13.8.7 | https://kstservos.com/products/a06-v6-0-coreless-metal-gear-micro-servo-2-4kgf-cm-0-06sec-60-for-f3k-gliders
+later_airframe,第二只同型号 A06，1 只,1,只,275,330,275,330,与第一只相同。先用第一只带同侧两片，测力、行程、电流和温升，再决定复购。,
+later_airframe,Happymodel EP2 TCXO，2.4 GHz ELRS，5 V，1 只,1,只,80,110,80,110,成都 FPV 梦工厂关联商品显示券后 87.95、标价 103.95 元。该页含多种接收机，选 EP2 TCXO。已有能提供兼容串口 CRSF 输入的同型号设备可复用。,https://www.taouq.com/id-mJ8oKoVcktJ7mNDMjVIzz2cot3-oMZ778FBOnjbwqoIX/ | https://www.happymodel.cn/index.php/2022/11/07/2-4g-elrs-ep1-ep2-ep1dual-tcxo-receiver/
+later_airframe,成品受保护 2S 电池包，1 组,1,组,80,200,80,200,工程留款，尚无同时确认重量、持续及峰值电流、逐节保护和均衡、同口充放、包内 10 kΩ/B3950 温感及充电设定兼容的具体报价。如需定制，另询打样费、起订量和运输。,../../hardware/mb05/extensions/battery/README.md
+later_airframe,舵机、接收机与电池的轻线束和匹配接头、热缩管，1 套,1,套,10,25,10,25,工程暂估。用原配舵机线，J1 电池线束按 P+ / NTC / P− 接线。,
+later_airframe,可用的 5 V USB 电源和 Type-C 线，1 套,1,套,0,15,0,15,默认复用已有合规 5 V USB 电源，15 元为缺线预留。若实际连电源也缺，加其实际价。自研充电电路计入主板，外接充电板采购为零。,
+ground_radio,RadioMaster Pocket M2 内置 ELRS 2.4 GHz、Mode 2，1 台,1,台,388,475,388,475,国内多协议商品页可见 329 元券后、388 元标价；预算采用原项目 388–475 元。仅在库内 ELRS 规格和地区版确认后下单，含电芯套餐按合计比较。,https://tao.hooos.com/search?w=Radiomaster | https://radiomasterrc.com/products/pocket-radio-controller-m2
+ground_radio,Pocket 指定尺寸的配对 18650 3.7 V 3200 mAh 电芯，2 节,2,节,20,40,40,80,沿用项目预算，独立购买时计费；套餐含两节则删除该行并记套餐总价。,../../output/butterfly-v3-flight/first-prototype-r01/taobao-purchase-r02.csv
+logistics_power,非主板包裹合单寄成都，含长杆及电池运输余量,1,项,15,60,15,60,本地采购或包邮订单填实际额。同一天比同店合单与拆单的含运到手价。PCB 与外购芯片寄厂的运费分别归到制造账。,
+logistics_power,H2C、调试夹具及充电的项目用电,1,项,1,5,1,5,一轮短件打印和台架调试的预留，实际按电表度数乘本户电价；长期耐久试验按天另计。,
+basic_tools,可调直流限流电源、夹线，1 套,1,套,120,260,120,260,国内 30 V / 5 A 多规格商品可见 112.64–128 元起，先核起动电流余量及限流动作。,https://tao.hooos.com/tag_30v5a%E5%8F%AF%E8%B0%83%E7%94%B5%E6%BA%90.html
+basic_tools,直流万用表和接触温度探头，1 套,1,套,65,170,65,170,工程留款。按低压测量、通断和测温需要选，温度探头能接到表上或独立读取。,
+basic_tools,0.01 g 秤和校准砝码、卡尺，1 套,1,套,45,120,45,120,优先借卡尺，重复称量已知砝码；便携秤单项有 14–58 元的促销或标价。,https://www.taouq.com/w-%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%B0%8F%E5%9E%8B%E9%BB%84%E9%87%91%E7%8F%A0%E5%AE%9D%E7%A7%A4%E5%AE%B6%E7%94%A8%E8%8C%B6%E5%8F%B6%E7%A7%A4/
+basic_tools,温控烙铁、镊子、少量焊锡丝、助焊剂及清洁用品，1 套,1,套,70,180,70,180,工程留款。工厂已完成的贴片焊点不再配手焊材料，仅为板外线束和必要返修。焊材如由共享工位提供，可扣除此项对应金额。,
+basic_tools,Raspberry Pi Pico 2 非 W（RP2350），1 块,1,套,42,50,42,50,按项目的独立台架信号源配置，已有可以生成相同脉宽/帧率的设备可借用。微雪公开价 42 元，SpotPear 同款公开区间 45.9–49.9 元。,https://postudy.cn/left_column/Raspberry-Pi-Board-Kit.htm | https://spotpear.cn/shop/Raspberry-Pi-Pico-2-RP2350.html
+basic_tools,CMSIS-DAP / SWD 调试器，1 套,1,套,120,120,120,120,国内 DFRobot 原厂 Raspberry Pi Debug Probe 套件标价 120 元，含探针用线。台架调试接 STM32 的 SWDIO、SWCLK 及公共地，参考电压与线序按板端确认。已有合适的 ST-LINK 或 CMSIS-DAP 可以借，省 120 元。,https://www.dfrobot.com.cn/goods-3696.html | https://www.raspberrypi.com/products/debug-probe/
+basic_tools,Pico 用 Micro-B 数据线、常闭急停及台架跳线，1 套,1,套,12,35,12,35,工程预留；与探针原配线、主板 USB-C 充电线分开核对。已有适合的线、急停则扣相应金额。,../../output/butterfly-v3-flight/first-prototype-r01/taobao-purchase-r02.csv
+specialist_tools,示波器及电流测量、同步测力和位移记录、可吸收电流的电池模拟器,1,组,,,,,"优先借示波器、分流/差分或合适电流探头、校准测力计/传感器与采集器，借手机逐帧测角。由设备方给出日租、押金、往返运费、探头是否另计和可用时段。押金单列资金占用，归还后冲回。单买双通道 100 MHz 示例 DS1102Z-E 即约 1,388–1,999 元，其他仪器还需另计。",https://www.zhongketianheng.com/rental | https://wiki.smzdm.com/p/nzmn4j8/
+optional_radio,ESP32-C3-DevKitM-1（MINI-1 PCB 天线、4 MB），1 块,1,块,60,85,60,85,DFRobot 具体商品页的基础价格字段为 75 元，网页库存字段为 0，用于询价参考。,https://www.dfrobot.com.cn/goods-3257.html | https://www.espressif.com/zh-hans/products/devkits/adapters
+optional_radio,TSOP38438 接收头、SN74LVC1G17DBVR 缓冲器与转接板、电阻电容、红灯、面包板和跳线及扩展 USB 数据线，1 套,1,套,15,30,15,30,工程预留，扩展 BOM 电阻为 1 kΩ、100 kΩ、100 Ω、680 Ω，电容 100 nF、1 µF，各 1。共享工位已有则按实际补缺；若选择单独的红外试动固件可复用同一接收头。,../../hardware/mb05/extensions/comms/README.md
+optional_radio,可发送指定地址与完整帧的标准 NEC 38 kHz 红外发射器，1 个,1,个,10,30,10,30,工程预留。已有可配置发射器则复用。仅支持短重复码的廉价遥控器无法按住持续输出本项目动作指令。,../../hardware/mb05/extensions/ir-motion/README.md
