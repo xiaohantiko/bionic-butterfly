@@ -41,6 +41,8 @@
 
 ### 2026-12-06
 
+- 右侧手推翼样按 175 元总预算拆出翼膜、五根半米碳杆、胶和打印辅料，给出寄成都的采购限价、16 段下料尺寸和翼根装配方法。[淘宝采购与核价依据](docs/cost/right-wing.md) · [可打印操作单及 A3 右翼图](output/pdf/butterfly-r02-right-wing-starter.pdf)
+
 - 增加按成都交付的首轮成本核算，覆盖 67 种板料、工厂访客估价、两种缺料备料方式，以及机体、工具与耗材。[明细与裁切表](docs/cost/README.md)
 
 - 复核五板在嘉立创大陆的 67 组用料。L2 更换为 10 µH 的益嘉源 YSMC0315H-100MB，并重出顶层锡膏和制造包。U3、U10 保留精确原型号。公布大陆库存截图、原厂供货信息、换料计算和 KiCad 原理图一致性复查。[五板备料与货源](hardware/mb05/a06-r2/pcba/sourcing.md) · [大陆库存数据](verification/2026-12-06-pcba-supply/README.md) · [电感复核](hardware/mb05/a06-r2/pcba/l2.md)
